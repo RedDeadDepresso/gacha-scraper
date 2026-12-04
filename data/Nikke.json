@@ -1,6 +1,36 @@
 [
   {
     "name": {
+      "en_us": "Scarlet: Goddeath",
+      "ja_jp": "紅蓮：神殺",
+      "zh_cn": "红莲:弑神",
+      "zh_tw": "紅蓮:弒神"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Rapunzel: Sanctuary",
+      "ja_jp": "ラプンツェル：サンクチュアリ",
+      "zh_cn": "长发公主:圣域",
+      "zh_tw": "長髮公主:聖域"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Marian: Queen",
+      "ja_jp": "マリアン：クイーン",
+      "zh_cn": "玛丽安:女王",
+      "zh_tw": "瑪麗安:女王"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
       "en_us": "Belorta: Pumpkin Witch",
       "ja_jp": "ベロータ：パンプキンウィッチ",
       "zh_cn": "贝洛塔:南瓜女巫",
@@ -47,7 +77,7 @@
       "zh_tw": "雪子"
     },
     "aliases": [],
-    "score": 142,
+    "score": 143,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 8
@@ -60,7 +90,7 @@
       "zh_tw": "QUEEN（真）"
     },
     "aliases": [],
-    "score": 313,
+    "score": 314,
     "collab": true,
     "birthMonth": 4,
     "birthDay": 23
@@ -240,7 +270,7 @@
       "zh_tw": "瀧奈"
     },
     "aliases": [],
-    "score": 654,
+    "score": 658,
     "collab": true,
     "birthMonth": 8,
     "birthDay": 2
@@ -253,7 +283,7 @@
       "zh_tw": "千束"
     },
     "aliases": [],
-    "score": 908,
+    "score": 914,
     "collab": true,
     "birthMonth": 9,
     "birthDay": 23
@@ -276,7 +306,7 @@
       "zh_tw": "蕾貝兒"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -326,7 +356,7 @@
       "zh_tw": "莉貝雷利奧(水母)"
     },
     "aliases": [],
-    "score": 7
+    "score": 8
   },
   {
     "name": {
@@ -525,7 +555,7 @@
       "zh_tw": "小美人魚"
     },
     "aliases": [],
-    "score": 4
+    "score": 6
   },
   {
     "name": {
@@ -555,7 +585,7 @@
       "zh_tw": "布蕾德"
     },
     "aliases": [],
-    "score": 3
+    "score": 4
   },
   {
     "name": {
@@ -575,7 +605,7 @@
       "zh_tw": "零（二期）"
     },
     "aliases": [],
-    "score": 1861,
+    "score": 1869,
     "collab": true,
     "birthMonth": 3,
     "birthDay": 30
@@ -760,7 +790,7 @@
       "zh_tw": "艾達·王"
     },
     "aliases": [],
-    "score": 99,
+    "score": 100,
     "collab": true
   },
   {
@@ -771,7 +801,7 @@
       "zh_tw": "零（一期）"
     },
     "aliases": [],
-    "score": 1861,
+    "score": 1869,
     "collab": true,
     "birthMonth": 3,
     "birthDay": 30
@@ -784,7 +814,7 @@
       "zh_tw": "真理"
     },
     "aliases": [],
-    "score": 343,
+    "score": 344,
     "collab": true,
     "birthMonth": 3,
     "birthDay": 31
@@ -797,7 +827,7 @@
       "zh_tw": "美里"
     },
     "aliases": [],
-    "score": 736,
+    "score": 742,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 8
@@ -810,7 +840,7 @@
       "zh_tw": "明日香"
     },
     "aliases": [],
-    "score": 67,
+    "score": 72,
     "collab": true
   },
   {
@@ -951,7 +981,7 @@
       "zh_tw": "雷姆"
     },
     "aliases": [],
-    "score": 1176,
+    "score": 1179,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 2
@@ -964,7 +994,7 @@
       "zh_tw": "拉姆"
     },
     "aliases": [],
-    "score": 324,
+    "score": 327,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 2
@@ -977,7 +1007,7 @@
       "zh_tw": "愛蜜莉雅"
     },
     "aliases": [],
-    "score": 1206,
+    "score": 1212,
     "collab": true,
     "birthMonth": 9,
     "birthDay": 23
@@ -1167,7 +1197,7 @@
       "en_us": "A2"
     },
     "aliases": [],
-    "score": 162,
+    "score": 161,
     "collab": true
   },
   {
@@ -1277,7 +1307,7 @@
       "zh_tw": "諾亞爾"
     },
     "aliases": [],
-    "score": 5
+    "score": 6
   },
   {
     "name": {
@@ -1307,7 +1337,7 @@
       "zh_tw": "桃樂絲"
     },
     "aliases": [],
-    "score": 39
+    "score": 41
   },
   {
     "name": {
@@ -1354,7 +1384,7 @@
       "zh_tw": "瑪奇瑪"
     },
     "aliases": [],
-    "score": 657,
+    "score": 662,
     "collab": true
   },
   {
@@ -1365,7 +1395,7 @@
       "zh_tw": "姬野"
     },
     "aliases": [],
-    "score": 185,
+    "score": 186,
     "collab": true
   },
   {
@@ -1376,7 +1406,7 @@
       "zh_tw": "帕瓦"
     },
     "aliases": [],
-    "score": 373,
+    "score": 376,
     "collab": true
   },
   {
@@ -1457,7 +1487,7 @@
       "zh_tw": "豺狼"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -1687,7 +1717,7 @@
       "zh_tw": "普麗瓦蒂"
     },
     "aliases": [],
-    "score": 13
+    "score": 15
   },
   {
     "name": {
@@ -1707,7 +1737,7 @@
       "zh_tw": "拉毗"
     },
     "aliases": [],
-    "score": 22
+    "score": 23
   },
   {
     "name": {
@@ -1893,7 +1923,7 @@
       "zh_tw": "米哈拉"
     },
     "aliases": [],
-    "score": 6
+    "score": 7
   },
   {
     "name": {
@@ -2113,6 +2143,6 @@
       "zh_tw": "阿妮斯"
     },
     "aliases": [],
-    "score": 19
+    "score": 21
   }
 ]

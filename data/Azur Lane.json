@@ -1,6 +1,24 @@
 [
   {
     "name": {
+      "en_us": "Miriella Angel Paratroopers/Mikari",
+      "ja_jp": "ミリエラ 天使空挺隊/美花莉",
+      "zh_cn": "美莉艾拉 天使空降队/美花莉"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Liliel Angel Paratroopers/Ririsa",
+      "ja_jp": "リリエル 天使空挺隊/リリサ",
+      "zh_cn": "莉莉艾露 天使空降队/理理沙"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
       "en_us": "Riyala Bey",
       "ja_jp": "リヤラ・ベイ",
       "zh_cn": "雷伊尔·贝号",
@@ -240,7 +258,7 @@
       "en_us": "A2"
     },
     "aliases": [],
-    "score": 162,
+    "score": 161,
     "collab": true
   },
   {
@@ -357,7 +375,7 @@
       "zh_cn": "易北·META"
     },
     "aliases": [],
-    "score": 2,
+    "score": 3,
     "birthMonth": 1,
     "birthDay": 16
   },
@@ -429,7 +447,7 @@
       "zh_cn": "派蒂"
     },
     "aliases": [],
-    "score": 22,
+    "score": 23,
     "collab": true
   },
   {
@@ -556,7 +574,7 @@
       "zh_tw": "紅色高加索"
     },
     "aliases": [],
-    "score": 0,
+    "score": 1,
     "birthMonth": 6,
     "birthDay": 21
   },
@@ -686,7 +704,7 @@
       "zh_tw": "帕沙第納"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -752,7 +770,7 @@
       "zh_tw": "時崎狂三"
     },
     "aliases": [],
-    "score": 1043,
+    "score": 1052,
     "collab": true,
     "birthMonth": 6,
     "birthDay": 10
@@ -773,7 +791,7 @@
       "zh_cn": "五河琴里"
     },
     "aliases": [],
-    "score": 606,
+    "score": 611,
     "collab": true,
     "birthMonth": 8,
     "birthDay": 3
@@ -786,7 +804,7 @@
       "zh_tw": "鳶一折紙"
     },
     "aliases": [],
-    "score": 567,
+    "score": 571,
     "collab": true,
     "birthMonth": 11,
     "birthDay": 11
@@ -798,7 +816,7 @@
       "zh_cn": "夜刀神十香"
     },
     "aliases": [],
-    "score": 399,
+    "score": 402,
     "collab": true,
     "birthMonth": 4,
     "birthDay": 10
@@ -862,7 +880,7 @@
       "zh_cn": "琉·璃昂"
     },
     "aliases": [],
-    "score": 318,
+    "score": 320,
     "collab": true
   },
   {
@@ -873,7 +891,7 @@
       "zh_tw": "赫斯緹雅"
     },
     "aliases": [],
-    "score": 328,
+    "score": 332,
     "collab": true
   },
   {
@@ -895,7 +913,7 @@
       "zh_tw": "白鳳"
     },
     "aliases": [],
-    "score": 3
+    "score": 4
   },
   {
     "name": {
@@ -1051,7 +1069,7 @@
       "zh_tw": "優米雅‧利斯菲爾德"
     },
     "aliases": [],
-    "score": 38,
+    "score": 39,
     "collab": true
   },
   {
@@ -1062,7 +1080,7 @@
       "zh_tw": "金獅"
     },
     "aliases": [],
-    "score": 3
+    "score": 4
   },
   {
     "name": {
@@ -1198,7 +1216,7 @@
       "zh_tw": "獅"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -1371,7 +1389,7 @@
       "zh_tw": "拉斐爾"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -1412,7 +1430,7 @@
       "zh_cn": "建武"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -1529,7 +1547,7 @@
       "zh_cn": "古手川唯"
     },
     "aliases": [],
-    "score": 321,
+    "score": 324,
     "collab": true,
     "birthMonth": 5,
     "birthDay": 3
@@ -1542,7 +1560,7 @@
       "zh_tw": "西連寺春菜"
     },
     "aliases": [],
-    "score": 176,
+    "score": 180,
     "collab": true,
     "birthMonth": 3,
     "birthDay": 6
@@ -1555,7 +1573,7 @@
       "zh_tw": "金色闇影"
     },
     "aliases": [],
-    "score": 677,
+    "score": 683,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 24
@@ -1568,7 +1586,7 @@
       "zh_tw": "茉茉·貝莉雅·戴比路克"
     },
     "aliases": [],
-    "score": 638,
+    "score": 640,
     "collab": true,
     "birthMonth": 8,
     "birthDay": 8
@@ -1581,7 +1599,7 @@
       "zh_tw": "娜娜·阿絲達·戴比路克"
     },
     "aliases": [],
-    "score": 175,
+    "score": 177,
     "collab": true,
     "birthMonth": 8,
     "birthDay": 8
@@ -1593,7 +1611,7 @@
       "zh_cn": "菈菈·撒塔琳·戴比路克"
     },
     "aliases": [],
-    "score": 297,
+    "score": 303,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 7
@@ -1720,7 +1738,7 @@
       "zh_tw": "長門·META"
     },
     "aliases": [],
-    "score": 3,
+    "score": 4,
     "birthMonth": 11,
     "birthDay": 9
   },
@@ -1762,7 +1780,7 @@
       "zh_tw": "匹茲堡"
     },
     "aliases": [],
-    "score": 2,
+    "score": 3,
     "birthMonth": 2,
     "birthDay": 22
   },
@@ -1844,7 +1862,7 @@
       "zh_tw": "納希莫夫海軍上將"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -1985,7 +2003,7 @@
       "zh_tw": "亞爾薩斯"
     },
     "aliases": [],
-    "score": 3
+    "score": 4
   },
   {
     "name": {
@@ -2257,7 +2275,7 @@
       "zh_tw": "關島"
     },
     "aliases": [],
-    "score": 2,
+    "score": 3,
     "birthMonth": 11,
     "birthDay": 12
   },
@@ -2337,7 +2355,7 @@
       "zh_tw": "夕燒"
     },
     "aliases": [],
-    "score": 1,
+    "score": 2,
     "collab": true,
     "birthMonth": 9,
     "birthDay": 29
@@ -2361,7 +2379,7 @@
       "zh_cn": "雪泉"
     },
     "aliases": [],
-    "score": 71,
+    "score": 72,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 31
@@ -2491,7 +2509,7 @@
       "zh_tw": "雲仙"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {
@@ -2624,7 +2642,7 @@
       "zh_cn": "公主"
     },
     "aliases": [],
-    "score": 399,
+    "score": 402,
     "collab": true,
     "birthMonth": 4,
     "birthDay": 10
@@ -2666,7 +2684,7 @@
       "zh_tw": "菲利克斯·舒爾茨"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {
@@ -2768,7 +2786,7 @@
       "zh_tw": "亞德"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {
@@ -2819,7 +2837,7 @@
       "zh_cn": "露娜"
     },
     "aliases": [],
-    "score": 6,
+    "score": 7,
     "collab": true,
     "birthMonth": 10,
     "birthDay": 15
@@ -2971,7 +2989,7 @@
       "zh_cn": "定安"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -3060,7 +3078,7 @@
       "zh_tw": "卡菈·伊迪亞斯"
     },
     "aliases": [],
-    "score": 5,
+    "score": 6,
     "collab": true
   },
   {
@@ -3082,7 +3100,7 @@
       "zh_tw": "莉拉·德西亞斯"
     },
     "aliases": [],
-    "score": 67,
+    "score": 68,
     "collab": true
   },
   {
@@ -3093,7 +3111,7 @@
       "zh_tw": "派翠夏‧阿貝爾海姆"
     },
     "aliases": [],
-    "score": 22,
+    "score": 23,
     "collab": true
   },
   {
@@ -3104,7 +3122,7 @@
       "zh_tw": "科洛蒂婭·巴蘭茨"
     },
     "aliases": [],
-    "score": 127,
+    "score": 128,
     "collab": true
   },
   {
@@ -3169,7 +3187,7 @@
       "zh_cn": "雅努斯"
     },
     "aliases": [],
-    "score": 8,
+    "score": 9,
     "birthMonth": 11,
     "birthDay": 10
   },
@@ -3387,7 +3405,7 @@
       "zh_tw": "哈爾濱"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -3397,7 +3415,7 @@
       "zh_tw": "魯普雷希特親王"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {
@@ -3776,7 +3794,7 @@
       "zh_cn": "易北"
     },
     "aliases": [],
-    "score": 2,
+    "score": 3,
     "birthMonth": 1,
     "birthDay": 16
   },
@@ -3836,7 +3854,7 @@
       "zh_cn": "貉"
     },
     "aliases": [],
-    "score": 232,
+    "score": 234,
     "collab": true,
     "birthMonth": 3,
     "birthDay": 2
@@ -3862,7 +3880,7 @@
       "zh_tw": "南夢芽"
     },
     "aliases": [],
-    "score": 829,
+    "score": 836,
     "collab": true,
     "birthMonth": 8,
     "birthDay": 1
@@ -3894,7 +3912,7 @@
       "zh_tw": "新條茜"
     },
     "aliases": [],
-    "score": 676,
+    "score": 678,
     "collab": true,
     "birthMonth": 1,
     "birthDay": 2
@@ -3907,7 +3925,7 @@
       "zh_tw": "寶多六花"
     },
     "aliases": [],
-    "score": 1145,
+    "score": 1144,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 5
@@ -4110,7 +4128,7 @@
       "zh_tw": "水瀨伊織"
     },
     "aliases": [],
-    "score": 220,
+    "score": 223,
     "collab": true,
     "birthMonth": 5,
     "birthDay": 5
@@ -4122,7 +4140,7 @@
       "zh_cn": "如月千早"
     },
     "aliases": [],
-    "score": 507,
+    "score": 509,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 25
@@ -4134,7 +4152,7 @@
       "zh_cn": "天海春香"
     },
     "aliases": [],
-    "score": 664,
+    "score": 669,
     "collab": true,
     "birthMonth": 4,
     "birthDay": 3
@@ -4167,7 +4185,7 @@
       "zh_tw": "埃吉爾"
     },
     "aliases": [],
-    "score": 5
+    "score": 6
   },
   {
     "name": {
@@ -4187,7 +4205,7 @@
       "zh_tw": "安克拉治"
     },
     "aliases": [],
-    "score": 8
+    "score": 7
   },
   {
     "name": {
@@ -4631,7 +4649,7 @@
       "zh_cn": "莫妮卡"
     },
     "aliases": [],
-    "score": 9,
+    "score": 10,
     "collab": true,
     "birthMonth": 1,
     "birthDay": 1
@@ -4643,7 +4661,7 @@
       "zh_cn": "女天狗"
     },
     "aliases": [],
-    "score": 52,
+    "score": 53,
     "collab": true
   },
   {
@@ -4653,7 +4671,7 @@
       "zh_cn": "凪咲"
     },
     "aliases": [],
-    "score": 14,
+    "score": 15,
     "collab": true,
     "birthMonth": 5,
     "birthDay": 5
@@ -4665,7 +4683,7 @@
       "zh_cn": "海咲"
     },
     "aliases": [],
-    "score": 36,
+    "score": 37,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 7
@@ -4677,7 +4695,7 @@
       "zh_cn": "穗香"
     },
     "aliases": [],
-    "score": 55,
+    "score": 57,
     "collab": true,
     "birthMonth": 3,
     "birthDay": 24
@@ -4690,7 +4708,7 @@
       "zh_tw": "瑪莉蘿絲"
     },
     "aliases": [],
-    "score": 162,
+    "score": 163,
     "collab": true,
     "birthMonth": 6,
     "birthDay": 6
@@ -4785,7 +4803,7 @@
       "zh_tw": "巴爾的摩(μ兵裝)"
     },
     "aliases": [],
-    "score": 7,
+    "score": 8,
     "birthMonth": 7,
     "birthDay": 28
   },
@@ -5070,7 +5088,7 @@
       "zh_tw": "黎胥留"
     },
     "aliases": [],
-    "score": 8,
+    "score": 9,
     "birthMonth": 1,
     "birthDay": 17
   },
@@ -5378,7 +5396,7 @@
     "aliases": [
       "かすみ"
     ],
-    "score": 45,
+    "score": 46,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 23
@@ -5426,7 +5444,7 @@
       "zh_tw": "百鬼綾目"
     },
     "aliases": [],
-    "score": 45,
+    "score": 46,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 13
@@ -5731,7 +5749,7 @@
       "zh_tw": "巴爾的摩"
     },
     "aliases": [],
-    "score": 7,
+    "score": 8,
     "birthMonth": 7,
     "birthDay": 28
   },
@@ -5900,7 +5918,7 @@
       "zh_tw": "俾斯麥"
     },
     "aliases": [],
-    "score": 3,
+    "score": 4,
     "birthMonth": 2,
     "birthDay": 14
   },
@@ -5971,7 +5989,7 @@
       "zh_tw": "絆愛"
     },
     "aliases": [],
-    "score": 366,
+    "score": 367,
     "collab": true,
     "birthMonth": 6,
     "birthDay": 30
@@ -6320,7 +6338,7 @@
       "zh_tw": "露露緹耶"
     },
     "aliases": [],
-    "score": 144,
+    "score": 146,
     "collab": true
   },
   {
@@ -6331,7 +6349,7 @@
       "zh_tw": "貓音"
     },
     "aliases": [],
-    "score": 113,
+    "score": 114,
     "collab": true
   },
   {
@@ -6342,7 +6360,7 @@
       "zh_tw": "久遠"
     },
     "aliases": [],
-    "score": 253,
+    "score": 255,
     "collab": true
   },
   {
@@ -6352,7 +6370,7 @@
       "zh_cn": "芙米露露"
     },
     "aliases": [],
-    "score": 22,
+    "score": 23,
     "collab": true
   },
   {
@@ -6511,7 +6529,7 @@
       "zh_tw": "讓·巴爾"
     },
     "aliases": [],
-    "score": 5,
+    "score": 6,
     "birthMonth": 3,
     "birthDay": 6
   },
@@ -6681,7 +6699,7 @@
       "zh_tw": "長門"
     },
     "aliases": [],
-    "score": 3,
+    "score": 4,
     "birthMonth": 11,
     "birthDay": 9
   },
@@ -7017,7 +7035,7 @@
       "zh_cn": "蒙彼利埃"
     },
     "aliases": [],
-    "score": 2,
+    "score": 3,
     "birthMonth": 2,
     "birthDay": 12
   },
@@ -7194,7 +7212,7 @@
       "zh_tw": "聖黑之心"
     },
     "aliases": [],
-    "score": 113,
+    "score": 114,
     "collab": true
   },
   {
@@ -7205,7 +7223,7 @@
       "zh_tw": "紺紫之心"
     },
     "aliases": [],
-    "score": 208,
+    "score": 209,
     "collab": true
   },
   {
@@ -7238,7 +7256,7 @@
       "zh_tw": "諾瓦露"
     },
     "aliases": [],
-    "score": 113,
+    "score": 114,
     "collab": true
   },
   {
@@ -7252,7 +7270,7 @@
       "海王星",
       "ネプチューン"
     ],
-    "score": 208,
+    "score": 209,
     "collab": true
   },
   {
@@ -7993,7 +8011,7 @@
       "zh_tw": "威爾斯親王"
     },
     "aliases": [],
-    "score": 11,
+    "score": 12,
     "birthMonth": 5,
     "birthDay": 3
   },
@@ -8426,7 +8444,7 @@
       "zh_cn": "胡德"
     },
     "aliases": [],
-    "score": 10,
+    "score": 11,
     "birthMonth": 8,
     "birthDay": 22
   },
@@ -8769,7 +8787,7 @@
       "zh_tw": "列星頓"
     },
     "aliases": [],
-    "score": 2,
+    "score": 3,
     "birthMonth": 10,
     "birthDay": 3
   },
@@ -8802,7 +8820,7 @@
       "zh_tw": "長島"
     },
     "aliases": [],
-    "score": 12,
+    "score": 13,
     "birthMonth": 1,
     "birthDay": 11
   },
@@ -9085,7 +9103,7 @@
       "zh_cn": "拉菲"
     },
     "aliases": [],
-    "score": 107,
+    "score": 106,
     "birthMonth": 10,
     "birthDay": 30
   },

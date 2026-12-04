@@ -30,7 +30,7 @@
       "zh_tw": "坎特蕾拉"
     },
     "aliases": [],
-    "score": 36,
+    "score": 37,
     "birthMonth": 6,
     "birthDay": 18
   },
@@ -86,6 +86,17 @@
   },
   {
     "name": {
+      "en_us": "Lily",
+      "ja_jp": "リリー",
+      "ko_kr": "릴리",
+      "zh_cn": "莉莉",
+      "zh_tw": "莉莉"
+    },
+    "aliases": [],
+    "score": 9
+  },
+  {
+    "name": {
       "en_us": "Lucy",
       "ja_jp": "ルーシー",
       "ko_kr": "루시",
@@ -93,7 +104,7 @@
       "zh_tw": "露西"
     },
     "aliases": [],
-    "score": 1091,
+    "score": 1098,
     "collab": true
   },
   {
@@ -197,7 +208,7 @@
       "zh_tw": "清宵"
     },
     "aliases": [],
-    "score": 16
+    "score": 17
   },
   {
     "name": {
@@ -241,7 +252,7 @@
       "zh_tw": "卡提希婭"
     },
     "aliases": [],
-    "score": 70
+    "score": 71
   },
   {
     "name": {
@@ -315,7 +326,7 @@
       "zh_tw": "鎖暝"
     },
     "aliases": [],
-    "score": 6
+    "score": 7
   },
   {
     "name": {
@@ -326,7 +337,7 @@
       "zh_tw": "心"
     },
     "aliases": [],
-    "score": 10
+    "score": 11
   },
   {
     "name": {
@@ -357,7 +368,7 @@
       "방랑자 · 회절",
       "방랑자 · 인멸"
     ],
-    "score": 34
+    "score": 35
   },
   {
     "name": {
@@ -368,7 +379,7 @@
       "zh_tw": "蕾貝卡"
     },
     "aliases": [],
-    "score": 466,
+    "score": 467,
     "collab": true
   },
   {
@@ -413,7 +424,7 @@
       "zh_tw": "今汐"
     },
     "aliases": [],
-    "score": 62,
+    "score": 63,
     "birthMonth": 3,
     "birthDay": 6
   },
@@ -476,7 +487,7 @@
       "zh_tw": "達妮婭"
     },
     "aliases": [],
-    "score": 50
+    "score": 52
   },
   {
     "name": {
@@ -487,7 +498,7 @@
       "zh_tw": "愛彌斯"
     },
     "aliases": [],
-    "score": 86
+    "score": 88
   },
   {
     "name": {
@@ -568,7 +579,7 @@
       "zh_tw": "安可"
     },
     "aliases": [],
-    "score": 16,
+    "score": 18,
     "birthMonth": 3,
     "birthDay": 21
   },
@@ -594,7 +605,7 @@
       "zh_tw": "穗穗"
     },
     "aliases": [],
-    "score": 7
+    "score": 8
   },
   {
     "name": {
@@ -605,7 +616,7 @@
       "zh_tw": "洛瑟菈"
     },
     "aliases": [],
-    "score": 12
+    "score": 13
   },
   {
     "name": {
@@ -616,7 +627,7 @@
       "zh_tw": "緋雪"
     },
     "aliases": [],
-    "score": 14
+    "score": 16
   },
   {
     "name": {
@@ -627,7 +638,7 @@
       "zh_tw": "珂萊塔"
     },
     "aliases": [],
-    "score": 44
+    "score": 45
   },
   {
     "name": {

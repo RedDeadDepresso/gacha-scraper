@@ -2,7 +2,8 @@
   {
     "name": {
       "en_us": "Phalaenopsis",
-      "ja_jp": "ファレノプシス"
+      "ja_jp": "ファレノプシス",
+      "ko_kr": "팔레놉시스"
     },
     "aliases": [],
     "score": 2
@@ -36,7 +37,7 @@
       "ko_kr": "빅투아르 피사"
     },
     "aliases": [],
-    "score": 7,
+    "score": 8,
     "birthMonth": 3,
     "birthDay": 31
   },
@@ -66,7 +67,8 @@
     "name": {
       "en_us": "Red Desire",
       "ja_jp": "レッドディザイア",
-      "ko_kr": "레드 디자이어"
+      "ko_kr": "레드 디자이어",
+      "zh_tw": "赤紅渴望"
     },
     "aliases": [],
     "score": 4,
@@ -153,7 +155,7 @@
       "zh_tw": "杏目"
     },
     "aliases": [],
-    "score": 25,
+    "score": 26,
     "birthMonth": 3,
     "birthDay": 10
   },
@@ -283,7 +285,7 @@
       "zh_tw": "房一潘朵拉"
     },
     "aliases": [],
-    "score": 4,
+    "score": 5,
     "birthMonth": 2,
     "birthDay": 27
   },
@@ -427,7 +429,7 @@
       "zh_tw": "奇銳駿"
     },
     "aliases": [],
-    "score": 16,
+    "score": 17,
     "birthMonth": 3,
     "birthDay": 14
   },
@@ -511,7 +513,7 @@
       "zh_tw": "喜嘉奇蹟"
     },
     "aliases": [],
-    "score": 6,
+    "score": 7,
     "birthMonth": 3,
     "birthDay": 16
   },
@@ -523,7 +525,7 @@
       "zh_tw": "緞通烈焰"
     },
     "aliases": [],
-    "score": 38,
+    "score": 39,
     "birthMonth": 4,
     "birthDay": 19
   },
@@ -535,7 +537,7 @@
       "zh_tw": "比布魯斯"
     },
     "aliases": [],
-    "score": 43,
+    "score": 44,
     "birthMonth": 4,
     "birthDay": 9
   },
@@ -547,7 +549,7 @@
       "zh_tw": "極峰"
     },
     "aliases": [],
-    "score": 21,
+    "score": 22,
     "birthMonth": 3,
     "birthDay": 5
   },
@@ -571,7 +573,7 @@
       "zh_tw": "里見皇冠"
     },
     "aliases": [],
-    "score": 34,
+    "score": 35,
     "birthMonth": 3,
     "birthDay": 10
   },
@@ -655,7 +657,7 @@
       "zh_tw": "希望城市"
     },
     "aliases": [],
-    "score": 5,
+    "score": 6,
     "birthMonth": 4,
     "birthDay": 22
   },
@@ -691,7 +693,7 @@
       "zh_tw": "山人西風"
     },
     "aliases": [],
-    "score": 15,
+    "score": 16,
     "birthMonth": 5,
     "birthDay": 27
   },
@@ -718,6 +720,18 @@
     "score": 11,
     "birthMonth": 5,
     "birthDay": 8
+  },
+  {
+    "name": {
+      "en_us": "Daring Tact",
+      "ja_jp": "デアリングタクト",
+      "ko_kr": "데어링 택트",
+      "zh_tw": "謀勇兼備"
+    },
+    "aliases": [],
+    "score": 28,
+    "birthMonth": 4,
+    "birthDay": 15
   },
   {
     "name": {
@@ -751,7 +765,7 @@
       "zh_tw": "八重無敵"
     },
     "aliases": [],
-    "score": 18,
+    "score": 19,
     "birthMonth": 4,
     "birthDay": 11
   },
@@ -799,7 +813,7 @@
       "zh_tw": "北部玄駒"
     },
     "aliases": [],
-    "score": 151,
+    "score": 152,
     "birthMonth": 3,
     "birthDay": 10
   },
@@ -919,7 +933,7 @@
       "zh_tw": "名將怒濤"
     },
     "aliases": [],
-    "score": 65,
+    "score": 66,
     "birthMonth": 3,
     "birthDay": 25
   },
@@ -1075,7 +1089,7 @@
       "zh_tw": "超級小溪"
     },
     "aliases": [],
-    "score": 56,
+    "score": 59,
     "birthMonth": 5,
     "birthDay": 27
   },
@@ -1087,7 +1101,7 @@
       "zh_tw": "東商變革"
     },
     "aliases": [],
-    "score": 21,
+    "score": 22,
     "birthMonth": 5,
     "birthDay": 9
   },
@@ -1111,7 +1125,7 @@
       "zh_tw": "採珠"
     },
     "aliases": [],
-    "score": 5,
+    "score": 6,
     "birthMonth": 4,
     "birthDay": 16
   },
@@ -1123,7 +1137,7 @@
       "zh_tw": "櫻花驀進王"
     },
     "aliases": [],
-    "score": 21,
+    "score": 22,
     "birthMonth": 4,
     "birthDay": 14
   },
@@ -1171,7 +1185,7 @@
       "zh_tw": "榮進閃耀"
     },
     "aliases": [],
-    "score": 29,
+    "score": 30,
     "birthMonth": 3,
     "birthDay": 27
   },
@@ -1231,7 +1245,7 @@
       "zh_tw": "愛麗速子"
     },
     "aliases": [],
-    "score": 89,
+    "score": 90,
     "birthMonth": 4,
     "birthDay": 13
   },
@@ -1255,7 +1269,7 @@
       "zh_tw": "米浴"
     },
     "aliases": [],
-    "score": 372,
+    "score": 374,
     "birthMonth": 3,
     "birthDay": 5
   },
@@ -1315,7 +1329,7 @@
       "zh_tw": "曼哈頓咖啡"
     },
     "aliases": [],
-    "score": 88,
+    "score": 90,
     "birthMonth": 3,
     "birthDay": 5
   },
@@ -1327,7 +1341,7 @@
       "zh_tw": "重砲"
     },
     "aliases": [],
-    "score": 89,
+    "score": 91,
     "birthMonth": 3,
     "birthDay": 24
   },
@@ -1363,7 +1377,7 @@
       "zh_tw": "玉藻十字"
     },
     "aliases": [],
-    "score": 149,
+    "score": 151,
     "birthMonth": 5,
     "birthDay": 23
   },
@@ -1375,7 +1389,7 @@
       "zh_tw": "青雲天空"
     },
     "aliases": [],
-    "score": 113,
+    "score": 114,
     "birthMonth": 4,
     "birthDay": 26
   },
@@ -1435,7 +1449,7 @@
       "zh_tw": "好歌劇"
     },
     "aliases": [],
-    "score": 123,
+    "score": 125,
     "birthMonth": 3,
     "birthDay": 13
   },
@@ -1459,7 +1473,7 @@
       "zh_tw": "目白麥昆"
     },
     "aliases": [],
-    "score": 293,
+    "score": 294,
     "birthMonth": 4,
     "birthDay": 3
   },
@@ -1519,7 +1533,7 @@
       "zh_tw": "伏特加"
     },
     "aliases": [],
-    "score": 41,
+    "score": 42,
     "birthMonth": 4,
     "birthDay": 4
   },
@@ -1543,7 +1557,7 @@
       "zh_tw": "小栗帽"
     },
     "aliases": [],
-    "score": 393,
+    "score": 395,
     "birthMonth": 3,
     "birthDay": 27
   },
@@ -1579,7 +1593,7 @@
       "zh_tw": "東海帝皇"
     },
     "aliases": [],
-    "score": 752,
+    "score": 753,
     "birthMonth": 4,
     "birthDay": 20
   },

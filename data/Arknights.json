@@ -25,7 +25,7 @@
       "zh_cn": "奥尔佳"
     },
     "aliases": [],
-    "score": 0,
+    "score": 1,
     "birthMonth": 12,
     "birthDay": 5
   },
@@ -38,6 +38,22 @@
     "score": 0,
     "birthMonth": 12,
     "birthDay": 27
+  },
+  {
+    "name": {
+      "en_us": "Renature",
+      "zh_cn": "初旬"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Roland",
+      "zh_cn": "罗兰"
+    },
+    "aliases": [],
+    "score": 0
   },
   {
     "name": {
@@ -214,7 +230,7 @@
       "zh_cn": "虎狼丸"
     },
     "aliases": [],
-    "score": 18,
+    "score": 19,
     "collab": true
   },
   {
@@ -223,7 +239,7 @@
       "zh_cn": "岳羽由加莉"
     },
     "aliases": [],
-    "score": 166,
+    "score": 170,
     "collab": true,
     "birthMonth": 10,
     "birthDay": 19
@@ -234,7 +250,7 @@
       "zh_cn": "埃癸斯"
     },
     "aliases": [],
-    "score": 171,
+    "score": 175,
     "collab": true,
     "birthMonth": 9,
     "birthDay": 10
@@ -245,12 +261,14 @@
       "zh_cn": "结城理"
     },
     "aliases": [],
-    "score": 245,
+    "score": 248,
     "collab": true
   },
   {
     "name": {
       "en_us": "Rhodes Island Recon",
+      "ja_jp": "ロドス隠密隊",
+      "ko_kr": "로도스 아일랜드 그림자 부대",
       "zh_cn": "罗德岛隐秘队"
     },
     "aliases": [],
@@ -360,7 +378,7 @@
       "zh_cn": "遥"
     },
     "aliases": [],
-    "score": 11,
+    "score": 12,
     "birthMonth": 10,
     "birthDay": 10
   },
@@ -485,7 +503,7 @@
       "zh_cn": "祐天寺若麦"
     },
     "aliases": [],
-    "score": 191,
+    "score": 190,
     "collab": true,
     "birthMonth": 6,
     "birthDay": 1
@@ -498,7 +516,7 @@
       "zh_cn": "三角初华"
     },
     "aliases": [],
-    "score": 381,
+    "score": 382,
     "collab": true,
     "birthMonth": 6,
     "birthDay": 26
@@ -511,7 +529,7 @@
       "zh_cn": "若叶睦"
     },
     "aliases": [],
-    "score": 811,
+    "score": 814,
     "collab": true,
     "birthMonth": 1,
     "birthDay": 14
@@ -524,7 +542,7 @@
       "zh_cn": "丰川祥子"
     },
     "aliases": [],
-    "score": 785,
+    "score": 787,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 14
@@ -612,7 +630,7 @@
       "zh_cn": "镜匠"
     },
     "aliases": [],
-    "score": 0,
+    "score": 1,
     "birthMonth": 8,
     "birthDay": 6
   },
@@ -690,6 +708,14 @@
   },
   {
     "name": {
+      "en_us": "Morpheus",
+      "zh_cn": "莫菲丝"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
       "en_us": "Tin Man",
       "ja_jp": "ブリキ",
       "ko_kr": "틴맨",
@@ -754,7 +780,7 @@
       "zh_cn": "齐尔查克"
     },
     "aliases": [],
-    "score": 60,
+    "score": 59,
     "collab": true,
     "birthMonth": 5,
     "birthDay": 18
@@ -793,7 +819,7 @@
       "zh_cn": "玛露西尔"
     },
     "aliases": [],
-    "score": 650,
+    "score": 652,
     "collab": true,
     "birthMonth": 4,
     "birthDay": 19
@@ -1127,7 +1153,7 @@
       "zh_cn": "薇薇安娜"
     },
     "aliases": [],
-    "score": 6,
+    "score": 7,
     "birthMonth": 7,
     "birthDay": 21
   },
@@ -1925,6 +1951,8 @@
   {
     "name": {
       "en_us": "Zinogre S Catapult",
+      "ja_jp": "ジンオウSカタパルト",
+      "ko_kr": "진오우S 캐터펄트",
       "zh_cn": "雷狼龙S空爆"
     },
     "aliases": [],
@@ -1935,6 +1963,8 @@
   {
     "name": {
       "en_us": "Violet Mizutsune Orchid",
+      "ja_jp": "焔狐竜オーキッド",
+      "ko_kr": "염호룡 오키드",
       "zh_cn": "焰狐龙梓兰"
     },
     "aliases": [],
@@ -3271,7 +3301,7 @@
       "zh_cn": "铃兰"
     },
     "aliases": [],
-    "score": 33,
+    "score": 34,
     "birthMonth": 10,
     "birthDay": 9
   },
@@ -4385,7 +4415,7 @@
       "zh_cn": "霜叶"
     },
     "aliases": [],
-    "score": 12,
+    "score": 13,
     "birthMonth": 5,
     "birthDay": 1
   },

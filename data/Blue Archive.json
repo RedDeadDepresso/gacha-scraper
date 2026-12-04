@@ -1,6 +1,20 @@
 [
   {
     "name": {
+      "en_us": "古畑, ラナ"
+    },
+    "aliases": [
+      "ラナ 古畑",
+      "ラナ",
+      "古畑ラナ",
+      "古畑 ラナ"
+    ],
+    "score": 8,
+    "birthMonth": 6,
+    "birthDay": 13
+  },
+  {
+    "name": {
       "en_us": "Saten, Ruiko",
       "ja_jp": "佐天, 涙子",
       "ko_kr": "사텐, 루이코",
@@ -19,7 +33,7 @@
       "佐天泪子",
       "佐天 泪子"
     ],
-    "score": 565,
+    "score": 573,
     "collab": true
   },
   {
@@ -101,9 +115,48 @@
       "奥空 绫音",
       "绫音"
     ],
-    "score": 13,
+    "score": 14,
     "birthMonth": 11,
     "birthDay": 12
+  },
+  {
+    "name": {
+      "en_us": "阿慈谷, ヒフミ"
+    },
+    "aliases": [
+      "ヒフミ 阿慈谷",
+      "阿慈谷ヒフミ",
+      "阿慈谷 ヒフミ"
+    ],
+    "score": 115,
+    "birthMonth": 11,
+    "birthDay": 27
+  },
+  {
+    "name": {
+      "en_us": "鬼怒川, カスミ"
+    },
+    "aliases": [
+      "カスミ 鬼怒川",
+      "鬼怒川カスミ",
+      "鬼怒川 カスミ"
+    ],
+    "score": 4,
+    "birthMonth": 5,
+    "birthDay": 24
+  },
+  {
+    "name": {
+      "en_us": "白洲, アズサ"
+    },
+    "aliases": [
+      "アズサ 白洲",
+      "白洲アズサ",
+      "白洲 アズサ"
+    ],
+    "score": 93,
+    "birthMonth": 12,
+    "birthDay": 26
   },
   {
     "name": {
@@ -365,7 +418,7 @@
       "勇美 枫",
       "枫"
     ],
-    "score": 5,
+    "score": 6,
     "birthMonth": 7,
     "birthDay": 9
   },
@@ -440,7 +493,7 @@
       "初音未来",
       "初音 未来"
     ],
-    "score": 2471,
+    "score": 2474,
     "collab": true,
     "birthMonth": 8,
     "birthDay": 31
@@ -525,7 +578,7 @@
       "天神山 音葵",
       "音葵"
     ],
-    "score": 8,
+    "score": 10,
     "birthMonth": 5,
     "birthDay": 20
   },
@@ -627,7 +680,7 @@
       "丹花 伊吹",
       "伊吹"
     ],
-    "score": 37,
+    "score": 40,
     "birthMonth": 4,
     "birthDay": 14
   },
@@ -730,7 +783,7 @@
       "佐城 智惠",
       "智惠"
     ],
-    "score": 3,
+    "score": 5,
     "birthMonth": 11,
     "birthDay": 10
   },
@@ -755,7 +808,7 @@
       "朝比奈 菲娜",
       "菲娜"
     ],
-    "score": 4,
+    "score": 5,
     "birthMonth": 11,
     "birthDay": 3
   },
@@ -947,9 +1000,51 @@
       "室笠 茜",
       "茜"
     ],
-    "score": 12,
+    "score": 13,
     "birthMonth": 4,
     "birthDay": 1
+  },
+  {
+    "name": {
+      "en_us": "椎名, ツムギ"
+    },
+    "aliases": [
+      "ツムギ 椎名",
+      "ツムギ",
+      "椎名ツムギ",
+      "椎名 ツムギ"
+    ],
+    "score": 3,
+    "birthMonth": 3,
+    "birthDay": 11
+  },
+  {
+    "name": {
+      "en_us": "二木, エリナ"
+    },
+    "aliases": [
+      "エリナ 二木",
+      "エリナ",
+      "二木エリナ",
+      "二木 エリナ"
+    ],
+    "score": 0,
+    "birthMonth": 2,
+    "birthDay": 8
+  },
+  {
+    "name": {
+      "en_us": "仁木, アンナ"
+    },
+    "aliases": [
+      "アンナ 仁木",
+      "アンナ",
+      "仁木アンナ",
+      "仁木 アンナ"
+    ],
+    "score": 3,
+    "birthMonth": 3,
+    "birthDay": 10
   },
   {
     "name": {
@@ -1045,7 +1140,7 @@
       "京极皋月",
       "京极 皋月"
     ],
-    "score": 12,
+    "score": 13,
     "birthMonth": 4,
     "birthDay": 10
   },
@@ -1089,7 +1184,7 @@
       "龙华妃咲",
       "龙华 妃咲"
     ],
-    "score": 95,
+    "score": 97,
     "birthMonth": 2,
     "birthDay": 19
   },
@@ -1150,7 +1245,7 @@
       "高仓胡桃",
       "高仓 胡桃"
     ],
-    "score": 9,
+    "score": 10,
     "birthMonth": 9,
     "birthDay": 30
   },
@@ -1178,7 +1273,7 @@
       "吉野 妮可",
       "妮可"
     ],
-    "score": 18,
+    "score": 19,
     "birthMonth": 2,
     "birthDay": 11
   },
@@ -1243,7 +1338,7 @@
       "zh_cn": "凯伊"
     },
     "aliases": [],
-    "score": 26,
+    "score": 29,
     "birthMonth": 3,
     "birthDay": 25
   },
@@ -1266,7 +1361,7 @@
       "调月莉音",
       "调月 莉音"
     ],
-    "score": 105,
+    "score": 106,
     "birthMonth": 6,
     "birthDay": 6
   },
@@ -1396,7 +1491,7 @@
       "樱井美代",
       "樱井 美代"
     ],
-    "score": 20,
+    "score": 21,
     "birthMonth": 8,
     "birthDay": 24
   },
@@ -1424,7 +1519,7 @@
       "板垣 庚",
       "庚"
     ],
-    "score": 15,
+    "score": 16,
     "birthMonth": 11,
     "birthDay": 2
   },
@@ -1452,7 +1547,7 @@
       "白尾 绘里",
       "绘里"
     ],
-    "score": 10,
+    "score": 11,
     "birthMonth": 10,
     "birthDay": 31
   },
@@ -1528,7 +1623,7 @@
       "橘 望",
       "望"
     ],
-    "score": 49,
+    "score": 51,
     "birthMonth": 6,
     "birthDay": 14
   },
@@ -1553,7 +1648,7 @@
       "橘 光",
       "光"
     ],
-    "score": 53,
+    "score": 55,
     "birthMonth": 6,
     "birthDay": 14
   },
@@ -1678,7 +1773,7 @@
       "元宫千秋",
       "元宫 千秋"
     ],
-    "score": 4,
+    "score": 5,
     "birthMonth": 9,
     "birthDay": 22
   },
@@ -1706,7 +1801,7 @@
       "鹿山 丽情",
       "丽情"
     ],
-    "score": 4
+    "score": 5
   },
   {
     "name": {
@@ -2041,7 +2136,7 @@
       "쇼쿠호미사키",
       "쇼쿠호 미사키"
     ],
-    "score": 607,
+    "score": 615,
     "collab": true
   },
   {
@@ -2061,7 +2156,7 @@
       "미사카미코토",
       "미사카 미코토"
     ],
-    "score": 2411,
+    "score": 2420,
     "collab": true,
     "birthMonth": 5,
     "birthDay": 2
@@ -2115,7 +2210,7 @@
       "仲正 一花",
       "一花"
     ],
-    "score": 24,
+    "score": 26,
     "birthMonth": 11,
     "birthDay": 11
   },
@@ -2187,7 +2282,7 @@
       "浦和花子",
       "浦和 花子"
     ],
-    "score": 24,
+    "score": 25,
     "birthMonth": 1,
     "birthDay": 3
   },
@@ -2342,7 +2437,7 @@
       "鬼方佳代子",
       "鬼方 佳代子"
     ],
-    "score": 78,
+    "score": 79,
     "birthMonth": 3,
     "birthDay": 17
   },
@@ -2367,7 +2462,7 @@
       "黑崎 小雪",
       "小雪"
     ],
-    "score": 16,
+    "score": 17,
     "birthMonth": 2,
     "birthDay": 14
   },
@@ -2478,7 +2573,7 @@
       "圣园 未花",
       "未花"
     ],
-    "score": 151,
+    "score": 153,
     "birthMonth": 5,
     "birthDay": 8
   },
@@ -2506,7 +2601,7 @@
       "苍森 美祢",
       "美祢"
     ],
-    "score": 7,
+    "score": 8,
     "birthMonth": 11,
     "birthDay": 23
   },
@@ -2580,7 +2675,7 @@
       "伊落玛丽",
       "伊落 玛丽"
     ],
-    "score": 68,
+    "score": 69,
     "birthMonth": 9,
     "birthDay": 12
   },
@@ -2631,7 +2726,7 @@
       "生盐 诺亚",
       "诺亚"
     ],
-    "score": 89,
+    "score": 90,
     "birthMonth": 4,
     "birthDay": 13
   },
@@ -2654,7 +2749,7 @@
       "白石歌原",
       "白石 歌原"
     ],
-    "score": 3,
+    "score": 4,
     "birthMonth": 11,
     "birthDay": 13
   },
@@ -2682,7 +2777,7 @@
       "春原 心奈",
       "心奈"
     ],
-    "score": 27,
+    "score": 28,
     "birthMonth": 6,
     "birthDay": 1
   },
@@ -2784,7 +2879,7 @@
       "十六夜野宫",
       "十六夜 野宫"
     ],
-    "score": 38,
+    "score": 39,
     "birthMonth": 9,
     "birthDay": 1
   },
@@ -2893,7 +2988,7 @@
       "霞泽 美游",
       "美游"
     ],
-    "score": 87,
+    "score": 88,
     "birthMonth": 7,
     "birthDay": 12
   },
@@ -2921,7 +3016,7 @@
       "月雪 宫子",
       "宫子"
     ],
-    "score": 69,
+    "score": 68,
     "birthMonth": 1,
     "birthDay": 7
   },
@@ -2949,7 +3044,7 @@
       "池仓 玛利娜",
       "玛利娜"
     ],
-    "score": 4,
+    "score": 5,
     "birthMonth": 11,
     "birthDay": 4
   },
@@ -3077,7 +3172,7 @@
       "浅黄睦月",
       "浅黄 睦月"
     ],
-    "score": 59,
+    "score": 60,
     "birthMonth": 7,
     "birthDay": 29
   },
@@ -3196,7 +3291,7 @@
       "下江 小春",
       "小春"
     ],
-    "score": 81,
+    "score": 82,
     "birthMonth": 4,
     "birthDay": 16
   },
@@ -3221,7 +3316,7 @@
       "白洲 梓",
       "梓"
     ],
-    "score": 94,
+    "score": 93,
     "birthMonth": 12,
     "birthDay": 26
   },
@@ -3276,7 +3371,7 @@
       "连河 切里诺",
       "切里诺"
     ],
-    "score": 12,
+    "score": 13,
     "birthMonth": 10,
     "birthDay": 27
   },
@@ -3332,7 +3427,7 @@
       "天童 爱丽丝",
       "爱丽丝"
     ],
-    "score": 133,
+    "score": 132,
     "birthMonth": 3,
     "birthDay": 25
   },
@@ -3388,7 +3483,7 @@
       "剑先 鹤城",
       "鹤城"
     ],
-    "score": 7,
+    "score": 8,
     "birthMonth": 6,
     "birthDay": 24
   },
@@ -3441,7 +3536,7 @@
       "春原 瞬",
       "瞬"
     ],
-    "score": 20,
+    "score": 21,
     "birthMonth": 2,
     "birthDay": 5
   },
@@ -3466,7 +3561,7 @@
       "砂狼 白子",
       "白子"
     ],
-    "score": 134,
+    "score": 135,
     "birthMonth": 5,
     "birthDay": 16
   },
@@ -3549,7 +3644,7 @@
       "小涂 真纪",
       "真纪"
     ],
-    "score": 29,
+    "score": 30,
     "birthMonth": 8,
     "birthDay": 1
   },
@@ -3604,7 +3699,7 @@
       "小鸟游星野",
       "小鸟游 星野"
     ],
-    "score": 151,
+    "score": 152,
     "birthMonth": 1,
     "birthDay": 2
   },
@@ -3632,7 +3727,7 @@
       "空崎 日奈",
       "日奈"
     ],
-    "score": 163,
+    "score": 165,
     "birthMonth": 2,
     "birthDay": 19
   },
@@ -3660,7 +3755,7 @@
       "阿慈谷 日富美",
       "日富美"
     ],
-    "score": 113,
+    "score": 115,
     "birthMonth": 11,
     "birthDay": 27
   },
@@ -3744,7 +3839,7 @@
       "陆八魔 阿露",
       "阿露"
     ],
-    "score": 65,
+    "score": 66,
     "birthMonth": 3,
     "birthDay": 12
   }

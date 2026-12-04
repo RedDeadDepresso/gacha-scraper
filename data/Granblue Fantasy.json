@@ -1,6 +1,42 @@
 [
   {
     "name": {
+      "en_us": "Veight (Holiday)",
+      "ja_jp": "ヴァイト",
+      "zh_cn": "斑特（圣诞）"
+    },
+    "aliases": [],
+    "score": 1
+  },
+  {
+    "name": {
+      "en_us": "Ra (Holiday)",
+      "ja_jp": "ラー",
+      "zh_cn": "拉（圣诞）"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Farrah (SSR)",
+      "ja_jp": "ファラ",
+      "zh_cn": "法拉"
+    },
+    "aliases": [],
+    "score": 2
+  },
+  {
+    "name": {
+      "en_us": "Ayer (Fire)",
+      "ja_jp": "アイル",
+      "zh_cn": "艾鲁（火）"
+    },
+    "aliases": [],
+    "score": 5
+  },
+  {
+    "name": {
       "en_us": "Eugen (SSR)",
       "ja_jp": "オイゲン",
       "zh_cn": "欧根"
@@ -235,7 +271,7 @@
       "zh_cn": "米卡波西"
     },
     "aliases": [],
-    "score": 0
+    "score": 1
   },
   {
     "name": {
@@ -364,7 +400,7 @@
       "zh_cn": "露莉亚"
     },
     "aliases": [],
-    "score": 74
+    "score": 75
   },
   {
     "name": {
@@ -498,7 +534,7 @@
       "zh_cn": "泽塔（圣诞）"
     },
     "aliases": [],
-    "score": 29
+    "score": 30
   },
   {
     "name": {
@@ -725,7 +761,7 @@
       "zh_cn": "可露瓦（浴衣）"
     },
     "aliases": [],
-    "score": 9
+    "score": 10
   },
   {
     "name": {
@@ -1645,7 +1681,7 @@
       "zh_cn": "泽塔（Grand）"
     },
     "aliases": [],
-    "score": 29
+    "score": 30
   },
   {
     "name": {
@@ -1831,7 +1867,7 @@
       "zh_cn": "斑比（浴衣）"
     },
     "aliases": [],
-    "score": 17
+    "score": 18
   },
   {
     "name": {
@@ -1945,7 +1981,7 @@
       "zh_cn": "可露瓦（水）"
     },
     "aliases": [],
-    "score": 9
+    "score": 10
   },
   {
     "name": {
@@ -2362,7 +2398,7 @@
       "ja_jp": "ジャンヌ"
     },
     "aliases": [],
-    "score": 24,
+    "score": 25,
     "collab": true
   },
   {
@@ -2399,7 +2435,7 @@
       "zh_cn": "克拉莉丝（泳装）"
     },
     "aliases": [],
-    "score": 13
+    "score": 14
   },
   {
     "name": {
@@ -2540,7 +2576,7 @@
       "zh_cn": "索菲娅（水）"
     },
     "aliases": [],
-    "score": 3
+    "score": 4
   },
   {
     "name": {
@@ -2583,7 +2619,7 @@
       "zh_cn": "席尔瓦（浴衣）"
     },
     "aliases": [],
-    "score": 4
+    "score": 5
   },
   {
     "name": {
@@ -2637,7 +2673,7 @@
       "zh_cn": "维拉（情人节）"
     },
     "aliases": [],
-    "score": 31
+    "score": 32
   },
   {
     "name": {
@@ -2921,7 +2957,7 @@
       "zh_cn": "古蕾雅（光）"
     },
     "aliases": [],
-    "score": 105,
+    "score": 106,
     "collab": true,
     "birthMonth": 11,
     "birthDay": 3
@@ -3141,7 +3177,7 @@
       "zh_cn": "安琪拉（泳装）"
     },
     "aliases": [],
-    "score": 10
+    "score": 11
   },
   {
     "name": {
@@ -3203,7 +3239,7 @@
       "zh_cn": "泽塔（水）"
     },
     "aliases": [],
-    "score": 29
+    "score": 30
   },
   {
     "name": {
@@ -3412,7 +3448,7 @@
       "zh_cn": "萝赛塔（万圣节）"
     },
     "aliases": [],
-    "score": 45
+    "score": 46
   },
   {
     "name": {
@@ -3517,7 +3553,7 @@
       "zh_cn": "席尔瓦（泳装）"
     },
     "aliases": [],
-    "score": 4
+    "score": 5
   },
   {
     "name": {
@@ -3581,7 +3617,7 @@
       "zh_cn": "阿米拉（泳装）"
     },
     "aliases": [],
-    "score": 63,
+    "score": 64,
     "collab": true
   },
   {
@@ -3943,7 +3979,7 @@
       "zh_cn": "维拉"
     },
     "aliases": [],
-    "score": 31
+    "score": 32
   },
   {
     "name": {
@@ -3977,7 +4013,7 @@
       "zh_cn": "贞德（Grand）"
     },
     "aliases": [],
-    "score": 24,
+    "score": 25,
     "collab": true
   },
   {
@@ -4116,7 +4152,7 @@
       "zh_cn": "布罗蒂娅（泳装）"
     },
     "aliases": [],
-    "score": 4
+    "score": 5
   },
   {
     "name": {
@@ -4246,7 +4282,7 @@
       "zh_cn": "鲁鲁修·兰佩路基"
     },
     "aliases": [],
-    "score": 1271,
+    "score": 1276,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 5
@@ -4278,7 +4314,7 @@
       "zh_cn": "枢木朱雀"
     },
     "aliases": [],
-    "score": 178,
+    "score": 177,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 10
@@ -4380,7 +4416,7 @@
       "zh_cn": "维拉（风）"
     },
     "aliases": [],
-    "score": 31
+    "score": 32
   },
   {
     "name": {
@@ -4389,7 +4425,7 @@
       "zh_cn": "可露瓦"
     },
     "aliases": [],
-    "score": 9
+    "score": 10
   },
   {
     "name": {
@@ -4506,7 +4542,7 @@
       "zh_cn": "赫尔艾斯（风）"
     },
     "aliases": [],
-    "score": 5
+    "score": 6
   },
   {
     "name": {
@@ -4533,7 +4569,7 @@
       "zh_cn": "克拉莉丝（情人节）"
     },
     "aliases": [],
-    "score": 13
+    "score": 14
   },
   {
     "name": {
@@ -4584,7 +4620,7 @@
       "zh_cn": "斯卡尔"
     },
     "aliases": [],
-    "score": 58,
+    "score": 59,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 3
@@ -4668,7 +4704,7 @@
       "zh_cn": "可可萝"
     },
     "aliases": [],
-    "score": 218,
+    "score": 219,
     "collab": true,
     "birthMonth": 5,
     "birthDay": 11
@@ -4680,7 +4716,7 @@
       "zh_cn": "佩可莉姆"
     },
     "aliases": [],
-    "score": 136,
+    "score": 137,
     "collab": true,
     "birthMonth": 3,
     "birthDay": 31
@@ -4813,7 +4849,7 @@
       "zh_cn": "席尔瓦（光）"
     },
     "aliases": [],
-    "score": 4
+    "score": 5
   },
   {
     "name": {
@@ -4874,7 +4910,7 @@
       "zh_cn": "古蕾雅（泳装）"
     },
     "aliases": [],
-    "score": 105,
+    "score": 106,
     "collab": true,
     "birthMonth": 11,
     "birthDay": 3
@@ -4973,7 +5009,7 @@
       "zh_cn": "萝赛塔（泳装）"
     },
     "aliases": [],
-    "score": 45
+    "score": 46
   },
   {
     "name": {
@@ -5106,7 +5142,7 @@
       "zh_cn": "布罗蒂娅"
     },
     "aliases": [],
-    "score": 4
+    "score": 5
   },
   {
     "name": {
@@ -5134,7 +5170,7 @@
       "zh_cn": "江户川柯南"
     },
     "aliases": [],
-    "score": 242,
+    "score": 244,
     "collab": true,
     "birthMonth": 5,
     "birthDay": 4
@@ -5164,7 +5200,7 @@
       "zh_cn": "贞德（泳装）"
     },
     "aliases": [],
-    "score": 24,
+    "score": 25,
     "collab": true
   },
   {
@@ -5299,7 +5335,7 @@
       "zh_cn": "泽塔"
     },
     "aliases": [],
-    "score": 29
+    "score": 30
   },
   {
     "name": {
@@ -5361,7 +5397,7 @@
       "zh_cn": "利威尔"
     },
     "aliases": [],
-    "score": 775,
+    "score": 779,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 25
@@ -5399,7 +5435,7 @@
       "zh_cn": "索菲娅"
     },
     "aliases": [],
-    "score": 3
+    "score": 4
   },
   {
     "name": {
@@ -5417,7 +5453,7 @@
       "zh_cn": "维拉（Grand）"
     },
     "aliases": [],
-    "score": 31
+    "score": 32
   },
   {
     "name": {
@@ -5488,7 +5524,7 @@
       "zh_cn": "斑比"
     },
     "aliases": [],
-    "score": 17
+    "score": 18
   },
   {
     "name": {
@@ -5496,7 +5532,7 @@
       "ja_jp": "木之本桜"
     },
     "aliases": [],
-    "score": 755,
+    "score": 758,
     "collab": true,
     "birthMonth": 4,
     "birthDay": 1
@@ -5590,7 +5626,7 @@
       "zh_cn": "古蕾雅"
     },
     "aliases": [],
-    "score": 105,
+    "score": 106,
     "collab": true,
     "birthMonth": 11,
     "birthDay": 3
@@ -5602,7 +5638,7 @@
       "zh_cn": "古蕾雅"
     },
     "aliases": [],
-    "score": 105,
+    "score": 106,
     "collab": true,
     "birthMonth": 11,
     "birthDay": 3
@@ -5694,7 +5730,7 @@
       "zh_cn": "可露瓦（泳装）"
     },
     "aliases": [],
-    "score": 9
+    "score": 10
   },
   {
     "name": {
@@ -5748,7 +5784,7 @@
       "zh_cn": "贞德"
     },
     "aliases": [],
-    "score": 24,
+    "score": 25,
     "collab": true
   },
   {
@@ -5810,7 +5846,7 @@
       "zh_cn": "克拉莉丝（光）"
     },
     "aliases": [],
-    "score": 13
+    "score": 14
   },
   {
     "name": {
@@ -5942,7 +5978,7 @@
       "zh_cn": "露莉亚"
     },
     "aliases": [],
-    "score": 74
+    "score": 75
   },
   {
     "name": {
@@ -5951,7 +5987,7 @@
       "zh_cn": "泽塔（暗）"
     },
     "aliases": [],
-    "score": 29
+    "score": 30
   },
   {
     "name": {
@@ -5978,7 +6014,7 @@
       "zh_cn": "露娜"
     },
     "aliases": [],
-    "score": 25,
+    "score": 24,
     "collab": true
   },
   {
@@ -6133,7 +6169,7 @@
       "zh_cn": "安琪拉"
     },
     "aliases": [],
-    "score": 10
+    "score": 11
   },
   {
     "name": {
@@ -6294,7 +6330,7 @@
       "ja_jp": "赤城みりあ"
     },
     "aliases": [],
-    "score": 235,
+    "score": 236,
     "collab": true,
     "birthMonth": 4,
     "birthDay": 14
@@ -6465,7 +6501,7 @@
       "zh_cn": "赫尔艾斯（泳装）"
     },
     "aliases": [],
-    "score": 5
+    "score": 6
   },
   {
     "name": {
@@ -6797,7 +6833,7 @@
       "zh_cn": "可露瓦"
     },
     "aliases": [],
-    "score": 9
+    "score": 10
   },
   {
     "name": {
@@ -6848,7 +6884,7 @@
       "zh_cn": "贞德（暗）"
     },
     "aliases": [],
-    "score": 24,
+    "score": 25,
     "collab": true
   },
   {
@@ -6912,7 +6948,7 @@
       "ja_jp": "輿水幸子"
     },
     "aliases": [],
-    "score": 70,
+    "score": 71,
     "collab": true,
     "birthMonth": 11,
     "birthDay": 25
@@ -7075,7 +7111,7 @@
       "zh_cn": "安琪拉"
     },
     "aliases": [],
-    "score": 10
+    "score": 11
   },
   {
     "name": {
@@ -7102,7 +7138,7 @@
       "zh_cn": "斯卡尔"
     },
     "aliases": [],
-    "score": 58,
+    "score": 59,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 3
@@ -7123,7 +7159,7 @@
       "zh_cn": "萝赛塔（Grand）"
     },
     "aliases": [],
-    "score": 45
+    "score": 46
   },
   {
     "name": {
@@ -7141,7 +7177,7 @@
       "zh_cn": "克拉莉丝（圣诞）"
     },
     "aliases": [],
-    "score": 13
+    "score": 14
   },
   {
     "name": {
@@ -7356,7 +7392,7 @@
       "zh_cn": "赫尔艾斯"
     },
     "aliases": [],
-    "score": 5
+    "score": 6
   },
   {
     "name": {
@@ -7442,7 +7478,7 @@
       "zh_cn": "斑比"
     },
     "aliases": [],
-    "score": 17
+    "score": 18
   },
   {
     "name": {
@@ -7476,7 +7512,7 @@
       "ja_jp": "白坂小梅"
     },
     "aliases": [],
-    "score": 46,
+    "score": 47,
     "collab": true,
     "birthMonth": 3,
     "birthDay": 28
@@ -7498,7 +7534,7 @@
       "ja_jp": "城ヶ崎莉嘉"
     },
     "aliases": [],
-    "score": 83,
+    "score": 84,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 30
@@ -7510,7 +7546,7 @@
       "zh_cn": "泽塔（泳装）"
     },
     "aliases": [],
-    "score": 29
+    "score": 30
   },
   {
     "name": {
@@ -7555,7 +7591,7 @@
       "zh_cn": "维拉（泳装）"
     },
     "aliases": [],
-    "score": 31
+    "score": 32
   },
   {
     "name": {
@@ -7625,7 +7661,7 @@
       "ja_jp": "ユーリ・ローウェル"
     },
     "aliases": [],
-    "score": 76,
+    "score": 77,
     "collab": true
   },
   {
@@ -7644,7 +7680,7 @@
       "zh_cn": "阿米拉"
     },
     "aliases": [],
-    "score": 63,
+    "score": 64,
     "collab": true
   },
   {
@@ -7715,7 +7751,7 @@
       "zh_cn": "席尔瓦"
     },
     "aliases": [],
-    "score": 4
+    "score": 5
   },
   {
     "name": {
@@ -7750,7 +7786,7 @@
       "zh_cn": "阿米拉"
     },
     "aliases": [],
-    "score": 63,
+    "score": 64,
     "collab": true
   },
   {
@@ -7851,7 +7887,7 @@
       "zh_cn": "克拉莉丝"
     },
     "aliases": [],
-    "score": 13
+    "score": 14
   },
   {
     "name": {
@@ -8030,7 +8066,7 @@
       "zh_cn": "维拉"
     },
     "aliases": [],
-    "score": 31
+    "score": 32
   },
   {
     "name": {
@@ -8133,7 +8169,7 @@
       "ja_jp": "リタ"
     },
     "aliases": [],
-    "score": 67,
+    "score": 68,
     "collab": true
   },
   {
@@ -8143,7 +8179,7 @@
       "zh_cn": "贞德"
     },
     "aliases": [],
-    "score": 24,
+    "score": 25,
     "collab": true
   },
   {
@@ -8181,7 +8217,7 @@
       "ja_jp": "城ヶ崎美嘉"
     },
     "aliases": [],
-    "score": 163,
+    "score": 164,
     "collab": true,
     "birthMonth": 11,
     "birthDay": 12
@@ -8202,7 +8238,7 @@
       "zh_cn": "泽塔"
     },
     "aliases": [],
-    "score": 29
+    "score": 30
   },
   {
     "name": {
@@ -8247,7 +8283,7 @@
       "zh_cn": "萝赛塔（圣诞）"
     },
     "aliases": [],
-    "score": 45
+    "score": 46
   },
   {
     "name": {
@@ -8274,7 +8310,7 @@
       "zh_cn": "索菲娅"
     },
     "aliases": [],
-    "score": 3
+    "score": 4
   },
   {
     "name": {
@@ -8404,7 +8440,7 @@
       "ja_jp": "渋谷凛"
     },
     "aliases": [],
-    "score": 328,
+    "score": 329,
     "collab": true,
     "birthMonth": 8,
     "birthDay": 10
@@ -8415,7 +8451,7 @@
       "ja_jp": "島村卯月"
     },
     "aliases": [],
-    "score": 241,
+    "score": 243,
     "collab": true,
     "birthMonth": 4,
     "birthDay": 24
@@ -8499,7 +8535,7 @@
       "zh_cn": "刻耳柏洛斯"
     },
     "aliases": [],
-    "score": 21,
+    "score": 22,
     "collab": true
   },
   {
@@ -8693,7 +8729,7 @@
       "zh_cn": "维拉"
     },
     "aliases": [],
-    "score": 31
+    "score": 32
   },
   {
     "name": {
@@ -8959,7 +8995,7 @@
       "zh_cn": "萝赛塔"
     },
     "aliases": [],
-    "score": 45
+    "score": 46
   },
   {
     "name": {

@@ -44,7 +44,7 @@
       "zh_tw": "薇斯納"
     },
     "aliases": [],
-    "score": 10,
+    "score": 11,
     "birthMonth": 2,
     "birthDay": 4
   },
@@ -58,9 +58,37 @@
       "zh_tw": "沃雅妮莎"
     },
     "aliases": [],
-    "score": 15,
+    "score": 16,
     "birthMonth": 3,
     "birthDay": 29
+  },
+  {
+    "name": {
+      "en_us": "Valeriy",
+      "ja_jp": "バレリー",
+      "ko_kr": "발레리",
+      "ru_ru": "Валерий",
+      "zh_cn": "瓦列里",
+      "zh_tw": "瓦列里"
+    },
+    "aliases": [],
+    "score": 0,
+    "birthMonth": 3,
+    "birthDay": 24
+  },
+  {
+    "name": {
+      "en_us": "Mitya",
+      "ja_jp": "ミティヤ",
+      "ko_kr": "미탸",
+      "ru_ru": "Митя",
+      "zh_cn": "米提亚",
+      "zh_tw": "米提亞"
+    },
+    "aliases": [],
+    "score": 2,
+    "birthMonth": 2,
+    "birthDay": 8
   },
   {
     "name": {
@@ -114,7 +142,7 @@
       "zh_tw": "莉奈婭"
     },
     "aliases": [],
-    "score": 11,
+    "score": 10,
     "birthMonth": 5,
     "birthDay": 23
   },
@@ -562,7 +590,7 @@
       "zh_tw": "阿蕾奇諾"
     },
     "aliases": [],
-    "score": 21,
+    "score": 22,
     "birthMonth": 8,
     "birthDay": 22
   },
@@ -576,7 +604,7 @@
       "zh_tw": "希格雯"
     },
     "aliases": [],
-    "score": 14,
+    "score": 15,
     "birthMonth": 3,
     "birthDay": 30
   },
@@ -660,7 +688,7 @@
       "zh_tw": "芙寧娜"
     },
     "aliases": [],
-    "score": 99,
+    "score": 100,
     "birthMonth": 10,
     "birthDay": 13
   },
@@ -884,7 +912,7 @@
       "zh_tw": "納西妲"
     },
     "aliases": [],
-    "score": 70,
+    "score": 72,
     "birthMonth": 10,
     "birthDay": 27
   },
@@ -1249,7 +1277,7 @@
       "zh_tw": "楓原萬葉"
     },
     "aliases": [],
-    "score": 35,
+    "score": 36,
     "birthMonth": 10,
     "birthDay": 29
   },
@@ -1319,7 +1347,7 @@
       "zh_tw": "刻晴"
     },
     "aliases": [],
-    "score": 110,
+    "score": 111,
     "birthMonth": 11,
     "birthDay": 20
   },
@@ -1333,7 +1361,7 @@
       "zh_tw": "莫娜"
     },
     "aliases": [],
-    "score": 56,
+    "score": 57,
     "birthMonth": 8,
     "birthDay": 31
   },
@@ -1375,7 +1403,7 @@
       "zh_tw": "甘雨"
     },
     "aliases": [],
-    "score": 99,
+    "score": 100,
     "birthMonth": 12,
     "birthDay": 2
   },
@@ -1459,7 +1487,7 @@
       "zh_tw": "菲謝爾"
     },
     "aliases": [],
-    "score": 61,
+    "score": 60,
     "birthMonth": 5,
     "birthDay": 27
   },
@@ -1473,7 +1501,7 @@
       "zh_tw": "鍾離"
     },
     "aliases": [],
-    "score": 42,
+    "score": 43,
     "birthMonth": 12,
     "birthDay": 31
   },
@@ -1571,7 +1599,7 @@
       "zh_tw": "溫迪"
     },
     "aliases": [],
-    "score": 42,
+    "score": 41,
     "birthMonth": 6,
     "birthDay": 16
   },
@@ -1585,7 +1613,7 @@
       "zh_tw": "安柏"
     },
     "aliases": [],
-    "score": 36,
+    "score": 35,
     "birthMonth": 8,
     "birthDay": 10
   },

@@ -1,6 +1,13 @@
 [
   {
     "name": {
+      "en_us": "卡萝"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
       "en_us": "破坏者"
     },
     "aliases": [],
@@ -25,7 +32,7 @@
       "en_us": "代理人"
     },
     "aliases": [],
-    "score": 0
+    "score": 1
   },
   {
     "name": {
@@ -41,7 +48,7 @@
       "zh_cn": "伊格蕾塔"
     },
     "aliases": [],
-    "score": 0
+    "score": 1
   },
   {
     "name": {
@@ -54,10 +61,13 @@
   {
     "name": {
       "en_us": "Koleda",
-      "zh_cn": "克莱妲"
+      "ja_jp": "コレダ",
+      "ko_kr": "콜레다",
+      "zh_cn": "克莱妲",
+      "zh_tw": "克萊妲"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {
@@ -185,7 +195,7 @@
       "zh_tw": "海倫"
     },
     "aliases": [],
-    "score": 0
+    "score": 1
   },
   {
     "name": {
@@ -196,7 +206,7 @@
       "zh_tw": "威瑪西娜"
     },
     "aliases": [],
-    "score": 0
+    "score": 1
   },
   {
     "name": {

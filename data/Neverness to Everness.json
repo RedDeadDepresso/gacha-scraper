@@ -9,7 +9,9 @@
       "zh_tw": "曳爾沐"
     },
     "aliases": [],
-    "score": 1
+    "score": 3,
+    "birthMonth": 9,
+    "birthDay": 3
   },
   {
     "name": {
@@ -41,17 +43,13 @@
   },
   {
     "name": {
-      "en_us": "Linko",
-      "ja_jp": "リンコ",
-      "ko_kr": "링코",
-      "ru_ru": "Линко",
-      "zh_cn": "Exe",
-      "zh_tw": "靈可"
+      "en_us": "Exe",
+      "ru_ru": "Экзе"
     },
     "aliases": [],
-    "score": 1,
-    "birthMonth": 2,
-    "birthDay": 14
+    "score": 0,
+    "birthMonth": 12,
+    "birthDay": 9
   },
   {
     "name": {
@@ -66,6 +64,20 @@
     "score": 7,
     "birthMonth": 2,
     "birthDay": 28
+  },
+  {
+    "name": {
+      "en_us": "Linko",
+      "ja_jp": "リンコ",
+      "ko_kr": "링코",
+      "ru_ru": "Линко",
+      "zh_cn": "灵可",
+      "zh_tw": "靈可"
+    },
+    "aliases": [],
+    "score": 1,
+    "birthMonth": 2,
+    "birthDay": 14
   },
   {
     "name": {
@@ -105,7 +117,7 @@
       "zh_tw": "明音凜"
     },
     "aliases": [],
-    "score": 6,
+    "score": 7,
     "birthMonth": 5,
     "birthDay": 27
   },
@@ -357,7 +369,7 @@
       "zh_tw": "安魂曲"
     },
     "aliases": [],
-    "score": 16,
+    "score": 17,
     "birthMonth": 6,
     "birthDay": 26
   },

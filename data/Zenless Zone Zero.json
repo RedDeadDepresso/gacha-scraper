@@ -1,13 +1,35 @@
 [
   {
     "name": {
+      "en_us": "Robin",
+      "ja_jp": "ロビン",
+      "ko_kr": "로빈",
+      "zh_cn": "知更鸟"
+    },
+    "aliases": [],
+    "score": 41,
+    "collab": true
+  },
+  {
+    "name": {
+      "en_us": "Kafka",
+      "ja_jp": "カフカ",
+      "ko_kr": "카프카",
+      "zh_cn": "卡芙卡"
+    },
+    "aliases": [],
+    "score": 77,
+    "collab": true
+  },
+  {
+    "name": {
       "en_us": "Phoenix",
       "ja_jp": "フィオニー",
       "ko_kr": "피닉스",
       "zh_cn": "菲欧妮"
     },
     "aliases": [],
-    "score": 10,
+    "score": 11,
     "birthMonth": 10,
     "birthDay": 31
   },
@@ -43,9 +65,19 @@
       "zh_cn": "克拉蕾"
     },
     "aliases": [],
-    "score": 3,
+    "score": 4,
     "birthMonth": 7,
     "birthDay": 23
+  },
+  {
+    "name": {
+      "en_us": "Sunbringer",
+      "ja_jp": "サンブリンガー",
+      "ko_kr": "태양을 가져온 자",
+      "zh_cn": "挽昼"
+    },
+    "aliases": [],
+    "score": 2
   },
   {
     "name": {
@@ -55,7 +87,7 @@
       "zh_cn": "希格莉德"
     },
     "aliases": [],
-    "score": 3,
+    "score": 4,
     "birthMonth": 4,
     "birthDay": 23
   },
@@ -67,7 +99,7 @@
       "zh_cn": "蕾米埃尔"
     },
     "aliases": [],
-    "score": 25,
+    "score": 27,
     "birthMonth": 3,
     "birthDay": 14
   },
@@ -91,7 +123,7 @@
       "zh_cn": "维琳娜"
     },
     "aliases": [],
-    "score": 13,
+    "score": 15,
     "birthMonth": 9,
     "birthDay": 22
   },
@@ -173,7 +205,7 @@
       "zh_cn": "千夏"
     },
     "aliases": [],
-    "score": 27,
+    "score": 26,
     "birthMonth": 7,
     "birthDay": 18
   },
@@ -185,7 +217,7 @@
       "zh_cn": "琉音"
     },
     "aliases": [],
-    "score": 9,
+    "score": 10,
     "birthMonth": 5,
     "birthDay": 28
   },
@@ -245,7 +277,7 @@
       "zh_cn": "叶瞬光"
     },
     "aliases": [],
-    "score": 18,
+    "score": 19,
     "birthMonth": 1,
     "birthDay": 20
   },
@@ -317,7 +349,7 @@
       "zh_cn": "仪玄"
     },
     "aliases": [],
-    "score": 28,
+    "score": 29,
     "birthMonth": 12,
     "birthDay": 3
   },
@@ -365,7 +397,7 @@
       "zh_cn": "薇薇安"
     },
     "aliases": [],
-    "score": 46,
+    "score": 47,
     "birthMonth": 4,
     "birthDay": 10
   },
@@ -517,7 +549,7 @@
       "zh_cn": "艾莲"
     },
     "aliases": [],
-    "score": 41,
+    "score": 43,
     "birthMonth": 1,
     "birthDay": 4
   },
@@ -541,7 +573,7 @@
       "zh_cn": "柏妮思"
     },
     "aliases": [],
-    "score": 20,
+    "score": 21,
     "birthMonth": 5,
     "birthDay": 23
   },
@@ -635,7 +667,7 @@
       "zh_cn": "雅"
     },
     "aliases": [],
-    "score": 43,
+    "score": 44,
     "birthMonth": 6,
     "birthDay": 19
   },

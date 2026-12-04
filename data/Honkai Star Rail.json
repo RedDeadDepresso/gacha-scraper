@@ -19,6 +19,23 @@
   },
   {
     "name": {
+      "en_us": "Astra Yao"
+    },
+    "aliases": [],
+    "score": 25,
+    "collab": true,
+    "birthMonth": 1,
+    "birthDay": 31
+  },
+  {
+    "name": {
+      "en_us": "Ellen"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
       "en_us": "Aventurine • Waveflair",
       "ja_jp": "アベンチュリン・波と戯れる夏",
       "ko_kr": "어벤츄린•웨이브",
@@ -50,7 +67,7 @@
       "zh_tw": "星神★阿哈"
     },
     "aliases": [],
-    "score": 4
+    "score": 6
   },
   {
     "name": {
@@ -74,7 +91,7 @@
       "zh_tw": "吉爾伽美什"
     },
     "aliases": [],
-    "score": 533,
+    "score": 534,
     "collab": true
   },
   {
@@ -87,7 +104,7 @@
       "zh_tw": "遠坂凜"
     },
     "aliases": [],
-    "score": 1832,
+    "score": 1843,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 3
@@ -209,7 +226,7 @@
       "zh_tw": "長夜月"
     },
     "aliases": [],
-    "score": 23
+    "score": 22
   },
   {
     "name": {
@@ -269,7 +286,7 @@
       "zh_tw": "遐蝶"
     },
     "aliases": [],
-    "score": 37
+    "score": 38
   },
   {
     "name": {
@@ -341,7 +358,7 @@
       "zh_tw": "大黑塔"
     },
     "aliases": [],
-    "score": 21
+    "score": 23
   },
   {
     "name": {
@@ -425,7 +442,7 @@
       "zh_tw": "流螢"
     },
     "aliases": [],
-    "score": 102
+    "score": 103
   },
   {
     "name": {
@@ -473,7 +490,7 @@
       "zh_tw": "花火"
     },
     "aliases": [],
-    "score": 67
+    "score": 68
   },
   {
     "name": {
@@ -509,7 +526,7 @@
       "zh_tw": "阮•梅"
     },
     "aliases": [],
-    "score": 27
+    "score": 28
   },
   {
     "name": {
@@ -951,7 +968,7 @@
       "ru_ru": "Арчер"
     },
     "aliases": [],
-    "score": 448,
+    "score": 449,
     "collab": true
   },
   {
@@ -974,7 +991,7 @@
       "zh_tw": "黑塔"
     },
     "aliases": [],
-    "score": 31
+    "score": 33
   },
   {
     "name": {
@@ -1022,7 +1039,7 @@
       "zh_tw": "卡芙卡"
     },
     "aliases": [],
-    "score": 76
+    "score": 77
   },
   {
     "name": {
@@ -1076,7 +1093,7 @@
       "三月七 (存护)",
       "三月七 (存護)"
     ],
-    "score": 75,
+    "score": 76,
     "birthMonth": 3,
     "birthDay": 7
   }
