@@ -1,0 +1,81 @@
+name: Scrape gacha data
+
+on:
+  schedule:
+    # Every Monday at 03:00 UTC
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write # push the updated data
+  actions: write # trigger build-index.yml (pushes made with GITHUB_TOKEN don't trigger it)
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      # The Bangumi dump is ~450 MB. The scraper only re-downloads it when
+      # aux/latest.json changes, so keep it between runs.
+      - name: Restore Bangumi dump cache
+        uses: actions/cache@v4
+        with:
+          path: bangumi_dump
+          key: bangumi-dump-${{ github.run_id }}
+          restore-keys: bangumi-dump-
+
+      # Girls Frontline 2 is rendered with headless Chromium (Playwright).
+      # The scraper downloads Chromium itself; the system libraries come from here.
+      - name: Install Chromium system libraries
+        run: npx --yes playwright install-deps chromium
+
+      # Games listed in -skip are left untouched (their source blocks GitHub's
+      # IPs). Keep running them locally with `go run .` and commit the result.
+      # Don't fail yet: some games may have updated even if one scraper failed,
+      # so commit what we have first and report the failure at the end.
+      - name: Run scrapers
+        id: scrape
+        run: |
+          set +e
+          go run . -skip "Onmyoji"
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push changes
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data config/etags.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "chore: weekly scrape $(date -u +%Y-%m-%d)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # Pushes made with GITHUB_TOKEN don't start other workflows, but
+      # workflow_dispatch is allowed, so rebuild and publish the index explicitly.
+      - name: Build and publish index
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build-index.yml --ref "${GITHUB_REF_NAME}"
+
+      - name: Fail if a scraper failed
+        if: steps.scrape.outputs.exit_code != '0'
+        run: |
+          echo "::error::One or more scrapers failed (see the 'Run scrapers' step)."
+          exit 1

@@ -8,6 +8,7 @@ import (
 	"flag"
 	"log"
 	"os"
+	"strings"
 
 	"github.com/reddeaddepresso/gacha-character-scraper/bangumi"
 	"github.com/reddeaddepresso/gacha-character-scraper/scrapers"
@@ -43,7 +44,14 @@ var registry = []scrapers.Scraper{
 func main() {
 	bangumiDir := flag.String("bangumi-dir", "bangumi_dump", "where the Bangumi dump is downloaded to (git-ignored)")
 	noBangumi := flag.Bool("no-bangumi", false, "do not download the Bangumi dump: scores and collab flags are not updated")
+	skip := flag.String("skip", "", "comma-separated games to leave untouched (their data/*.json is kept as is), e.g. \"Onmyoji\"")
 	flag.Parse()
+	skipped := map[string]bool{}
+	for _, g := range strings.Split(*skip, ",") {
+		if g = strings.TrimSpace(g); g != "" {
+			skipped[g] = true
+		}
+	}
 
 	series, err := scrapers.LoadSeries()
 	if err != nil {
@@ -72,6 +80,10 @@ func main() {
 	for _, s := range registry {
 		if !contains(games, s.Name()) {
 			log.Printf("[%s] not in config/series.json, skipping", s.Name())
+			continue
+		}
+		if skipped[s.Name()] {
+			log.Printf("[%s] skipped (-skip)", s.Name())
 			continue
 		}
 		existing, err := scrapers.LoadData(dataDir, s.Name())
