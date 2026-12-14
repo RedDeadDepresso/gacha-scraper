@@ -1,6 +1,16 @@
 [
   {
     "name": {
+      "en_us": "Sky",
+      "ja_jp": "スカイ",
+      "zh_cn": "思凯",
+      "zh_tw": "思凱"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
       "en_us": "Scarlet: Goddeath",
       "ja_jp": "紅蓮：神殺",
       "zh_cn": "红莲:弑神",
@@ -270,7 +280,7 @@
       "zh_tw": "瀧奈"
     },
     "aliases": [],
-    "score": 658,
+    "score": 659,
     "collab": true,
     "birthMonth": 8,
     "birthDay": 2
@@ -283,7 +293,7 @@
       "zh_tw": "千束"
     },
     "aliases": [],
-    "score": 914,
+    "score": 915,
     "collab": true,
     "birthMonth": 9,
     "birthDay": 23
@@ -605,7 +615,7 @@
       "zh_tw": "零（二期）"
     },
     "aliases": [],
-    "score": 1869,
+    "score": 1874,
     "collab": true,
     "birthMonth": 3,
     "birthDay": 30
@@ -801,7 +811,7 @@
       "zh_tw": "零（一期）"
     },
     "aliases": [],
-    "score": 1869,
+    "score": 1874,
     "collab": true,
     "birthMonth": 3,
     "birthDay": 30
@@ -827,7 +837,7 @@
       "zh_tw": "美里"
     },
     "aliases": [],
-    "score": 742,
+    "score": 745,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 8
@@ -981,7 +991,7 @@
       "zh_tw": "雷姆"
     },
     "aliases": [],
-    "score": 1179,
+    "score": 1180,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 2
@@ -1007,7 +1017,7 @@
       "zh_tw": "愛蜜莉雅"
     },
     "aliases": [],
-    "score": 1212,
+    "score": 1214,
     "collab": true,
     "birthMonth": 9,
     "birthDay": 23
@@ -1197,7 +1207,7 @@
       "en_us": "A2"
     },
     "aliases": [],
-    "score": 161,
+    "score": 162,
     "collab": true
   },
   {
@@ -1205,7 +1215,7 @@
       "en_us": "2B"
     },
     "aliases": [],
-    "score": 410,
+    "score": 412,
     "collab": true
   },
   {
@@ -1406,7 +1416,7 @@
       "zh_tw": "帕瓦"
     },
     "aliases": [],
-    "score": 376,
+    "score": 377,
     "collab": true
   },
   {

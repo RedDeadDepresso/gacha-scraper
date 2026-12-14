@@ -53,7 +53,10 @@
   {
     "name": {
       "en_us": "Asteria",
-      "zh_cn": "阿斯缇亚"
+      "ja_jp": "アステリア",
+      "ko_kr": "아스테리아",
+      "zh_cn": "阿斯缇亚",
+      "zh_tw": "阿斯緹亞"
     },
     "aliases": [],
     "score": 1
@@ -162,7 +165,7 @@
       "zh_tw": "夏安"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {

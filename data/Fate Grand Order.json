@@ -4,7 +4,7 @@
       "en_us": "タマモアリア"
     },
     "aliases": [],
-    "score": 27
+    "score": 29
   },
   {
     "name": {
@@ -35,7 +35,7 @@
       "ja_jp": "キングプロテア・オルタ"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -85,14 +85,14 @@
       "ja_jp": "グレイ・リリィ"
     },
     "aliases": [],
-    "score": 3
+    "score": 4
   },
   {
     "name": {
       "en_us": "グレイ・リリィ"
     },
     "aliases": [],
-    "score": 3
+    "score": 4
   },
   {
     "name": {
@@ -108,7 +108,7 @@
       "ja_jp": "ウルズ"
     },
     "aliases": [],
-    "score": 3
+    "score": 4
   },
   {
     "name": {
@@ -150,7 +150,7 @@
       "en_us": "デメテル"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -158,7 +158,7 @@
       "ja_jp": "フローラ"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -166,7 +166,7 @@
       "ja_jp": "蛇女房"
     },
     "aliases": [],
-    "score": 5
+    "score": 6
   },
   {
     "name": {
@@ -296,7 +296,7 @@
       "美遊",
       "Miyu"
     ],
-    "score": 257,
+    "score": 258,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 20
@@ -489,7 +489,7 @@
       "zh_tw": "婁希"
     },
     "aliases": [],
-    "score": 7
+    "score": 8
   },
   {
     "name": {
@@ -533,7 +533,7 @@
       "zh_tw": "岸波白野"
     },
     "aliases": [],
-    "score": 38,
+    "score": 39,
     "collab": true
   },
   {
@@ -545,7 +545,7 @@
       "zh_tw": "岸波白野"
     },
     "aliases": [],
-    "score": 38,
+    "score": 39,
     "collab": true
   },
   {
@@ -651,7 +651,7 @@
       "zh_tw": "久遠寺有珠"
     },
     "aliases": [],
-    "score": 939,
+    "score": 946,
     "collab": true,
     "birthMonth": 9,
     "birthDay": 30
@@ -667,7 +667,7 @@
     "aliases": [
       "Shizuki Soujuurou"
     ],
-    "score": 336,
+    "score": 338,
     "collab": true,
     "birthMonth": 4,
     "birthDay": 12
@@ -681,7 +681,7 @@
       "zh_tw": "蒼崎青子"
     },
     "aliases": [],
-    "score": 889,
+    "score": 894,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 7
@@ -799,7 +799,7 @@
       "zh_tw": "源賴光／丑御前"
     },
     "aliases": [],
-    "score": 0,
+    "score": 1,
     "collab": true
   },
   {
@@ -844,7 +844,7 @@
       "zh_tw": "雜賀孫一"
     },
     "aliases": [],
-    "score": 5
+    "score": 6
   },
   {
     "name": {
@@ -890,7 +890,7 @@
       "zh_tw": "杉谷善住坊"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {
@@ -912,7 +912,7 @@
       "zh_tw": "旺吉娜"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {
@@ -974,7 +974,7 @@
       "クロエ",
       "Chloe"
     ],
-    "score": 139,
+    "score": 140,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 20
@@ -1516,7 +1516,7 @@
       "zh_tw": "瑪麗．安寧"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {
@@ -1527,7 +1527,7 @@
       "zh_tw": "大黑天"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {
@@ -1538,7 +1538,7 @@
       "zh_tw": "超級班揚"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {
@@ -1664,7 +1664,7 @@
       "zh_tw": "謎之蘭丸X"
     },
     "aliases": [],
-    "score": 5
+    "score": 6
   },
   {
     "name": {
@@ -1736,7 +1736,7 @@
     "aliases": [
       "Caenis"
     ],
-    "score": 8
+    "score": 9
   },
   {
     "name": {
@@ -1762,7 +1762,7 @@
     "aliases": [
       "Leonardo da Vinci"
     ],
-    "score": 43
+    "score": 42
   },
   {
     "name": {
@@ -1865,7 +1865,7 @@
       "zh_tw": "芭班．希"
     },
     "aliases": [],
-    "score": 34
+    "score": 35
   },
   {
     "name": {
@@ -1953,7 +1953,7 @@
       "zh_tw": "平景清"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -2089,7 +2089,7 @@
     "aliases": [
       "Murasaki Shikibu"
     ],
-    "score": 23
+    "score": 24
   },
   {
     "name": {
@@ -2152,7 +2152,7 @@
     "aliases": [
       "Illyasviel von Einzbern"
     ],
-    "score": 85,
+    "score": 89,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 20
@@ -2239,7 +2239,7 @@
       "zh_tw": "凱妮絲"
     },
     "aliases": [],
-    "score": 8
+    "score": 9
   },
   {
     "name": {
@@ -2401,7 +2401,7 @@
       "アルトリア",
       "Altria"
     ],
-    "score": 2225
+    "score": 2227
   },
   {
     "name": {
@@ -2544,7 +2544,7 @@
       "zh_tw": "李奧納多．達．文西"
     },
     "aliases": [],
-    "score": 43
+    "score": 42
   },
   {
     "name": {
@@ -2647,7 +2647,7 @@
       "zh_tw": "吉娜可=加里吉利"
     },
     "aliases": [],
-    "score": 0
+    "score": 1
   },
   {
     "name": {
@@ -2727,7 +2727,7 @@
       "zh_tw": "紫式部"
     },
     "aliases": [],
-    "score": 23
+    "score": 24
   },
   {
     "name": {
@@ -2738,7 +2738,7 @@
       "zh_tw": "美遊．艾蒂菲爾特"
     },
     "aliases": [],
-    "score": 257,
+    "score": 258,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 20
@@ -3392,7 +3392,7 @@
     "aliases": [
       "Minamoto-no-Raikou"
     ],
-    "score": 48
+    "score": 49
   },
   {
     "name": {
@@ -3485,7 +3485,7 @@
       "zh_tw": "保羅．班揚"
     },
     "aliases": [],
-    "score": 8
+    "score": 9
   },
   {
     "name": {
@@ -3619,7 +3619,7 @@
       "zh_tw": "茶茶"
     },
     "aliases": [],
-    "score": 8
+    "score": 9
   },
   {
     "name": {
@@ -3776,7 +3776,7 @@
       "zh_tw": "豹人"
     },
     "aliases": [],
-    "score": 6
+    "score": 7
   },
   {
     "name": {
@@ -3899,7 +3899,7 @@
       "zh_tw": "克洛伊．馮．愛因茲貝倫"
     },
     "aliases": [],
-    "score": 139,
+    "score": 140,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 20
@@ -3913,7 +3913,7 @@
       "zh_tw": "伊莉雅絲菲爾．馮．愛因茲貝倫"
     },
     "aliases": [],
-    "score": 85,
+    "score": 89,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 20
@@ -4005,7 +4005,7 @@
       "zh_tw": "阿爾托莉亞．潘德拉剛"
     },
     "aliases": [],
-    "score": 2225
+    "score": 2227
   },
   {
     "name": {
@@ -4029,7 +4029,7 @@
       "zh_tw": "李奧納多．達．文西"
     },
     "aliases": [],
-    "score": 43
+    "score": 42
   },
   {
     "name": {
@@ -4117,7 +4117,7 @@
       "zh_tw": "阿爾托莉亞．潘德拉剛"
     },
     "aliases": [],
-    "score": 2225
+    "score": 2227
   },
   {
     "name": {
@@ -4174,7 +4174,7 @@
       "zh_tw": "源賴光"
     },
     "aliases": [],
-    "score": 48
+    "score": 49
   },
   {
     "name": {
@@ -4421,7 +4421,7 @@
     "aliases": [
       "Ryougi Shiki"
     ],
-    "score": 1699,
+    "score": 1701,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 17
@@ -4435,7 +4435,7 @@
       "zh_tw": "兩儀式"
     },
     "aliases": [],
-    "score": 1699,
+    "score": 1701,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 17
@@ -4642,7 +4642,7 @@
       "zh_tw": "阿爾托莉亞．潘德拉剛〔聖誕Alter〕"
     },
     "aliases": [],
-    "score": 2225
+    "score": 2227
   },
   {
     "name": {
@@ -4790,7 +4790,7 @@
       "zh_tw": "俄里翁"
     },
     "aliases": [],
-    "score": 12
+    "score": 13
   },
   {
     "name": {
@@ -5453,7 +5453,7 @@
       "zh_tw": "阿爾托莉亞．潘德拉剛"
     },
     "aliases": [],
-    "score": 2225
+    "score": 2227
   },
   {
     "name": {
@@ -5478,7 +5478,7 @@
       "zh_tw": "蒼崎青子"
     },
     "aliases": [],
-    "score": 889,
+    "score": 894,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 7
@@ -5488,7 +5488,7 @@
       "en_us": "フローラ"
     },
     "aliases": [],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -5514,7 +5514,7 @@
       "en_us": "タマモアリア"
     },
     "aliases": [],
-    "score": 27
+    "score": 29
   },
   {
     "name": {
@@ -5564,7 +5564,7 @@
       "デメテル",
       "Demeter"
     ],
-    "score": 2
+    "score": 3
   },
   {
     "name": {
@@ -5647,7 +5647,7 @@
       "ja_jp": "ムリアン"
     },
     "aliases": [],
-    "score": 1
+    "score": 2
   },
   {
     "name": {
@@ -5892,7 +5892,7 @@
       "ja_jp": "駒姫"
     },
     "aliases": [],
-    "score": 4
+    "score": 5
   },
   {
     "name": {
@@ -5924,7 +5924,7 @@
       "ja_jp": "アルクェイド・ブリュンスタッド"
     },
     "aliases": [],
-    "score": 621,
+    "score": 623,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 25
@@ -5991,7 +5991,7 @@
       "ja_jp": "妖精騎士トリスタン"
     },
     "aliases": [],
-    "score": 34
+    "score": 35
   },
   {
     "name": {
@@ -6127,7 +6127,7 @@
       "ja_jp": "大いなる石像神"
     },
     "aliases": [],
-    "score": 0
+    "score": 1
   },
   {
     "name": {

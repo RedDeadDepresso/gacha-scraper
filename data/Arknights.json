@@ -45,7 +45,9 @@
       "zh_cn": "初旬"
     },
     "aliases": [],
-    "score": 0
+    "score": 0,
+    "birthMonth": 2,
+    "birthDay": 25
   },
   {
     "name": {
@@ -53,7 +55,9 @@
       "zh_cn": "罗兰"
     },
     "aliases": [],
-    "score": 0
+    "score": 0,
+    "birthMonth": 4,
+    "birthDay": 1
   },
   {
     "name": {
@@ -143,7 +147,7 @@
       "zh_cn": "可露希尔"
     },
     "aliases": [],
-    "score": 15,
+    "score": 16,
     "birthMonth": 12,
     "birthDay": 10
   },
@@ -261,7 +265,7 @@
       "zh_cn": "结城理"
     },
     "aliases": [],
-    "score": 248,
+    "score": 250,
     "collab": true
   },
   {
@@ -447,7 +451,7 @@
       "zh_cn": "蕾缪安"
     },
     "aliases": [],
-    "score": 19,
+    "score": 20,
     "birthMonth": 5,
     "birthDay": 21
   },
@@ -529,7 +533,7 @@
       "zh_cn": "若叶睦"
     },
     "aliases": [],
-    "score": 814,
+    "score": 813,
     "collab": true,
     "birthMonth": 1,
     "birthDay": 14
@@ -542,7 +546,7 @@
       "zh_cn": "丰川祥子"
     },
     "aliases": [],
-    "score": 787,
+    "score": 789,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 14
@@ -712,7 +716,9 @@
       "zh_cn": "莫菲丝"
     },
     "aliases": [],
-    "score": 0
+    "score": 2,
+    "birthMonth": 4,
+    "birthDay": 4
   },
   {
     "name": {
@@ -780,7 +786,7 @@
       "zh_cn": "齐尔查克"
     },
     "aliases": [],
-    "score": 59,
+    "score": 60,
     "collab": true,
     "birthMonth": 5,
     "birthDay": 18
@@ -793,7 +799,7 @@
       "zh_cn": "森西"
     },
     "aliases": [],
-    "score": 74,
+    "score": 75,
     "collab": true,
     "birthMonth": 10,
     "birthDay": 2
@@ -806,7 +812,7 @@
       "zh_cn": "莱欧斯"
     },
     "aliases": [],
-    "score": 114,
+    "score": 115,
     "collab": true,
     "birthMonth": 11,
     "birthDay": 26
@@ -819,7 +825,7 @@
       "zh_cn": "玛露西尔"
     },
     "aliases": [],
-    "score": 652,
+    "score": 654,
     "collab": true,
     "birthMonth": 4,
     "birthDay": 19
@@ -2326,7 +2332,7 @@
       "zh_cn": "予愿安洁莉娜"
     },
     "aliases": [],
-    "score": 4,
+    "score": 5,
     "birthMonth": 5,
     "birthDay": 14
   },

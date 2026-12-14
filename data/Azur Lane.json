@@ -1,9 +1,47 @@
 [
   {
     "name": {
+      "en_us": "Kersaint META",
+      "ja_jp": "ケルサン(META)",
+      "zh_cn": "凯尔圣·META",
+      "zh_tw": "凱爾聖·META"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Imperatritsa Mariya",
+      "ja_jp": "インペラトリッツァ・マリーヤ",
+      "zh_cn": "玛丽亚皇后"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Sinop",
+      "ja_jp": "シノープ",
+      "zh_cn": "锡诺普"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Molotov",
+      "ja_jp": "モロトフ",
+      "zh_cn": "莫洛托夫"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
       "en_us": "Miriella Angel Paratroopers/Mikari",
       "ja_jp": "ミリエラ 天使空挺隊/美花莉",
-      "zh_cn": "美莉艾拉 天使空降队/美花莉"
+      "zh_cn": "美莉艾拉 天使空降队/美花莉",
+      "zh_tw": "美莉艾拉 天使空降隊/美花莉"
     },
     "aliases": [],
     "score": 0
@@ -12,7 +50,8 @@
     "name": {
       "en_us": "Liliel Angel Paratroopers/Ririsa",
       "ja_jp": "リリエル 天使空挺隊/リリサ",
-      "zh_cn": "莉莉艾露 天使空降队/理理沙"
+      "zh_cn": "莉莉艾露 天使空降队/理理沙",
+      "zh_tw": "莉莉艾露 天使空降隊/理理沙"
     },
     "aliases": [],
     "score": 0
@@ -250,7 +289,7 @@
       "en_us": "2B"
     },
     "aliases": [],
-    "score": 410,
+    "score": 412,
     "collab": true
   },
   {
@@ -258,7 +297,7 @@
       "en_us": "A2"
     },
     "aliases": [],
-    "score": 161,
+    "score": 162,
     "collab": true
   },
   {
@@ -770,7 +809,7 @@
       "zh_tw": "時崎狂三"
     },
     "aliases": [],
-    "score": 1052,
+    "score": 1054,
     "collab": true,
     "birthMonth": 6,
     "birthDay": 10
@@ -804,7 +843,7 @@
       "zh_tw": "鳶一折紙"
     },
     "aliases": [],
-    "score": 571,
+    "score": 572,
     "collab": true,
     "birthMonth": 11,
     "birthDay": 11
@@ -880,7 +919,7 @@
       "zh_cn": "琉·璃昂"
     },
     "aliases": [],
-    "score": 320,
+    "score": 321,
     "collab": true
   },
   {
@@ -1547,7 +1586,7 @@
       "zh_cn": "古手川唯"
     },
     "aliases": [],
-    "score": 324,
+    "score": 323,
     "collab": true,
     "birthMonth": 5,
     "birthDay": 3
@@ -1573,7 +1612,7 @@
       "zh_tw": "金色闇影"
     },
     "aliases": [],
-    "score": 683,
+    "score": 685,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 24
@@ -1586,7 +1625,7 @@
       "zh_tw": "茉茉·貝莉雅·戴比路克"
     },
     "aliases": [],
-    "score": 640,
+    "score": 642,
     "collab": true,
     "birthMonth": 8,
     "birthDay": 8
@@ -1599,7 +1638,7 @@
       "zh_tw": "娜娜·阿絲達·戴比路克"
     },
     "aliases": [],
-    "score": 177,
+    "score": 178,
     "collab": true,
     "birthMonth": 8,
     "birthDay": 8
@@ -1611,7 +1650,7 @@
       "zh_cn": "菈菈·撒塔琳·戴比路克"
     },
     "aliases": [],
-    "score": 303,
+    "score": 304,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 7
@@ -2911,7 +2950,7 @@
       "zh_cn": "怨仇"
     },
     "aliases": [],
-    "score": 4,
+    "score": 5,
     "birthMonth": 12,
     "birthDay": 10
   },
@@ -3867,7 +3906,7 @@
       "zh_tw": "飛鳥川千瀨"
     },
     "aliases": [],
-    "score": 140,
+    "score": 141,
     "collab": true,
     "birthMonth": 9,
     "birthDay": 6
@@ -3880,7 +3919,7 @@
       "zh_tw": "南夢芽"
     },
     "aliases": [],
-    "score": 836,
+    "score": 837,
     "collab": true,
     "birthMonth": 8,
     "birthDay": 1
@@ -3912,7 +3951,7 @@
       "zh_tw": "新條茜"
     },
     "aliases": [],
-    "score": 678,
+    "score": 680,
     "collab": true,
     "birthMonth": 1,
     "birthDay": 2
@@ -3925,7 +3964,7 @@
       "zh_tw": "寶多六花"
     },
     "aliases": [],
-    "score": 1144,
+    "score": 1146,
     "collab": true,
     "birthMonth": 12,
     "birthDay": 5
@@ -4128,7 +4167,7 @@
       "zh_tw": "水瀨伊織"
     },
     "aliases": [],
-    "score": 223,
+    "score": 224,
     "collab": true,
     "birthMonth": 5,
     "birthDay": 5
@@ -4140,7 +4179,7 @@
       "zh_cn": "如月千早"
     },
     "aliases": [],
-    "score": 509,
+    "score": 510,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 25
@@ -4152,7 +4191,7 @@
       "zh_cn": "天海春香"
     },
     "aliases": [],
-    "score": 669,
+    "score": 670,
     "collab": true,
     "birthMonth": 4,
     "birthDay": 3
@@ -4683,7 +4722,7 @@
       "zh_cn": "海咲"
     },
     "aliases": [],
-    "score": 37,
+    "score": 38,
     "collab": true,
     "birthMonth": 7,
     "birthDay": 7
@@ -5396,7 +5435,7 @@
     "aliases": [
       "かすみ"
     ],
-    "score": 46,
+    "score": 47,
     "collab": true,
     "birthMonth": 2,
     "birthDay": 23
