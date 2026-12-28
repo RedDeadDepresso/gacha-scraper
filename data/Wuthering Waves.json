@@ -86,6 +86,17 @@
   },
   {
     "name": {
+      "en_us": "Lucielle",
+      "ja_jp": "ルシェル",
+      "ko_kr": "루시엘",
+      "zh_cn": "露希尔",
+      "zh_tw": "露希爾"
+    },
+    "aliases": [],
+    "score": 1
+  },
+  {
+    "name": {
       "en_us": "Lily",
       "ja_jp": "リリー",
       "ko_kr": "릴리",
@@ -466,6 +477,17 @@
     "score": 1,
     "birthMonth": 7,
     "birthDay": 8
+  },
+  {
+    "name": {
+      "en_us": "Anna",
+      "ja_jp": "アンナ",
+      "ko_kr": "안나",
+      "zh_cn": "安娜",
+      "zh_tw": "安娜"
+    },
+    "aliases": [],
+    "score": 0
   },
   {
     "name": {

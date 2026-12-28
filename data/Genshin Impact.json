@@ -22,6 +22,20 @@
   },
   {
     "name": {
+      "en_us": "Anastasya",
+      "ja_jp": "アナスターシャ",
+      "ko_kr": "아나스타샤",
+      "ru_ru": "Анастасия",
+      "zh_cn": "安娜丝塔夏",
+      "zh_tw": "安娜絲塔夏"
+    },
+    "aliases": [],
+    "score": 9,
+    "birthMonth": 12,
+    "birthDay": 22
+  },
+  {
+    "name": {
       "en_us": "Alyosha",
       "ja_jp": "アリョーシャ",
       "ko_kr": "알료샤",
@@ -32,6 +46,20 @@
     "aliases": [],
     "score": 2,
     "birthMonth": 2,
+    "birthDay": 9
+  },
+  {
+    "name": {
+      "en_us": "Danica",
+      "ja_jp": "ダニカ",
+      "ko_kr": "다니카",
+      "ru_ru": "Даника",
+      "zh_cn": "达妮卡",
+      "zh_tw": "達妮卡"
+    },
+    "aliases": [],
+    "score": 2,
+    "birthMonth": 4,
     "birthDay": 9
   },
   {

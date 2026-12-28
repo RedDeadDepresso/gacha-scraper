@@ -1,9 +1,40 @@
 [
   {
     "name": {
+      "en_us": "Nozuchi",
+      "ja_jp": "ノヅチ"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Mapra",
+      "ja_jp": "マプラ"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Kumbhira (Holiday)",
+      "ja_jp": "クビラ"
+    },
+    "aliases": [],
+    "score": 3
+  },
+  {
+    "name": {
+      "en_us": "Nehan (Holiday)",
+      "ja_jp": "ネハン"
+    },
+    "aliases": [],
+    "score": 1
+  },
+  {
+    "name": {
       "en_us": "Veight (Holiday)",
-      "ja_jp": "ヴァイト",
-      "zh_cn": "斑特（圣诞）"
+      "ja_jp": "ヴァイト"
     },
     "aliases": [],
     "score": 1
@@ -11,8 +42,7 @@
   {
     "name": {
       "en_us": "Ra (Holiday)",
-      "ja_jp": "ラー",
-      "zh_cn": "拉（圣诞）"
+      "ja_jp": "ラー"
     },
     "aliases": [],
     "score": 0
@@ -20,8 +50,7 @@
   {
     "name": {
       "en_us": "Farrah (SSR)",
-      "ja_jp": "ファラ",
-      "zh_cn": "法拉"
+      "ja_jp": "ファラ"
     },
     "aliases": [],
     "score": 2
@@ -29,8 +58,7 @@
   {
     "name": {
       "en_us": "Ayer (Fire)",
-      "ja_jp": "アイル",
-      "zh_cn": "艾鲁（火）"
+      "ja_jp": "アイル"
     },
     "aliases": [],
     "score": 5
@@ -38,8 +66,7 @@
   {
     "name": {
       "en_us": "Eugen (SSR)",
-      "ja_jp": "オイゲン",
-      "zh_cn": "欧根"
+      "ja_jp": "オイゲン"
     },
     "aliases": [],
     "score": 5
@@ -47,8 +74,7 @@
   {
     "name": {
       "en_us": "Id",
-      "ja_jp": "イド",
-      "zh_cn": "伊德"
+      "ja_jp": "イド"
     },
     "aliases": [],
     "score": 0
@@ -56,8 +82,7 @@
   {
     "name": {
       "en_us": "Randall (Halloween)",
-      "ja_jp": "ランドル",
-      "zh_cn": "兰德尔（万圣节）"
+      "ja_jp": "ランドル"
     },
     "aliases": [],
     "score": 1
@@ -65,8 +90,7 @@
   {
     "name": {
       "en_us": "Azusa (Halloween)",
-      "ja_jp": "アズサ",
-      "zh_cn": "梓（万圣节）"
+      "ja_jp": "アズサ"
     },
     "aliases": [],
     "score": 0
@@ -74,8 +98,7 @@
   {
     "name": {
       "en_us": "Ewiyar (Halloween)",
-      "ja_jp": "イーウィヤ",
-      "zh_cn": "伊维亚（万圣节）"
+      "ja_jp": "イーウィヤ"
     },
     "aliases": [],
     "score": 0
@@ -83,8 +106,7 @@
   {
     "name": {
       "en_us": "Alba",
-      "ja_jp": "アルバ",
-      "zh_cn": "阿尔芭"
+      "ja_jp": "アルバ"
     },
     "aliases": [],
     "score": 0
@@ -92,8 +114,7 @@
   {
     "name": {
       "en_us": "Vaseraga (Grand)",
-      "ja_jp": "バザラガ",
-      "zh_cn": "巴萨拉卡（Grand）"
+      "ja_jp": "バザラガ"
     },
     "aliases": [],
     "score": 0
@@ -109,8 +130,7 @@
   {
     "name": {
       "en_us": "Uruki (Wind)",
-      "ja_jp": "ウルキ",
-      "zh_cn": "乌露琪（风）"
+      "ja_jp": "ウルキ"
     },
     "aliases": [],
     "score": 0
@@ -118,8 +138,7 @@
   {
     "name": {
       "en_us": "Mordred",
-      "ja_jp": "モルドレッド",
-      "zh_cn": "莫德雷德"
+      "ja_jp": "モルドレッド"
     },
     "aliases": [],
     "score": 0
@@ -127,8 +146,7 @@
   {
     "name": {
       "en_us": "Bhadra",
-      "ja_jp": "バドラ",
-      "zh_cn": "巴多拉"
+      "ja_jp": "バドラ"
     },
     "aliases": [],
     "score": 0
@@ -136,8 +154,7 @@
   {
     "name": {
       "en_us": "Seox (Summer)",
-      "ja_jp": "シス",
-      "zh_cn": "希斯（泳装）"
+      "ja_jp": "シス"
     },
     "aliases": [],
     "score": 2
@@ -145,8 +162,7 @@
   {
     "name": {
       "en_us": "Payila (Summer)",
-      "ja_jp": "ハイラ",
-      "zh_cn": "哈伊拉（泳装）"
+      "ja_jp": "ハイラ"
     },
     "aliases": [],
     "score": 2
@@ -154,8 +170,7 @@
   {
     "name": {
       "en_us": "You (Summer)",
-      "ja_jp": "ヨウ",
-      "zh_cn": "容（泳装）"
+      "ja_jp": "ヨウ"
     },
     "aliases": [],
     "score": 1
@@ -163,8 +178,7 @@
   {
     "name": {
       "en_us": "Gwynne (Yukata)",
-      "ja_jp": "グウィン",
-      "zh_cn": "古茵（浴衣）"
+      "ja_jp": "グウィン"
     },
     "aliases": [],
     "score": 0
@@ -196,8 +210,7 @@
   {
     "name": {
       "en_us": "Ichigo Kurosaki",
-      "ja_jp": "黒崎一護",
-      "zh_cn": "黑崎一护"
+      "ja_jp": "黒崎一護"
     },
     "aliases": [],
     "score": 0
@@ -205,8 +218,7 @@
   {
     "name": {
       "en_us": "Atman (Summer)",
-      "ja_jp": "アートマン",
-      "zh_cn": "阿特曼（泳装）"
+      "ja_jp": "アートマン"
     },
     "aliases": [],
     "score": 0
@@ -214,8 +226,7 @@
   {
     "name": {
       "en_us": "Osiris (Yukata)",
-      "ja_jp": "オシリス",
-      "zh_cn": "奥西里斯（浴衣）"
+      "ja_jp": "オシリス"
     },
     "aliases": [],
     "score": 0
@@ -223,8 +234,7 @@
   {
     "name": {
       "en_us": "Europa (Formal)",
-      "ja_jp": "エウロペ",
-      "zh_cn": "欧罗巴（礼服）"
+      "ja_jp": "エウロペ"
     },
     "aliases": [],
     "score": 5
@@ -240,8 +250,7 @@
   {
     "name": {
       "en_us": "Notus",
-      "ja_jp": "ノトス",
-      "zh_cn": "诺托斯"
+      "ja_jp": "ノトス"
     },
     "aliases": [],
     "score": 0
@@ -249,8 +258,7 @@
   {
     "name": {
       "en_us": "Shao (SSR)",
-      "ja_jp": "シャオ",
-      "zh_cn": "箫"
+      "ja_jp": "シャオ"
     },
     "aliases": [],
     "score": 0
@@ -258,8 +266,7 @@
   {
     "name": {
       "en_us": "Io (SSR)",
-      "ja_jp": "イオ",
-      "zh_cn": "伊欧"
+      "ja_jp": "イオ"
     },
     "aliases": [],
     "score": 26
@@ -267,8 +274,7 @@
   {
     "name": {
       "en_us": "Mikaboshi",
-      "ja_jp": "ミカボシ",
-      "zh_cn": "米卡波西"
+      "ja_jp": "ミカボシ"
     },
     "aliases": [],
     "score": 1
@@ -316,8 +322,7 @@
   {
     "name": {
       "en_us": "Felluca",
-      "ja_jp": "フェルルカ",
-      "zh_cn": "菲露露卡"
+      "ja_jp": "フェルルカ"
     },
     "aliases": [],
     "score": 0
@@ -325,8 +330,7 @@
   {
     "name": {
       "en_us": "Fylkis",
-      "ja_jp": "フィルキス",
-      "zh_cn": "菲尔基丝"
+      "ja_jp": "フィルキス"
     },
     "aliases": [],
     "score": 0
@@ -342,8 +346,7 @@
   {
     "name": {
       "en_us": "Echidna",
-      "ja_jp": "エキドナ",
-      "zh_cn": "艾奇多娜"
+      "ja_jp": "エキドナ"
     },
     "aliases": [],
     "score": 0
@@ -351,8 +354,7 @@
   {
     "name": {
       "en_us": "Alliah (Yukata)",
-      "ja_jp": "アリア",
-      "zh_cn": "阿莉亚（浴衣）"
+      "ja_jp": "アリア"
     },
     "aliases": [],
     "score": 0
@@ -360,8 +362,7 @@
   {
     "name": {
       "en_us": "Anthuria (Summer)",
-      "ja_jp": "アンスリア",
-      "zh_cn": "安苏莉娅（泳装）"
+      "ja_jp": "アンスリア"
     },
     "aliases": [],
     "score": 0
@@ -369,8 +370,7 @@
   {
     "name": {
       "en_us": "Eustace (Yukata)",
-      "ja_jp": "ユーステス",
-      "zh_cn": "尤斯缇斯（浴衣）"
+      "ja_jp": "ユーステス"
     },
     "aliases": [],
     "score": 1
@@ -378,8 +378,7 @@
   {
     "name": {
       "en_us": "Apollonia (Summer)",
-      "ja_jp": "アポロニア",
-      "zh_cn": "阿波罗尼亚（泳装）"
+      "ja_jp": "アポロニア"
     },
     "aliases": [],
     "score": 0
@@ -387,8 +386,7 @@
   {
     "name": {
       "en_us": "Octavia",
-      "ja_jp": "オクタヴィア",
-      "zh_cn": "奥克塔维亚"
+      "ja_jp": "オクタヴィア"
     },
     "aliases": [],
     "score": 0
@@ -396,8 +394,7 @@
   {
     "name": {
       "en_us": "Lyria (Event SSR)",
-      "ja_jp": "ルリア",
-      "zh_cn": "露莉亚"
+      "ja_jp": "ルリア"
     },
     "aliases": [],
     "score": 76
@@ -413,8 +410,7 @@
   {
     "name": {
       "en_us": "Walfrid",
-      "ja_jp": "ヴァルフリート",
-      "zh_cn": "瓦尔弗利德"
+      "ja_jp": "ヴァルフリート"
     },
     "aliases": [],
     "score": 0
@@ -422,8 +418,7 @@
   {
     "name": {
       "en_us": "Gawain (Valentine)",
-      "ja_jp": "ガウェイン",
-      "zh_cn": "高文（情人节）"
+      "ja_jp": "ガウェイン"
     },
     "aliases": [],
     "score": 0
@@ -431,8 +426,7 @@
   {
     "name": {
       "en_us": "Wamdus (Valentine)",
-      "ja_jp": "ワムデュス",
-      "zh_cn": "瓦姆杜斯（情人节）"
+      "ja_jp": "ワムデュス"
     },
     "aliases": [],
     "score": 0
@@ -440,8 +434,7 @@
   {
     "name": {
       "en_us": "Arriet (Light)",
-      "ja_jp": "アンリエット",
-      "zh_cn": "安丽特（光）"
+      "ja_jp": "アンリエット"
     },
     "aliases": [],
     "score": 0
@@ -449,8 +442,7 @@
   {
     "name": {
       "en_us": "McCoy",
-      "ja_jp": "マッコイ",
-      "zh_cn": "麦考伊"
+      "ja_jp": "マッコイ"
     },
     "aliases": [],
     "score": 0
@@ -458,8 +450,7 @@
   {
     "name": {
       "en_us": "Constance",
-      "ja_jp": "コンスタンツィア",
-      "zh_cn": "康斯坦琪亚"
+      "ja_jp": "コンスタンツィア"
     },
     "aliases": [],
     "score": 0
@@ -467,8 +458,7 @@
   {
     "name": {
       "en_us": "Lulou Holou",
-      "ja_jp": "ルロウホロウ",
-      "zh_cn": "露萝赫萝"
+      "ja_jp": "ルロウホロウ"
     },
     "aliases": [],
     "score": 0
@@ -476,8 +466,7 @@
   {
     "name": {
       "en_us": "Sandira",
-      "ja_jp": "サンチラ",
-      "zh_cn": "桑琪拉"
+      "ja_jp": "サンチラ"
     },
     "aliases": [],
     "score": 1
@@ -485,8 +474,7 @@
   {
     "name": {
       "en_us": "Caesar",
-      "ja_jp": "シーザー",
-      "zh_cn": "凯撒"
+      "ja_jp": "シーザー"
     },
     "aliases": [],
     "score": 0
@@ -494,8 +482,7 @@
   {
     "name": {
       "en_us": "Amaterasu",
-      "ja_jp": "アマテラス",
-      "zh_cn": "天照"
+      "ja_jp": "アマテラス"
     },
     "aliases": [],
     "score": 0
@@ -503,8 +490,7 @@
   {
     "name": {
       "en_us": "Bhaisa",
-      "ja_jp": "バイシュラ",
-      "zh_cn": "拜修拉"
+      "ja_jp": "バイシュラ"
     },
     "aliases": [],
     "score": 0
@@ -512,8 +498,7 @@
   {
     "name": {
       "en_us": "Darydara",
-      "ja_jp": "ダリダラ",
-      "zh_cn": "达里达拉"
+      "ja_jp": "ダリダラ"
     },
     "aliases": [],
     "score": 0
@@ -521,8 +506,7 @@
   {
     "name": {
       "en_us": "Maria Theresa (Holiday)",
-      "ja_jp": "マリア・テレサ",
-      "zh_cn": "玛利亚・特蕾莎（圣诞）"
+      "ja_jp": "マリア・テレサ"
     },
     "aliases": [],
     "score": 0
@@ -530,8 +514,7 @@
   {
     "name": {
       "en_us": "Zeta (Holiday)",
-      "ja_jp": "ゼタ",
-      "zh_cn": "泽塔（圣诞）"
+      "ja_jp": "ゼタ"
     },
     "aliases": [],
     "score": 30
@@ -539,8 +522,7 @@
   {
     "name": {
       "en_us": "Bennu (Holiday)",
-      "ja_jp": "ベンヌ",
-      "zh_cn": "本努（圣诞）"
+      "ja_jp": "ベンヌ"
     },
     "aliases": [],
     "score": 0
@@ -548,8 +530,7 @@
   {
     "name": {
       "en_us": "Reinhardtzar (Holiday)",
-      "ja_jp": "ラインハルザ",
-      "zh_cn": "莱茵哈撒（圣诞）"
+      "ja_jp": "ラインハルザ"
     },
     "aliases": [],
     "score": 1
@@ -589,8 +570,7 @@
   {
     "name": {
       "en_us": "Chichiri (Water)",
-      "ja_jp": "チチリ",
-      "zh_cn": "琪琪莉（水）"
+      "ja_jp": "チチリ"
     },
     "aliases": [],
     "score": 0
@@ -598,8 +578,7 @@
   {
     "name": {
       "en_us": "Metera (Grand)",
-      "ja_jp": "メーテラ",
-      "zh_cn": "美黛拉（Grand）"
+      "ja_jp": "メーテラ"
     },
     "aliases": [],
     "score": 0
@@ -607,8 +586,7 @@
   {
     "name": {
       "en_us": "Tien (Halloween)",
-      "ja_jp": "エッセル",
-      "zh_cn": "艾瑟尔（万圣节）"
+      "ja_jp": "エッセル"
     },
     "aliases": [],
     "score": 4
@@ -616,8 +594,7 @@
   {
     "name": {
       "en_us": "Lancelot (Halloween)",
-      "ja_jp": "ランスロット",
-      "zh_cn": "兰斯洛特（万圣节）"
+      "ja_jp": "ランスロット"
     },
     "aliases": [],
     "score": 5
@@ -625,8 +602,7 @@
   {
     "name": {
       "en_us": "Vajra (Halloween)",
-      "ja_jp": "ヴァジラ",
-      "zh_cn": "瓦姬拉（万圣节）"
+      "ja_jp": "ヴァジラ"
     },
     "aliases": [],
     "score": 11
@@ -634,8 +610,7 @@
   {
     "name": {
       "en_us": "Danua (SSR)",
-      "ja_jp": "ダヌア",
-      "zh_cn": "妲奴亚"
+      "ja_jp": "ダヌア"
     },
     "aliases": [],
     "score": 0
@@ -643,8 +618,7 @@
   {
     "name": {
       "en_us": "Lamorak",
-      "ja_jp": "ラモラック",
-      "zh_cn": "拉莫拉克"
+      "ja_jp": "ラモラック"
     },
     "aliases": [],
     "score": 0
@@ -676,8 +650,7 @@
   {
     "name": {
       "en_us": "Sariel",
-      "ja_jp": "サリエル",
-      "zh_cn": "沙利叶"
+      "ja_jp": "サリエル"
     },
     "aliases": [],
     "score": 0
@@ -685,8 +658,7 @@
   {
     "name": {
       "en_us": "Catura (Summer)",
-      "ja_jp": "シャトラ",
-      "zh_cn": "夏托拉（泳装）"
+      "ja_jp": "シャトラ"
     },
     "aliases": [],
     "score": 3
@@ -694,8 +666,7 @@
   {
     "name": {
       "en_us": "Haaselia (Summer)",
-      "ja_jp": "ハーゼリーラ",
-      "zh_cn": "哈泽丽拉（泳装）"
+      "ja_jp": "ハーゼリーラ"
     },
     "aliases": [],
     "score": 0
@@ -703,8 +674,7 @@
   {
     "name": {
       "en_us": "Killua",
-      "ja_jp": "キルア",
-      "zh_cn": "奇犽"
+      "ja_jp": "キルア"
     },
     "aliases": [],
     "score": 0
@@ -712,8 +682,7 @@
   {
     "name": {
       "en_us": "Chrollo",
-      "ja_jp": "クロロ",
-      "zh_cn": "库洛洛"
+      "ja_jp": "クロロ"
     },
     "aliases": [],
     "score": 0
@@ -721,8 +690,7 @@
   {
     "name": {
       "en_us": "Kurapika",
-      "ja_jp": "クラピカ",
-      "zh_cn": "酷拉皮卡"
+      "ja_jp": "クラピカ"
     },
     "aliases": [],
     "score": 0
@@ -730,8 +698,7 @@
   {
     "name": {
       "en_us": "Gon",
-      "ja_jp": "ゴン",
-      "zh_cn": "小杰"
+      "ja_jp": "ゴン"
     },
     "aliases": [],
     "score": 0
@@ -739,8 +706,7 @@
   {
     "name": {
       "en_us": "Cassius (Summer)",
-      "ja_jp": "カシウス",
-      "zh_cn": "卡西乌斯（泳装）"
+      "ja_jp": "カシウス"
     },
     "aliases": [],
     "score": 0
@@ -748,8 +714,7 @@
   {
     "name": {
       "en_us": "Lich (Summer)",
-      "ja_jp": "リッチ",
-      "zh_cn": "莉琪（泳装）"
+      "ja_jp": "リッチ"
     },
     "aliases": [],
     "score": 3
@@ -757,8 +722,7 @@
   {
     "name": {
       "en_us": "Korwa (Yukata)",
-      "ja_jp": "コルワ",
-      "zh_cn": "可露瓦（浴衣）"
+      "ja_jp": "コルワ"
     },
     "aliases": [],
     "score": 10
@@ -766,8 +730,7 @@
   {
     "name": {
       "en_us": "Atum (Summer)",
-      "ja_jp": "アトゥム",
-      "zh_cn": "阿图姆（泳装）"
+      "ja_jp": "アトゥム"
     },
     "aliases": [],
     "score": 0
@@ -775,8 +738,7 @@
   {
     "name": {
       "en_us": "Fraux (Formal)",
-      "ja_jp": "フラウ",
-      "zh_cn": "芙劳（礼服）"
+      "ja_jp": "フラウ"
     },
     "aliases": [],
     "score": 2
@@ -784,8 +746,7 @@
   {
     "name": {
       "en_us": "Ilsa (Formal)",
-      "ja_jp": "イルザ",
-      "zh_cn": "伊尔莎（礼服）"
+      "ja_jp": "イルザ"
     },
     "aliases": [],
     "score": 4
@@ -793,8 +754,7 @@
   {
     "name": {
       "en_us": "Grimnir (Dark)",
-      "ja_jp": "グリームニル",
-      "zh_cn": "格里姆尼尔（暗）"
+      "ja_jp": "グリームニル"
     },
     "aliases": [],
     "score": 4
@@ -818,8 +778,7 @@
   {
     "name": {
       "en_us": "Siegfried (Grand)",
-      "ja_jp": "ジークフリート",
-      "zh_cn": "齐格飞（Grand）"
+      "ja_jp": "ジークフリート"
     },
     "aliases": [],
     "score": 4
@@ -827,8 +786,7 @@
   {
     "name": {
       "en_us": "Kou (Light)",
-      "ja_jp": "コウ",
-      "zh_cn": "蔻（光）"
+      "ja_jp": "コウ"
     },
     "aliases": [],
     "score": 3
@@ -852,8 +810,7 @@
   {
     "name": {
       "en_us": "Lavirita",
-      "ja_jp": "ラヴィリタ",
-      "zh_cn": "拉比利塔"
+      "ja_jp": "ラヴィリタ"
     },
     "aliases": [],
     "score": 0
@@ -861,8 +818,7 @@
   {
     "name": {
       "en_us": "Pijiu",
-      "ja_jp": "ピィジウ",
-      "zh_cn": "啤酒"
+      "ja_jp": "ピィジウ"
     },
     "aliases": [],
     "score": 0
@@ -878,8 +834,7 @@
   {
     "name": {
       "en_us": "Shukra",
-      "ja_jp": "シュクラ",
-      "zh_cn": "淑库拉"
+      "ja_jp": "シュクラ"
     },
     "aliases": [],
     "score": 0
@@ -887,8 +842,7 @@
   {
     "name": {
       "en_us": "Seofon (Yukata)",
-      "ja_jp": "シエテ",
-      "zh_cn": "希耶提（浴衣）"
+      "ja_jp": "シエテ"
     },
     "aliases": [],
     "score": 6
@@ -896,8 +850,7 @@
   {
     "name": {
       "en_us": "Vikala (Yukata)",
-      "ja_jp": "ビカラ",
-      "zh_cn": "碧卡拉（浴衣）"
+      "ja_jp": "ビカラ"
     },
     "aliases": [],
     "score": 26
@@ -905,8 +858,7 @@
   {
     "name": {
       "en_us": "Mahira (Summer)",
-      "ja_jp": "マキラ",
-      "zh_cn": "玛琪拉（泳装）"
+      "ja_jp": "マキラ"
     },
     "aliases": [],
     "score": 6
@@ -914,8 +866,7 @@
   {
     "name": {
       "en_us": "Lu Woh (Summer)",
-      "ja_jp": "ル・オー",
-      "zh_cn": "露·欧（泳装）"
+      "ja_jp": "ル・オー"
     },
     "aliases": [],
     "score": 0
@@ -923,8 +874,7 @@
   {
     "name": {
       "en_us": "Basara",
-      "ja_jp": "バサラ",
-      "zh_cn": "巴萨拉"
+      "ja_jp": "バサラ"
     },
     "aliases": [],
     "score": 0
@@ -932,8 +882,7 @@
   {
     "name": {
       "en_us": "Joy (Event SSR)",
-      "ja_jp": "ジョイ",
-      "zh_cn": "乔伊"
+      "ja_jp": "ジョイ"
     },
     "aliases": [],
     "score": 0
@@ -941,8 +890,7 @@
   {
     "name": {
       "en_us": "Tsukuyomi",
-      "ja_jp": "ツクヨミ",
-      "zh_cn": "月读"
+      "ja_jp": "ツクヨミ"
     },
     "aliases": [],
     "score": 0
@@ -950,8 +898,7 @@
   {
     "name": {
       "en_us": "Yuel (Grand)",
-      "ja_jp": "ユエル",
-      "zh_cn": "尤艾尔（Grand）"
+      "ja_jp": "ユエル"
     },
     "aliases": [],
     "score": 7
@@ -959,8 +906,7 @@
   {
     "name": {
       "en_us": "Makura (Valentine)",
-      "ja_jp": "マコラ",
-      "zh_cn": "玛蔻拉（情人节）"
+      "ja_jp": "マコラ"
     },
     "aliases": [],
     "score": 1
@@ -968,8 +914,7 @@
   {
     "name": {
       "en_us": "Lobelia (Valentine)",
-      "ja_jp": "ロベリア",
-      "zh_cn": "洛贝利亚（情人节）"
+      "ja_jp": "ロベリア"
     },
     "aliases": [],
     "score": 0
@@ -1009,8 +954,7 @@
   {
     "name": {
       "en_us": "Feena (Light)",
-      "ja_jp": "フィーナ",
-      "zh_cn": "菲娜（光）"
+      "ja_jp": "フィーナ"
     },
     "aliases": [],
     "score": 0
@@ -1018,8 +962,7 @@
   {
     "name": {
       "en_us": "Maleagant",
-      "ja_jp": "メレアガンス",
-      "zh_cn": "梅利甘斯"
+      "ja_jp": "メレアガンス"
     },
     "aliases": [],
     "score": 0
@@ -1027,8 +970,7 @@
   {
     "name": {
       "en_us": "Koku",
-      "ja_jp": "コク",
-      "zh_cn": "蔻刻"
+      "ja_jp": "コク"
     },
     "aliases": [],
     "score": 0
@@ -1036,8 +978,7 @@
   {
     "name": {
       "en_us": "Goblin Mage (SSR)",
-      "ja_jp": "ミニゴブ",
-      "zh_cn": "迷你哥布"
+      "ja_jp": "ミニゴブ"
     },
     "aliases": [],
     "score": 0
@@ -1045,8 +986,7 @@
   {
     "name": {
       "en_us": "Indala",
-      "ja_jp": "インダラ",
-      "zh_cn": "茵妲拉"
+      "ja_jp": "インダラ"
     },
     "aliases": [],
     "score": 1
@@ -1054,8 +994,7 @@
   {
     "name": {
       "en_us": "Raphael",
-      "ja_jp": "ラファエル",
-      "zh_cn": "拉斐尔"
+      "ja_jp": "ラファエル"
     },
     "aliases": [],
     "score": 1
@@ -1063,8 +1002,7 @@
   {
     "name": {
       "en_us": "Aletheia (Dark)",
-      "ja_jp": "アレーティア",
-      "zh_cn": "阿雷提亚（暗）"
+      "ja_jp": "アレーティア"
     },
     "aliases": [],
     "score": 1
@@ -1072,8 +1010,7 @@
   {
     "name": {
       "en_us": "Yatima",
-      "ja_jp": "ヤチマ",
-      "zh_cn": "雅琪玛"
+      "ja_jp": "ヤチマ"
     },
     "aliases": [],
     "score": 0
@@ -1081,8 +1018,7 @@
   {
     "name": {
       "en_us": "Payila (Event)",
-      "ja_jp": "ハイラ",
-      "zh_cn": "哈伊拉"
+      "ja_jp": "ハイラ"
     },
     "aliases": [],
     "score": 2
@@ -1090,8 +1026,7 @@
   {
     "name": {
       "en_us": "Feower (Holiday)",
-      "ja_jp": "カトル",
-      "zh_cn": "卡托尔（圣诞）"
+      "ja_jp": "カトル"
     },
     "aliases": [],
     "score": 2
@@ -1099,8 +1034,7 @@
   {
     "name": {
       "en_us": "Zooey (Holiday)",
-      "ja_jp": "ゾーイ",
-      "zh_cn": "佐伊（圣诞）"
+      "ja_jp": "ゾーイ"
     },
     "aliases": [],
     "score": 7
@@ -1108,8 +1042,7 @@
   {
     "name": {
       "en_us": "Yggdrasil (Holiday)",
-      "ja_jp": "ユグドラシル",
-      "zh_cn": "尤格多拉希尔（圣诞）"
+      "ja_jp": "ユグドラシル"
     },
     "aliases": [],
     "score": 6
@@ -1117,8 +1050,7 @@
   {
     "name": {
       "en_us": "Wamdus (Holiday)",
-      "ja_jp": "ワムデュス",
-      "zh_cn": "瓦姆杜斯（圣诞）"
+      "ja_jp": "ワムデュス"
     },
     "aliases": [],
     "score": 0
@@ -1143,8 +1075,7 @@
   {
     "name": {
       "en_us": "Shion (Collab)",
-      "ja_jp": "シオン",
-      "zh_cn": "紫苑"
+      "ja_jp": "シオン"
     },
     "aliases": [],
     "score": 68,
@@ -1161,8 +1092,7 @@
   {
     "name": {
       "en_us": "Will (SSR)",
-      "ja_jp": "ウィル",
-      "zh_cn": "威尔"
+      "ja_jp": "ウィル"
     },
     "aliases": [],
     "score": 0
@@ -1170,8 +1100,7 @@
   {
     "name": {
       "en_us": "Lecia (SSR)",
-      "ja_jp": "リーシャ",
-      "zh_cn": "莉夏"
+      "ja_jp": "リーシャ"
     },
     "aliases": [],
     "score": 4
@@ -1179,8 +1108,7 @@
   {
     "name": {
       "en_us": "Manamel (Halloween)",
-      "ja_jp": "マナマル",
-      "zh_cn": "玛娜玛尔（万圣节）"
+      "ja_jp": "マナマル"
     },
     "aliases": [],
     "score": 1
@@ -1188,8 +1116,7 @@
   {
     "name": {
       "en_us": "Satyr (Halloween)",
-      "ja_jp": "サテュロス",
-      "zh_cn": "萨提洛斯（万圣节）"
+      "ja_jp": "サテュロス"
     },
     "aliases": [],
     "score": 0
@@ -1197,8 +1124,7 @@
   {
     "name": {
       "en_us": "Wilnas (Halloween)",
-      "ja_jp": "ウィルナス",
-      "zh_cn": "威尔纳斯（万圣节）"
+      "ja_jp": "ウィルナス"
     },
     "aliases": [],
     "score": 0
@@ -1206,8 +1132,7 @@
   {
     "name": {
       "en_us": "Uruki",
-      "ja_jp": "ウルキ",
-      "zh_cn": "乌露琪"
+      "ja_jp": "ウルキ"
     },
     "aliases": [],
     "score": 0
@@ -1215,8 +1140,7 @@
   {
     "name": {
       "en_us": "Florence (Dark)",
-      "ja_jp": "フロレンス",
-      "zh_cn": "芙罗伦斯（暗）"
+      "ja_jp": "フロレンス"
     },
     "aliases": [],
     "score": 0
@@ -1224,8 +1148,7 @@
   {
     "name": {
       "en_us": "Vane (Grand)",
-      "ja_jp": "ヴェイン",
-      "zh_cn": "维恩（Grand）"
+      "ja_jp": "ヴェイン"
     },
     "aliases": [],
     "score": 5
@@ -1233,8 +1156,7 @@
   {
     "name": {
       "en_us": "Novei",
-      "ja_jp": "ナーヴェ",
-      "zh_cn": "娜维"
+      "ja_jp": "ナーヴェ"
     },
     "aliases": [],
     "score": 0
@@ -1250,8 +1172,7 @@
   {
     "name": {
       "en_us": "Sevastien (SSR)",
-      "ja_jp": "セワスチアン",
-      "zh_cn": "塞瓦斯蒂安"
+      "ja_jp": "セワスチアン"
     },
     "aliases": [],
     "score": 0
@@ -1259,8 +1180,7 @@
   {
     "name": {
       "en_us": "Medusa (Grand)",
-      "ja_jp": "メドゥーサ",
-      "zh_cn": "美杜莎（Grand）"
+      "ja_jp": "メドゥーサ"
     },
     "aliases": [],
     "score": 9
@@ -1268,8 +1188,7 @@
   {
     "name": {
       "en_us": "Nier (Yukata)",
-      "ja_jp": "ニーア",
-      "zh_cn": "尼娅（浴衣）"
+      "ja_jp": "ニーア"
     },
     "aliases": [],
     "score": 3
@@ -1277,8 +1196,7 @@
   {
     "name": {
       "en_us": "Aglovale (Yukata)",
-      "ja_jp": "アグロヴァル",
-      "zh_cn": "阿古罗瓦尔（浴衣）"
+      "ja_jp": "アグロヴァル"
     },
     "aliases": [],
     "score": 1
@@ -1286,8 +1204,7 @@
   {
     "name": {
       "en_us": "Galleon (Summer)",
-      "ja_jp": "ガレヲン",
-      "zh_cn": "伽莱翁（泳装）"
+      "ja_jp": "ガレヲン"
     },
     "aliases": [],
     "score": 10
@@ -1295,8 +1212,7 @@
   {
     "name": {
       "en_us": "Shushuku",
-      "ja_jp": "シュシュク",
-      "zh_cn": "秀秀珂"
+      "ja_jp": "シュシュク"
     },
     "aliases": [],
     "score": 0
@@ -1312,8 +1228,7 @@
   {
     "name": {
       "en_us": "Ragazzo (Summer)",
-      "ja_jp": "ラガッツォ",
-      "zh_cn": "拉伽佐（泳装）"
+      "ja_jp": "ラガッツォ"
     },
     "aliases": [],
     "score": 0
@@ -1321,8 +1236,7 @@
   {
     "name": {
       "en_us": "Tweyen (Yukata)",
-      "ja_jp": "ソーン",
-      "zh_cn": "索恩（浴衣）"
+      "ja_jp": "ソーン"
     },
     "aliases": [],
     "score": 13
@@ -1330,8 +1244,7 @@
   {
     "name": {
       "en_us": "Hallessena (Summer)",
-      "ja_jp": "ハレゼナ",
-      "zh_cn": "哈雷泽娜（泳装）"
+      "ja_jp": "ハレゼナ"
     },
     "aliases": [],
     "score": 0
@@ -1339,8 +1252,7 @@
   {
     "name": {
       "en_us": "Cucouroux (Summer)",
-      "ja_jp": "ククル",
-      "zh_cn": "库库鲁（泳装）"
+      "ja_jp": "ククル"
     },
     "aliases": [],
     "score": 0
@@ -1348,8 +1260,7 @@
   {
     "name": {
       "en_us": "Raziel (Summer)",
-      "ja_jp": "ラジエル",
-      "zh_cn": "拉结尔（泳装）"
+      "ja_jp": "ラジエル"
     },
     "aliases": [],
     "score": 0
@@ -1357,8 +1268,7 @@
   {
     "name": {
       "en_us": "Tefnut (Summer)",
-      "ja_jp": "テフヌト",
-      "zh_cn": "泰芙努特（泳装）"
+      "ja_jp": "テフヌト"
     },
     "aliases": [],
     "score": 0
@@ -1366,8 +1276,7 @@
   {
     "name": {
       "en_us": "Orologia",
-      "ja_jp": "オロロジャイア",
-      "zh_cn": "欧罗罗伽亚"
+      "ja_jp": "オロロジャイア"
     },
     "aliases": [],
     "score": 0
@@ -1375,8 +1284,7 @@
   {
     "name": {
       "en_us": "Nectar (Water)",
-      "ja_jp": "ネクタル",
-      "zh_cn": "奈克塔尔（水）"
+      "ja_jp": "ネクタル"
     },
     "aliases": [],
     "score": 0
@@ -1384,8 +1292,7 @@
   {
     "name": {
       "en_us": "Ami",
-      "ja_jp": "アミ",
-      "zh_cn": "阿弥"
+      "ja_jp": "アミ"
     },
     "aliases": [],
     "score": 0
@@ -1393,8 +1300,7 @@
   {
     "name": {
       "en_us": "Mirin (SSR)",
-      "ja_jp": "ミリン",
-      "zh_cn": "米林"
+      "ja_jp": "ミリン"
     },
     "aliases": [],
     "score": 0
@@ -1410,8 +1316,7 @@
   {
     "name": {
       "en_us": "Veight (Wind)",
-      "ja_jp": "ヴァイト",
-      "zh_cn": "斑特（风）"
+      "ja_jp": "ヴァイト"
     },
     "aliases": [],
     "score": 1
@@ -1419,8 +1324,7 @@
   {
     "name": {
       "en_us": "Sui",
-      "ja_jp": "スイ",
-      "zh_cn": "翠"
+      "ja_jp": "スイ"
     },
     "aliases": [],
     "score": 0
@@ -1428,8 +1332,7 @@
   {
     "name": {
       "en_us": "Chloe (SSR)",
-      "ja_jp": "クロエ",
-      "zh_cn": "库洛尔"
+      "ja_jp": "クロエ"
     },
     "aliases": [],
     "score": 0
@@ -1437,8 +1340,7 @@
   {
     "name": {
       "en_us": "Kolulu (Earth)",
-      "ja_jp": "コルル",
-      "zh_cn": "可露露（土）"
+      "ja_jp": "コルル"
     },
     "aliases": [],
     "score": 2
@@ -1446,8 +1348,7 @@
   {
     "name": {
       "en_us": "Chichiri",
-      "ja_jp": "チチリ",
-      "zh_cn": "琪琪莉"
+      "ja_jp": "チチリ"
     },
     "aliases": [],
     "score": 0
@@ -1455,8 +1356,7 @@
   {
     "name": {
       "en_us": "Anne (Light)",
-      "ja_jp": "アン",
-      "zh_cn": "安（光）"
+      "ja_jp": "アン"
     },
     "aliases": [],
     "score": 92,
@@ -1467,8 +1367,7 @@
   {
     "name": {
       "en_us": "Spinnah (SSR)",
-      "ja_jp": "スピナー",
-      "zh_cn": "斯平纳"
+      "ja_jp": "スピナー"
     },
     "aliases": [],
     "score": 0
@@ -1483,8 +1382,7 @@
   {
     "name": {
       "en_us": "Elmott (Yukata)",
-      "ja_jp": "エルモート",
-      "zh_cn": "艾尔莫特（浴衣）"
+      "ja_jp": "エルモート"
     },
     "aliases": [],
     "score": 1
@@ -1492,8 +1390,7 @@
   {
     "name": {
       "en_us": "De La Fille (Yukata)",
-      "ja_jp": "レ・フィーエ",
-      "zh_cn": "蕾・芬耶（浴衣）"
+      "ja_jp": "レ・フィーエ"
     },
     "aliases": [],
     "score": 4
@@ -1501,8 +1398,7 @@
   {
     "name": {
       "en_us": "Fenie",
-      "ja_jp": "フェニー",
-      "zh_cn": "菲妮"
+      "ja_jp": "フェニー"
     },
     "aliases": [],
     "score": 0
@@ -1510,8 +1406,7 @@
   {
     "name": {
       "en_us": "Horus (Summer)",
-      "ja_jp": "ホルス",
-      "zh_cn": "荷鲁斯（泳装）"
+      "ja_jp": "ホルス"
     },
     "aliases": [],
     "score": 0
@@ -1519,8 +1414,7 @@
   {
     "name": {
       "en_us": "Magus (Summer)",
-      "ja_jp": "メイガス",
-      "zh_cn": "梅嘉丝（泳装）"
+      "ja_jp": "メイガス"
     },
     "aliases": [],
     "score": 0
@@ -1528,8 +1422,7 @@
   {
     "name": {
       "en_us": "Raziel (Event)",
-      "ja_jp": "ラジエル",
-      "zh_cn": "拉结尔"
+      "ja_jp": "ラジエル"
     },
     "aliases": [],
     "score": 0
@@ -1537,8 +1430,7 @@
   {
     "name": {
       "en_us": "Sandalphon",
-      "ja_jp": "サンダルフォン",
-      "zh_cn": "圣德芬"
+      "ja_jp": "サンダルフォン"
     },
     "aliases": [],
     "score": 7
@@ -1546,8 +1438,7 @@
   {
     "name": {
       "en_us": "Sabrina",
-      "ja_jp": "サブリナ",
-      "zh_cn": "萨布丽娜"
+      "ja_jp": "サブリナ"
     },
     "aliases": [],
     "score": 0
@@ -1555,8 +1446,7 @@
   {
     "name": {
       "en_us": "Richard (SSR)",
-      "ja_jp": "リチャード",
-      "zh_cn": "理查德"
+      "ja_jp": "リチャード"
     },
     "aliases": [],
     "score": 1
@@ -1564,8 +1454,7 @@
   {
     "name": {
       "en_us": "Cidala (Valentine)",
-      "ja_jp": "シンダラ",
-      "zh_cn": "辛妲拉（情人节）"
+      "ja_jp": "シンダラ"
     },
     "aliases": [],
     "score": 9
@@ -1573,8 +1462,7 @@
   {
     "name": {
       "en_us": "Nehan (Valentine)",
-      "ja_jp": "ネハン",
-      "zh_cn": "涅槃（情人节）"
+      "ja_jp": "ネハン"
     },
     "aliases": [],
     "score": 1
@@ -1582,8 +1470,7 @@
   {
     "name": {
       "en_us": "Robertina",
-      "ja_jp": "ロベルティナ",
-      "zh_cn": "罗贝缇娜"
+      "ja_jp": "ロベルティナ"
     },
     "aliases": [],
     "score": 0
@@ -1591,8 +1478,7 @@
   {
     "name": {
       "en_us": "Juri (SSR)",
-      "ja_jp": "ユーリ",
-      "zh_cn": "尤利"
+      "ja_jp": "ユーリ"
     },
     "aliases": [],
     "score": 0
@@ -1608,8 +1494,7 @@
   {
     "name": {
       "en_us": "Olivia",
-      "ja_jp": "オリヴィエ",
-      "zh_cn": "奥莉薇尔"
+      "ja_jp": "オリヴィエ"
     },
     "aliases": [],
     "score": 0
@@ -1617,8 +1502,7 @@
   {
     "name": {
       "en_us": "Deliford (SSR)",
-      "ja_jp": "デリフォード",
-      "zh_cn": "德里福德"
+      "ja_jp": "デリフォード"
     },
     "aliases": [],
     "score": 0
@@ -1650,8 +1534,7 @@
   {
     "name": {
       "en_us": "Payila",
-      "ja_jp": "ハイラ",
-      "zh_cn": "哈伊拉"
+      "ja_jp": "ハイラ"
     },
     "aliases": [],
     "score": 2
@@ -1659,8 +1542,7 @@
   {
     "name": {
       "en_us": "Uriel",
-      "ja_jp": "ウリエル",
-      "zh_cn": "乌列尔"
+      "ja_jp": "ウリエル"
     },
     "aliases": [],
     "score": 1
@@ -1668,8 +1550,7 @@
   {
     "name": {
       "en_us": "Lowain (SSR)",
-      "ja_jp": "ローアイン",
-      "zh_cn": "罗艾因"
+      "ja_jp": "ローアイン"
     },
     "aliases": [],
     "score": 0
@@ -1677,8 +1558,7 @@
   {
     "name": {
       "en_us": "Zeta (Grand)",
-      "ja_jp": "ゼタ",
-      "zh_cn": "泽塔（Grand）"
+      "ja_jp": "ゼタ"
     },
     "aliases": [],
     "score": 30
@@ -1686,8 +1566,7 @@
   {
     "name": {
       "en_us": "Noa (Holiday)",
-      "ja_jp": "ノア",
-      "zh_cn": "诺亚（圣诞）"
+      "ja_jp": "ノア"
     },
     "aliases": [],
     "score": 3
@@ -1695,8 +1574,7 @@
   {
     "name": {
       "en_us": "Helel ben Shalem (Holiday)",
-      "ja_jp": "ヘレル・ベン・シャレム",
-      "zh_cn": "赫莱尔·本·夏蕾姆（圣诞）"
+      "ja_jp": "ヘレル・ベン・シャレム"
     },
     "aliases": [],
     "score": 6
@@ -1704,8 +1582,7 @@
   {
     "name": {
       "en_us": "Illnott (Holiday)",
-      "ja_jp": "イルノート",
-      "zh_cn": "伊尔诺特（圣诞）"
+      "ja_jp": "イルノート"
     },
     "aliases": [],
     "score": 0
@@ -1713,8 +1590,7 @@
   {
     "name": {
       "en_us": "Yuni (Holiday)",
-      "ja_jp": "ユニ",
-      "zh_cn": "尤妮（圣诞）"
+      "ja_jp": "ユニ"
     },
     "aliases": [],
     "score": 3
@@ -1722,8 +1598,7 @@
   {
     "name": {
       "en_us": "Volenna (SSR)",
-      "ja_jp": "ボレミア",
-      "zh_cn": "波蕾米亚"
+      "ja_jp": "ボレミア"
     },
     "aliases": [],
     "score": 2
@@ -1739,8 +1614,7 @@
   {
     "name": {
       "en_us": "Gabriel",
-      "ja_jp": "ガブリエル",
-      "zh_cn": "加百列"
+      "ja_jp": "ガブリエル"
     },
     "aliases": [],
     "score": 8
@@ -1748,8 +1622,7 @@
   {
     "name": {
       "en_us": "Utsusemi",
-      "ja_jp": "ウツセミ",
-      "zh_cn": "空蝉"
+      "ja_jp": "ウツセミ"
     },
     "aliases": [],
     "score": 0
@@ -1757,8 +1630,7 @@
   {
     "name": {
       "en_us": "Sevilbarra (SSR)",
-      "ja_jp": "サビルバラ",
-      "zh_cn": "萨比尔巴拉"
+      "ja_jp": "サビルバラ"
     },
     "aliases": [],
     "score": 0
@@ -1766,8 +1638,7 @@
   {
     "name": {
       "en_us": "Dante (Halloween)",
-      "ja_jp": "ダーント",
-      "zh_cn": "旦特（万圣节）"
+      "ja_jp": "ダーント"
     },
     "aliases": [],
     "score": 0
@@ -1775,8 +1646,7 @@
   {
     "name": {
       "en_us": "Vikala (Halloween)",
-      "ja_jp": "ビカラ",
-      "zh_cn": "碧卡拉（万圣节）"
+      "ja_jp": "ビカラ"
     },
     "aliases": [],
     "score": 26
@@ -1784,8 +1654,7 @@
   {
     "name": {
       "en_us": "Tikoh (Halloween)",
-      "ja_jp": "ティコ",
-      "zh_cn": "缇可（万圣节）"
+      "ja_jp": "ティコ"
     },
     "aliases": [],
     "score": 0
@@ -1793,8 +1662,7 @@
   {
     "name": {
       "en_us": "Siegfried (Light)",
-      "ja_jp": "ジークフリート",
-      "zh_cn": "齐格飞（光）"
+      "ja_jp": "ジークフリート"
     },
     "aliases": [],
     "score": 4
@@ -1802,8 +1670,7 @@
   {
     "name": {
       "en_us": "Catherine (Wind)",
-      "ja_jp": "キャサリン",
-      "zh_cn": "凯瑟琳（风）"
+      "ja_jp": "キャサリン"
     },
     "aliases": [],
     "score": 0
@@ -1819,8 +1686,7 @@
   {
     "name": {
       "en_us": "Paris",
-      "ja_jp": "パリス",
-      "zh_cn": "帕里斯"
+      "ja_jp": "パリス"
     },
     "aliases": [],
     "score": 0
@@ -1836,8 +1702,7 @@
   {
     "name": {
       "en_us": "Ragazzo",
-      "ja_jp": "ラガッツォ",
-      "zh_cn": "拉伽佐"
+      "ja_jp": "ラガッツォ"
     },
     "aliases": [],
     "score": 0
@@ -1845,8 +1710,7 @@
   {
     "name": {
       "en_us": "Seruel (Summer)",
-      "ja_jp": "セルエル",
-      "zh_cn": "塞鲁艾尔（泳装）"
+      "ja_jp": "セルエル"
     },
     "aliases": [],
     "score": 2
@@ -1854,8 +1718,7 @@
   {
     "name": {
       "en_us": "Anila (Yukata)",
-      "ja_jp": "アニラ",
-      "zh_cn": "阿妮拉（浴衣）"
+      "ja_jp": "アニラ"
     },
     "aliases": [],
     "score": 5
@@ -1863,8 +1726,7 @@
   {
     "name": {
       "en_us": "Vania (Yukata)",
-      "ja_jp": "ヴァンピィ",
-      "zh_cn": "斑比（浴衣）"
+      "ja_jp": "ヴァンピィ"
     },
     "aliases": [],
     "score": 18
@@ -1896,8 +1758,7 @@
   {
     "name": {
       "en_us": "Aliza (Summer)",
-      "ja_jp": "アリーザ",
-      "zh_cn": "阿丽莎（泳装）"
+      "ja_jp": "アリーザ"
     },
     "aliases": [],
     "score": 6
@@ -1905,8 +1766,7 @@
   {
     "name": {
       "en_us": "Yurius (Summer)",
-      "ja_jp": "ユリウス",
-      "zh_cn": "尤里乌斯（泳装）"
+      "ja_jp": "ユリウス"
     },
     "aliases": [],
     "score": 0
@@ -1914,8 +1774,7 @@
   {
     "name": {
       "en_us": "Fediel (Summer)",
-      "ja_jp": "フェディエル",
-      "zh_cn": "菲迪埃尔（泳装）"
+      "ja_jp": "フェディエル"
     },
     "aliases": [],
     "score": 2
@@ -1923,8 +1782,7 @@
   {
     "name": {
       "en_us": "Vaseraga (Summer)",
-      "ja_jp": "バザラガ",
-      "zh_cn": "巴萨拉卡（泳装）"
+      "ja_jp": "バザラガ"
     },
     "aliases": [],
     "score": 0
@@ -1932,8 +1790,7 @@
   {
     "name": {
       "en_us": "Enyo (Summer)",
-      "ja_jp": "エニュオ",
-      "zh_cn": "厄倪俄（泳装）"
+      "ja_jp": "エニュオ"
     },
     "aliases": [],
     "score": 0
@@ -1941,8 +1798,7 @@
   {
     "name": {
       "en_us": "Pholia (Yukata)",
-      "ja_jp": "フォリア",
-      "zh_cn": "芙莉亚（浴衣）"
+      "ja_jp": "フォリア"
     },
     "aliases": [],
     "score": 0
@@ -1950,8 +1806,7 @@
   {
     "name": {
       "en_us": "Cupitan (Summer)",
-      "ja_jp": "クピタン",
-      "zh_cn": "库皮碳（泳装）"
+      "ja_jp": "クピタン"
     },
     "aliases": [],
     "score": 3
@@ -1959,8 +1814,7 @@
   {
     "name": {
       "en_us": "Cosmos",
-      "ja_jp": "コスモス",
-      "zh_cn": "科斯莫斯"
+      "ja_jp": "コスモス"
     },
     "aliases": [],
     "score": 0
@@ -1968,8 +1822,7 @@
   {
     "name": {
       "en_us": "Baal (Fire)",
-      "ja_jp": "バアル",
-      "zh_cn": "巴尔（火）"
+      "ja_jp": "バアル"
     },
     "aliases": [],
     "score": 0
@@ -1977,8 +1830,7 @@
   {
     "name": {
       "en_us": "Korwa (Water)",
-      "ja_jp": "コルワ",
-      "zh_cn": "可露瓦（水）"
+      "ja_jp": "コルワ"
     },
     "aliases": [],
     "score": 10
@@ -1994,8 +1846,7 @@
   {
     "name": {
       "en_us": "Lily (Wind)",
-      "ja_jp": "リリィ",
-      "zh_cn": "莉莉（风）"
+      "ja_jp": "リリィ"
     },
     "aliases": [],
     "score": 5
@@ -2011,8 +1862,7 @@
   {
     "name": {
       "en_us": "Cantate",
-      "ja_jp": "カンターテ",
-      "zh_cn": "坎塔特"
+      "ja_jp": "カンターテ"
     },
     "aliases": [],
     "score": 0
@@ -2020,8 +1870,7 @@
   {
     "name": {
       "en_us": "Caro",
-      "ja_jp": "カロ",
-      "zh_cn": "卡洛"
+      "ja_jp": "カロ"
     },
     "aliases": [],
     "score": 0
@@ -2029,8 +1878,7 @@
   {
     "name": {
       "en_us": "Jasmine (SSR)",
-      "ja_jp": "ジャスミン",
-      "zh_cn": "茉莉"
+      "ja_jp": "ジャスミン"
     },
     "aliases": [],
     "score": 0
@@ -2038,8 +1886,7 @@
   {
     "name": {
       "en_us": "Yaia (SSR)",
-      "ja_jp": "ヤイア",
-      "zh_cn": "丫丫"
+      "ja_jp": "ヤイア"
     },
     "aliases": [],
     "score": 0
@@ -2054,8 +1901,7 @@
   {
     "name": {
       "en_us": "Ilsa (Yukata)",
-      "ja_jp": "イルザ",
-      "zh_cn": "伊尔莎（浴衣）"
+      "ja_jp": "イルザ"
     },
     "aliases": [],
     "score": 4
@@ -2063,8 +1909,7 @@
   {
     "name": {
       "en_us": "Nezha (Yukata)",
-      "ja_jp": "ナタク",
-      "zh_cn": "哪吒（浴衣）"
+      "ja_jp": "ナタク"
     },
     "aliases": [],
     "score": 0
@@ -2072,8 +1917,7 @@
   {
     "name": {
       "en_us": "Monika (Summer)",
-      "ja_jp": "モニカ",
-      "zh_cn": "莫妮卡（泳装）"
+      "ja_jp": "モニカ"
     },
     "aliases": [],
     "score": 0
@@ -2081,8 +1925,7 @@
   {
     "name": {
       "en_us": "Azusa (Summer)",
-      "ja_jp": "アズサ",
-      "zh_cn": "梓（泳装）"
+      "ja_jp": "アズサ"
     },
     "aliases": [],
     "score": 0
@@ -2090,8 +1933,7 @@
   {
     "name": {
       "en_us": "Ewiyar (Grand)",
-      "ja_jp": "イーウィヤ",
-      "zh_cn": "伊维亚（Grand）"
+      "ja_jp": "イーウィヤ"
     },
     "aliases": [],
     "score": 0
@@ -2099,8 +1941,7 @@
   {
     "name": {
       "en_us": "Seofon (Event)",
-      "ja_jp": "シエテ",
-      "zh_cn": "希耶提"
+      "ja_jp": "シエテ"
     },
     "aliases": [],
     "score": 6
@@ -2116,8 +1957,7 @@
   {
     "name": {
       "en_us": "Lu Woh",
-      "ja_jp": "ル・オー",
-      "zh_cn": "露·欧"
+      "ja_jp": "ル・オー"
     },
     "aliases": [],
     "score": 0
@@ -2125,8 +1965,7 @@
   {
     "name": {
       "en_us": "Sen (Valentine)",
-      "ja_jp": "セン",
-      "zh_cn": "千（情人节）"
+      "ja_jp": "セン"
     },
     "aliases": [],
     "score": 6
@@ -2134,8 +1973,7 @@
   {
     "name": {
       "en_us": "Sandalphon (Valentine)",
-      "ja_jp": "サンダルフォン",
-      "zh_cn": "圣德芬（情人节）"
+      "ja_jp": "サンダルフォン"
     },
     "aliases": [],
     "score": 7
@@ -2143,8 +1981,7 @@
   {
     "name": {
       "en_us": "Orchid",
-      "ja_jp": "オーキス",
-      "zh_cn": "欧姬丝"
+      "ja_jp": "オーキス"
     },
     "aliases": [],
     "score": 17
@@ -2152,8 +1989,7 @@
   {
     "name": {
       "en_us": "Cendrillon",
-      "ja_jp": "サンドリヨン",
-      "zh_cn": "桑德莉咏"
+      "ja_jp": "サンドリヨン"
     },
     "aliases": [],
     "score": 0
@@ -2169,8 +2005,7 @@
   {
     "name": {
       "en_us": "Halluel and Malluel",
-      "ja_jp": "ハールート・マールート",
-      "zh_cn": "哈露特·玛露特"
+      "ja_jp": "ハールート・マールート"
     },
     "aliases": [],
     "score": 0
@@ -2186,8 +2021,7 @@
   {
     "name": {
       "en_us": "Makura",
-      "ja_jp": "マコラ",
-      "zh_cn": "玛蔻拉"
+      "ja_jp": "マコラ"
     },
     "aliases": [],
     "score": 1
@@ -2195,8 +2029,7 @@
   {
     "name": {
       "en_us": "Michael",
-      "ja_jp": "ミカエル",
-      "zh_cn": "米迦勒"
+      "ja_jp": "ミカエル"
     },
     "aliases": [],
     "score": 3
@@ -2204,8 +2037,7 @@
   {
     "name": {
       "en_us": "Erin (SSR)",
-      "ja_jp": "エリン",
-      "zh_cn": "艾琳"
+      "ja_jp": "エリン"
     },
     "aliases": [],
     "score": 0
@@ -2213,8 +2045,7 @@
   {
     "name": {
       "en_us": "Charlotta (Grand)",
-      "ja_jp": "シャルロッテ",
-      "zh_cn": "夏洛特（Grand）"
+      "ja_jp": "シャルロッテ"
     },
     "aliases": [],
     "score": 22
@@ -2222,8 +2053,7 @@
   {
     "name": {
       "en_us": "Catura (Holiday)",
-      "ja_jp": "シャトラ",
-      "zh_cn": "夏托拉（圣诞）"
+      "ja_jp": "シャトラ"
     },
     "aliases": [],
     "score": 3
@@ -2231,8 +2061,7 @@
   {
     "name": {
       "en_us": "Cain (Holiday)",
-      "ja_jp": "カイン",
-      "zh_cn": "该隐（圣诞）"
+      "ja_jp": "カイン"
     },
     "aliases": [],
     "score": 1
@@ -2240,8 +2069,7 @@
   {
     "name": {
       "en_us": "Fiorito (Holiday)",
-      "ja_jp": "フィオリト",
-      "zh_cn": "菲欧丽特（圣诞）"
+      "ja_jp": "フィオリト"
     },
     "aliases": [],
     "score": 0
@@ -2249,8 +2077,7 @@
   {
     "name": {
       "en_us": "Europa (Holiday)",
-      "ja_jp": "エウロペ",
-      "zh_cn": "欧罗巴（圣诞）"
+      "ja_jp": "エウロペ"
     },
     "aliases": [],
     "score": 5
@@ -2258,8 +2085,7 @@
   {
     "name": {
       "en_us": "Therese (Wind)",
-      "ja_jp": "テレーズ",
-      "zh_cn": "特蕾兹（风）"
+      "ja_jp": "テレーズ"
     },
     "aliases": [],
     "score": 2
@@ -2267,8 +2093,7 @@
   {
     "name": {
       "en_us": "Adam",
-      "ja_jp": "アダム",
-      "zh_cn": "亚当"
+      "ja_jp": "アダム"
     },
     "aliases": [],
     "score": 0
@@ -2276,8 +2101,7 @@
   {
     "name": {
       "en_us": "Alliah",
-      "ja_jp": "アリア",
-      "zh_cn": "阿莉亚"
+      "ja_jp": "アリア"
     },
     "aliases": [],
     "score": 0
@@ -2293,8 +2117,7 @@
   {
     "name": {
       "en_us": "Florence (Halloween)",
-      "ja_jp": "フロレンス",
-      "zh_cn": "芙罗伦斯（万圣节）"
+      "ja_jp": "フロレンス"
     },
     "aliases": [],
     "score": 0
@@ -2302,8 +2125,7 @@
   {
     "name": {
       "en_us": "Mugen (Halloween)",
-      "ja_jp": "ムゲン",
-      "zh_cn": "无限（万圣节）"
+      "ja_jp": "ムゲン"
     },
     "aliases": [],
     "score": 0
@@ -2311,8 +2133,7 @@
   {
     "name": {
       "en_us": "Lich (Halloween)",
-      "ja_jp": "リッチ",
-      "zh_cn": "莉琪（万圣节）"
+      "ja_jp": "リッチ"
     },
     "aliases": [],
     "score": 3
@@ -2328,8 +2149,7 @@
   {
     "name": {
       "en_us": "Percival (Grand)",
-      "ja_jp": "パーシヴァル",
-      "zh_cn": "帕西瓦尔（Grand）"
+      "ja_jp": "パーシヴァル"
     },
     "aliases": [],
     "score": 8
@@ -2345,8 +2165,7 @@
   {
     "name": {
       "en_us": "Bowman",
-      "ja_jp": "ボーマン",
-      "zh_cn": "波曼"
+      "ja_jp": "ボーマン"
     },
     "aliases": [],
     "score": 0
@@ -2354,8 +2173,7 @@
   {
     "name": {
       "en_us": "Jessica (SSR)",
-      "ja_jp": "ジェシカ",
-      "zh_cn": "杰西卡"
+      "ja_jp": "ジェシカ"
     },
     "aliases": [],
     "score": 6
@@ -2404,8 +2222,7 @@
   {
     "name": {
       "en_us": "Wamdus",
-      "ja_jp": "ワムデュス",
-      "zh_cn": "瓦姆杜斯"
+      "ja_jp": "ワムデュス"
     },
     "aliases": [],
     "score": 0
@@ -2413,8 +2230,7 @@
   {
     "name": {
       "en_us": "Sturm (Summer)",
-      "ja_jp": "スツルム",
-      "zh_cn": "斯特姆（泳装）"
+      "ja_jp": "スツルム"
     },
     "aliases": [],
     "score": 8
@@ -2422,8 +2238,7 @@
   {
     "name": {
       "en_us": "Tikoh (Summer)",
-      "ja_jp": "ティコ",
-      "zh_cn": "缇可（泳装）"
+      "ja_jp": "ティコ"
     },
     "aliases": [],
     "score": 0
@@ -2431,8 +2246,7 @@
   {
     "name": {
       "en_us": "Clarisse (Summer)",
-      "ja_jp": "クラリス",
-      "zh_cn": "克拉莉丝（泳装）"
+      "ja_jp": "クラリス"
     },
     "aliases": [],
     "score": 14
@@ -2440,8 +2254,7 @@
   {
     "name": {
       "en_us": "Magisa (Summer)",
-      "ja_jp": "マギサ",
-      "zh_cn": "玛姬莎（泳装）"
+      "ja_jp": "マギサ"
     },
     "aliases": [],
     "score": 0
@@ -2449,8 +2262,7 @@
   {
     "name": {
       "en_us": "Eustace (Summer)",
-      "ja_jp": "ユーステス",
-      "zh_cn": "尤斯缇斯（泳装）"
+      "ja_jp": "ユーステス"
     },
     "aliases": [],
     "score": 1
@@ -2458,8 +2270,7 @@
   {
     "name": {
       "en_us": "Shion (Summer)",
-      "ja_jp": "シオン",
-      "zh_cn": "紫苑（泳装）"
+      "ja_jp": "シオン"
     },
     "aliases": [],
     "score": 68,
@@ -2468,8 +2279,7 @@
   {
     "name": {
       "en_us": "Mirin (Summer)",
-      "ja_jp": "ミリン",
-      "zh_cn": "米林（泳装）"
+      "ja_jp": "ミリン"
     },
     "aliases": [],
     "score": 0
@@ -2477,8 +2287,7 @@
   {
     "name": {
       "en_us": "Vikala (Summer)",
-      "ja_jp": "ビカラ",
-      "zh_cn": "碧卡拉（泳装）"
+      "ja_jp": "ビカラ"
     },
     "aliases": [],
     "score": 26
@@ -2486,8 +2295,7 @@
   {
     "name": {
       "en_us": "Vajra (Summer)",
-      "ja_jp": "ヴァジラ",
-      "zh_cn": "瓦姬拉（泳装）"
+      "ja_jp": "ヴァジラ"
     },
     "aliases": [],
     "score": 11
@@ -2495,8 +2303,7 @@
   {
     "name": {
       "en_us": "Gwynne",
-      "ja_jp": "グウィン",
-      "zh_cn": "古茵"
+      "ja_jp": "グウィン"
     },
     "aliases": [],
     "score": 0
@@ -2504,8 +2311,7 @@
   {
     "name": {
       "en_us": "Galleon",
-      "ja_jp": "ガレヲン",
-      "zh_cn": "伽莱翁"
+      "ja_jp": "ガレヲン"
     },
     "aliases": [],
     "score": 10
@@ -2513,8 +2319,7 @@
   {
     "name": {
       "en_us": "Jamil (SSR)",
-      "ja_jp": "ジャミル",
-      "zh_cn": "贾米尔"
+      "ja_jp": "ジャミル"
     },
     "aliases": [],
     "score": 2
@@ -2522,8 +2327,7 @@
   {
     "name": {
       "en_us": "Elea",
-      "ja_jp": "エイレア",
-      "zh_cn": "艾蕾亚"
+      "ja_jp": "エイレア"
     },
     "aliases": [],
     "score": 0
@@ -2539,8 +2343,7 @@
   {
     "name": {
       "en_us": "Manamel",
-      "ja_jp": "マナマル",
-      "zh_cn": "玛娜玛尔"
+      "ja_jp": "マナマル"
     },
     "aliases": [],
     "score": 1
@@ -2572,8 +2375,7 @@
   {
     "name": {
       "en_us": "Sophia (Water)",
-      "ja_jp": "ソフィア",
-      "zh_cn": "索菲娅（水）"
+      "ja_jp": "ソフィア"
     },
     "aliases": [],
     "score": 4
@@ -2597,8 +2399,7 @@
   {
     "name": {
       "en_us": "You",
-      "ja_jp": "ヨウ",
-      "zh_cn": "容"
+      "ja_jp": "ヨウ"
     },
     "aliases": [],
     "score": 1
@@ -2606,8 +2407,7 @@
   {
     "name": {
       "en_us": "Narmaya (Yukata)",
-      "ja_jp": "ナルメア",
-      "zh_cn": "娜尔梅亚（浴衣）"
+      "ja_jp": "ナルメア"
     },
     "aliases": [],
     "score": 49
@@ -2615,8 +2415,7 @@
   {
     "name": {
       "en_us": "Silva (Yukata)",
-      "ja_jp": "シルヴァ",
-      "zh_cn": "席尔瓦（浴衣）"
+      "ja_jp": "シルヴァ"
     },
     "aliases": [],
     "score": 5
@@ -2624,8 +2423,7 @@
   {
     "name": {
       "en_us": "Yuni",
-      "ja_jp": "ユニ",
-      "zh_cn": "尤妮"
+      "ja_jp": "ユニ"
     },
     "aliases": [],
     "score": 3
@@ -2633,8 +2431,7 @@
   {
     "name": {
       "en_us": "Medusa (Summer)",
-      "ja_jp": "メドゥーサ",
-      "zh_cn": "美杜莎（泳装）"
+      "ja_jp": "メドゥーサ"
     },
     "aliases": [],
     "score": 9
@@ -2642,8 +2439,7 @@
   {
     "name": {
       "en_us": "Sylph",
-      "ja_jp": "シルフ",
-      "zh_cn": "西尔芙"
+      "ja_jp": "シルフ"
     },
     "aliases": [],
     "score": 1
@@ -2651,8 +2447,7 @@
   {
     "name": {
       "en_us": "Freyr",
-      "ja_jp": "フレイ",
-      "zh_cn": "弗雷"
+      "ja_jp": "フレイ"
     },
     "aliases": [],
     "score": 0
@@ -2660,8 +2455,7 @@
   {
     "name": {
       "en_us": "Ladiva (Valentine)",
-      "ja_jp": "ファスティバ",
-      "zh_cn": "法斯提瓦（情人节）"
+      "ja_jp": "ファスティバ"
     },
     "aliases": [],
     "score": 0
@@ -2669,8 +2463,7 @@
   {
     "name": {
       "en_us": "Vira (Valentine)",
-      "ja_jp": "ヴィーラ",
-      "zh_cn": "维拉（情人节）"
+      "ja_jp": "ヴィーラ"
     },
     "aliases": [],
     "score": 32
@@ -2678,8 +2471,7 @@
   {
     "name": {
       "en_us": "Cassius (Valentine)",
-      "ja_jp": "カシウス",
-      "zh_cn": "卡西乌斯（情人节）"
+      "ja_jp": "カシウス"
     },
     "aliases": [],
     "score": 0
@@ -2695,8 +2487,7 @@
   {
     "name": {
       "en_us": "Lilele (Fire)",
-      "ja_jp": "リルル",
-      "zh_cn": "莉露露（火）"
+      "ja_jp": "リルル"
     },
     "aliases": [],
     "score": 1
@@ -2712,8 +2503,7 @@
   {
     "name": {
       "en_us": "Wilnas",
-      "ja_jp": "ウィルナス",
-      "zh_cn": "威尔纳斯"
+      "ja_jp": "ウィルナス"
     },
     "aliases": [],
     "score": 0
@@ -2721,8 +2511,7 @@
   {
     "name": {
       "en_us": "Yggdrasil (Wind)",
-      "ja_jp": "ユグドラシル",
-      "zh_cn": "尤格多拉希尔（风）"
+      "ja_jp": "ユグドラシル"
     },
     "aliases": [],
     "score": 6
@@ -2730,8 +2519,7 @@
   {
     "name": {
       "en_us": "Cupitan",
-      "ja_jp": "クピタン",
-      "zh_cn": "库皮碳"
+      "ja_jp": "クピタン"
     },
     "aliases": [],
     "score": 3
@@ -2739,8 +2527,7 @@
   {
     "name": {
       "en_us": "Ewiyar",
-      "ja_jp": "イーウィヤ",
-      "zh_cn": "伊维亚"
+      "ja_jp": "イーウィヤ"
     },
     "aliases": [],
     "score": 0
@@ -2748,8 +2535,7 @@
   {
     "name": {
       "en_us": "Cidala",
-      "ja_jp": "シンダラ",
-      "zh_cn": "辛妲拉"
+      "ja_jp": "シンダラ"
     },
     "aliases": [],
     "score": 9
@@ -2757,8 +2543,7 @@
   {
     "name": {
       "en_us": "Fediel",
-      "ja_jp": "フェディエル",
-      "zh_cn": "菲迪埃尔"
+      "ja_jp": "フェディエル"
     },
     "aliases": [],
     "score": 2
@@ -2766,8 +2551,7 @@
   {
     "name": {
       "en_us": "Satyr (Earth)",
-      "ja_jp": "サテュロス",
-      "zh_cn": "萨提洛斯（土）"
+      "ja_jp": "サテュロス"
     },
     "aliases": [],
     "score": 0
@@ -2775,8 +2559,7 @@
   {
     "name": {
       "en_us": "Lancelot (Grand)",
-      "ja_jp": "ランスロット",
-      "zh_cn": "兰斯洛特（Grand）"
+      "ja_jp": "ランスロット"
     },
     "aliases": [],
     "score": 5
@@ -2784,8 +2567,7 @@
   {
     "name": {
       "en_us": "Catura (Event)",
-      "ja_jp": "シャトラ",
-      "zh_cn": "夏托拉"
+      "ja_jp": "シャトラ"
     },
     "aliases": [],
     "score": 3
@@ -2793,8 +2575,7 @@
   {
     "name": {
       "en_us": "Altair (Holiday)",
-      "ja_jp": "アルタイル",
-      "zh_cn": "阿尔泰尔（圣诞）"
+      "ja_jp": "アルタイル"
     },
     "aliases": [],
     "score": 1
@@ -2802,8 +2583,7 @@
   {
     "name": {
       "en_us": "Mahira (Holiday)",
-      "ja_jp": "マキラ",
-      "zh_cn": "玛琪拉（圣诞）"
+      "ja_jp": "マキラ"
     },
     "aliases": [],
     "score": 6
@@ -2811,8 +2591,7 @@
   {
     "name": {
       "en_us": "Nobita",
-      "ja_jp": "のび太",
-      "zh_cn": "大雄"
+      "ja_jp": "のび太"
     },
     "aliases": [],
     "score": 0
@@ -2820,8 +2599,7 @@
   {
     "name": {
       "en_us": "Doraemon",
-      "ja_jp": "ドラえもん",
-      "zh_cn": "哆啦A梦"
+      "ja_jp": "ドラえもん"
     },
     "aliases": [],
     "score": 0
@@ -2829,8 +2607,7 @@
   {
     "name": {
       "en_us": "Anthuria (Holiday)",
-      "ja_jp": "アンスリア",
-      "zh_cn": "安苏莉娅（圣诞）"
+      "ja_jp": "アンスリア"
     },
     "aliases": [],
     "score": 0
@@ -2838,8 +2615,7 @@
   {
     "name": {
       "en_us": "Randall (SSR)",
-      "ja_jp": "ランドル",
-      "zh_cn": "兰德尔"
+      "ja_jp": "ランドル"
     },
     "aliases": [],
     "score": 1
@@ -2847,8 +2623,7 @@
   {
     "name": {
       "en_us": "Arulumaya (Light)",
-      "ja_jp": "アルルメイヤ",
-      "zh_cn": "阿露露梅娅（光）"
+      "ja_jp": "アルルメイヤ"
     },
     "aliases": [],
     "score": 0
@@ -2856,8 +2631,7 @@
   {
     "name": {
       "en_us": "Benjamin",
-      "ja_jp": "ベンジャミン",
-      "zh_cn": "本杰明"
+      "ja_jp": "ベンジャミン"
     },
     "aliases": [],
     "score": 0
@@ -2865,8 +2639,7 @@
   {
     "name": {
       "en_us": "Enyo",
-      "ja_jp": "エニュオ",
-      "zh_cn": "厄倪俄"
+      "ja_jp": "エニュオ"
     },
     "aliases": [],
     "score": 0
@@ -2874,8 +2647,7 @@
   {
     "name": {
       "en_us": "Lunalu (Light)",
-      "ja_jp": "ルナール",
-      "zh_cn": "露娜露（光）"
+      "ja_jp": "ルナール"
     },
     "aliases": [],
     "score": 0
@@ -2891,8 +2663,7 @@
   {
     "name": {
       "en_us": "Cucouroux (Halloween)",
-      "ja_jp": "ククル",
-      "zh_cn": "库库鲁（万圣节）"
+      "ja_jp": "ククル"
     },
     "aliases": [],
     "score": 0
@@ -2900,8 +2671,7 @@
   {
     "name": {
       "en_us": "Vane (Halloween)",
-      "ja_jp": "ヴェイン",
-      "zh_cn": "维恩（万圣节）"
+      "ja_jp": "ヴェイン"
     },
     "aliases": [],
     "score": 5
@@ -2917,8 +2687,7 @@
   {
     "name": {
       "en_us": "Azusa",
-      "ja_jp": "アズサ",
-      "zh_cn": "梓"
+      "ja_jp": "アズサ"
     },
     "aliases": [],
     "score": 0
@@ -2926,8 +2695,7 @@
   {
     "name": {
       "en_us": "Arthur",
-      "ja_jp": "アーサー",
-      "zh_cn": "亚瑟"
+      "ja_jp": "アーサー"
     },
     "aliases": [],
     "score": 2
@@ -2935,8 +2703,7 @@
   {
     "name": {
       "en_us": "Lich",
-      "ja_jp": "リッチ",
-      "zh_cn": "莉琪"
+      "ja_jp": "リッチ"
     },
     "aliases": [],
     "score": 3
@@ -2944,8 +2711,7 @@
   {
     "name": {
       "en_us": "Elmott (SSR)",
-      "ja_jp": "エルモート",
-      "zh_cn": "艾尔莫特"
+      "ja_jp": "エルモート"
     },
     "aliases": [],
     "score": 1
@@ -2953,8 +2719,7 @@
   {
     "name": {
       "en_us": "Grea (Light)",
-      "ja_jp": "グレア",
-      "zh_cn": "古蕾雅（光）"
+      "ja_jp": "グレア"
     },
     "aliases": [],
     "score": 106,
@@ -2965,8 +2730,7 @@
   {
     "name": {
       "en_us": "Naoise (Fire)",
-      "ja_jp": "ノイシュ",
-      "zh_cn": "诺伊修（火）"
+      "ja_jp": "ノイシュ"
     },
     "aliases": [],
     "score": 1
@@ -2974,8 +2738,7 @@
   {
     "name": {
       "en_us": "Shiva (Summer)",
-      "ja_jp": "シヴァ",
-      "zh_cn": "湿婆（泳装）"
+      "ja_jp": "シヴァ"
     },
     "aliases": [],
     "score": 1
@@ -2983,8 +2746,7 @@
   {
     "name": {
       "en_us": "Helel ben Shalem (Summer)",
-      "ja_jp": "ヘレル・ベン・シャレム",
-      "zh_cn": "赫莱尔·本·夏蕾姆（泳装）"
+      "ja_jp": "ヘレル・ベン・シャレム"
     },
     "aliases": [],
     "score": 6
@@ -2992,8 +2754,7 @@
   {
     "name": {
       "en_us": "Tabina (Summer)",
-      "ja_jp": "タヴィーナ",
-      "zh_cn": "塔薇娜（泳装）"
+      "ja_jp": "タヴィーナ"
     },
     "aliases": [],
     "score": 1
@@ -3001,8 +2762,7 @@
   {
     "name": {
       "en_us": "Zahlhamelina (Yukata)",
-      "ja_jp": "ザルハメリナ",
-      "zh_cn": "扎哈梅丽娜（浴衣）"
+      "ja_jp": "ザルハメリナ"
     },
     "aliases": [],
     "score": 1
@@ -3010,8 +2770,7 @@
   {
     "name": {
       "en_us": "Poseidon",
-      "ja_jp": "ポセイドン",
-      "zh_cn": "波塞顿"
+      "ja_jp": "ポセイドン"
     },
     "aliases": [],
     "score": 0
@@ -3019,8 +2778,7 @@
   {
     "name": {
       "en_us": "Metera (Summer)",
-      "ja_jp": "メーテラ",
-      "zh_cn": "美黛拉（泳装）"
+      "ja_jp": "メーテラ"
     },
     "aliases": [],
     "score": 0
@@ -3028,8 +2786,7 @@
   {
     "name": {
       "en_us": "Meg (Summer)",
-      "ja_jp": "メグ",
-      "zh_cn": "梅格（泳装）"
+      "ja_jp": "メグ"
     },
     "aliases": [],
     "score": 0
@@ -3037,8 +2794,7 @@
   {
     "name": {
       "en_us": "Illnott (Summer)",
-      "ja_jp": "イルノート",
-      "zh_cn": "伊尔诺特（泳装）"
+      "ja_jp": "イルノート"
     },
     "aliases": [],
     "score": 0
@@ -3046,8 +2802,7 @@
   {
     "name": {
       "en_us": "Siegfried (Summer)",
-      "ja_jp": "ジークフリート",
-      "zh_cn": "齐格飞（泳装）"
+      "ja_jp": "ジークフリート"
     },
     "aliases": [],
     "score": 4
@@ -3055,8 +2810,7 @@
   {
     "name": {
       "en_us": "Izmir (Yukata)",
-      "ja_jp": "イシュミール",
-      "zh_cn": "伊休米尔（浴衣）"
+      "ja_jp": "イシュミール"
     },
     "aliases": [],
     "score": 1
@@ -3064,8 +2818,7 @@
   {
     "name": {
       "en_us": "Yngwie (Yukata)",
-      "ja_jp": "イングヴェイ",
-      "zh_cn": "英格威（浴衣）"
+      "ja_jp": "イングヴェイ"
     },
     "aliases": [],
     "score": 0
@@ -3073,8 +2826,7 @@
   {
     "name": {
       "en_us": "Nehan",
-      "ja_jp": "ネハン",
-      "zh_cn": "涅槃"
+      "ja_jp": "ネハン"
     },
     "aliases": [],
     "score": 1
@@ -3082,8 +2834,7 @@
   {
     "name": {
       "en_us": "Lennah (Earth)",
-      "ja_jp": "レナ",
-      "zh_cn": "蕾娜（土）"
+      "ja_jp": "レナ"
     },
     "aliases": [],
     "score": 0
@@ -3091,8 +2842,7 @@
   {
     "name": {
       "en_us": "Ms. Miranda",
-      "ja_jp": "ミランダ",
-      "zh_cn": "米兰达"
+      "ja_jp": "ミランダ"
     },
     "aliases": [],
     "score": 0
@@ -3100,8 +2850,7 @@
   {
     "name": {
       "en_us": "Sho",
-      "ja_jp": "ショウ",
-      "zh_cn": "翔"
+      "ja_jp": "ショウ"
     },
     "aliases": [],
     "score": 0
@@ -3109,8 +2858,7 @@
   {
     "name": {
       "en_us": "Tikoh",
-      "ja_jp": "ティコ",
-      "zh_cn": "缇可"
+      "ja_jp": "ティコ"
     },
     "aliases": [],
     "score": 0
@@ -3118,8 +2866,7 @@
   {
     "name": {
       "en_us": "Troue",
-      "ja_jp": "トルー",
-      "zh_cn": "托尔"
+      "ja_jp": "トルー"
     },
     "aliases": [],
     "score": 0
@@ -3127,8 +2874,7 @@
   {
     "name": {
       "en_us": "Narmaya (Grand)",
-      "ja_jp": "ナルメア",
-      "zh_cn": "娜尔梅亚（Grand）"
+      "ja_jp": "ナルメア"
     },
     "aliases": [],
     "score": 49
@@ -3136,8 +2882,7 @@
   {
     "name": {
       "en_us": "Albert (Dark)",
-      "ja_jp": "アルベール",
-      "zh_cn": "阿尔贝尔（暗）"
+      "ja_jp": "アルベール"
     },
     "aliases": [],
     "score": 7,
@@ -3146,8 +2891,7 @@
   {
     "name": {
       "en_us": "Shion",
-      "ja_jp": "シオン",
-      "zh_cn": "紫苑"
+      "ja_jp": "シオン"
     },
     "aliases": [],
     "score": 68,
@@ -3156,8 +2900,7 @@
   {
     "name": {
       "en_us": "Nezha",
-      "ja_jp": "ナタク",
-      "zh_cn": "哪吒"
+      "ja_jp": "ナタク"
     },
     "aliases": [],
     "score": 0
@@ -3173,8 +2916,7 @@
   {
     "name": {
       "en_us": "Andira (Summer)",
-      "ja_jp": "アンチラ",
-      "zh_cn": "安琪拉（泳装）"
+      "ja_jp": "アンチラ"
     },
     "aliases": [],
     "score": 11
@@ -3182,8 +2924,7 @@
   {
     "name": {
       "en_us": "Kumbhira (Summer)",
-      "ja_jp": "クビラ",
-      "zh_cn": "库碧拉（泳装）"
+      "ja_jp": "クビラ"
     },
     "aliases": [],
     "score": 3
@@ -3191,8 +2932,7 @@
   {
     "name": {
       "en_us": "Beatrix (Earth)",
-      "ja_jp": "ベアトリクス",
-      "zh_cn": "贝阿朵丽丝（土）"
+      "ja_jp": "ベアトリクス"
     },
     "aliases": [],
     "score": 11
@@ -3200,8 +2940,7 @@
   {
     "name": {
       "en_us": "Isaac",
-      "ja_jp": "アイザック",
-      "zh_cn": "艾扎克"
+      "ja_jp": "アイザック"
     },
     "aliases": [],
     "score": 0
@@ -3209,8 +2948,7 @@
   {
     "name": {
       "en_us": "Cassius (Event SSR)",
-      "ja_jp": "カシウス",
-      "zh_cn": "卡西乌斯"
+      "ja_jp": "カシウス"
     },
     "aliases": [],
     "score": 0
@@ -3226,8 +2964,7 @@
   {
     "name": {
       "en_us": "Vaseraga (Fire)",
-      "ja_jp": "バザラガ",
-      "zh_cn": "巴萨拉卡（火）"
+      "ja_jp": "バザラガ"
     },
     "aliases": [],
     "score": 0
@@ -3235,8 +2972,7 @@
   {
     "name": {
       "en_us": "Zeta (Water)",
-      "ja_jp": "ゼタ",
-      "zh_cn": "泽塔（水）"
+      "ja_jp": "ゼタ"
     },
     "aliases": [],
     "score": 30
@@ -3244,8 +2980,7 @@
   {
     "name": {
       "en_us": "Aglovale (Valentine)",
-      "ja_jp": "アグロヴァル",
-      "zh_cn": "阿古罗瓦尔（情人节）"
+      "ja_jp": "アグロヴァル"
     },
     "aliases": [],
     "score": 1
@@ -3253,8 +2988,7 @@
   {
     "name": {
       "en_us": "Monika (Valentine)",
-      "ja_jp": "モニカ",
-      "zh_cn": "莫妮卡（情人节）"
+      "ja_jp": "モニカ"
     },
     "aliases": [],
     "score": 0
@@ -3262,8 +2996,7 @@
   {
     "name": {
       "en_us": "Cagliostro (Grand)",
-      "ja_jp": "カリオストロ",
-      "zh_cn": "卡莉奥斯特萝（Grand）"
+      "ja_jp": "カリオストロ"
     },
     "aliases": [],
     "score": 69
@@ -3271,8 +3004,7 @@
   {
     "name": {
       "en_us": "Lamretta (SSR)",
-      "ja_jp": "ラムレッダ",
-      "zh_cn": "拉姆蕾塔"
+      "ja_jp": "ラムレッダ"
     },
     "aliases": [],
     "score": 0
@@ -3280,8 +3012,7 @@
   {
     "name": {
       "en_us": "Nectar",
-      "ja_jp": "ネクタル",
-      "zh_cn": "奈克塔尔"
+      "ja_jp": "ネクタル"
     },
     "aliases": [],
     "score": 0
@@ -3305,8 +3036,7 @@
   {
     "name": {
       "en_us": "Nicholas (Light)",
-      "ja_jp": "シロウ",
-      "zh_cn": "士郎（光）"
+      "ja_jp": "シロウ"
     },
     "aliases": [],
     "score": 0
@@ -3322,8 +3052,7 @@
   {
     "name": {
       "en_us": "Catura",
-      "ja_jp": "シャトラ",
-      "zh_cn": "夏托拉"
+      "ja_jp": "シャトラ"
     },
     "aliases": [],
     "score": 3
@@ -3331,8 +3060,7 @@
   {
     "name": {
       "en_us": "Sandalphon (Earth Grand)",
-      "ja_jp": "サンダルフォン",
-      "zh_cn": "圣德芬（土Grand）"
+      "ja_jp": "サンダルフォン"
     },
     "aliases": [],
     "score": 7
@@ -3340,8 +3068,7 @@
   {
     "name": {
       "en_us": "Vikala (Event)",
-      "ja_jp": "ビカラ",
-      "zh_cn": "碧卡拉"
+      "ja_jp": "ビカラ"
     },
     "aliases": [],
     "score": 26
@@ -3349,8 +3076,7 @@
   {
     "name": {
       "en_us": "Lily (Holiday)",
-      "ja_jp": "リリィ",
-      "zh_cn": "莉莉（圣诞）"
+      "ja_jp": "リリィ"
     },
     "aliases": [],
     "score": 5
@@ -3358,8 +3084,7 @@
   {
     "name": {
       "en_us": "Spinnah (Holiday)",
-      "ja_jp": "スピナー",
-      "zh_cn": "斯平纳（圣诞）"
+      "ja_jp": "スピナー"
     },
     "aliases": [],
     "score": 0
@@ -3391,8 +3116,7 @@
   {
     "name": {
       "en_us": "Mirin (Holiday)",
-      "ja_jp": "ミリン",
-      "zh_cn": "米林（圣诞）"
+      "ja_jp": "ミリン"
     },
     "aliases": [],
     "score": 0
@@ -3400,8 +3124,7 @@
   {
     "name": {
       "en_us": "Nemone (Holiday)",
-      "ja_jp": "ネモネ",
-      "zh_cn": "涅莫涅（圣诞）"
+      "ja_jp": "ネモネ"
     },
     "aliases": [],
     "score": 0
@@ -3409,8 +3132,7 @@
   {
     "name": {
       "en_us": "Fiorito",
-      "ja_jp": "フィオリト",
-      "zh_cn": "菲欧丽特"
+      "ja_jp": "フィオリト"
     },
     "aliases": [],
     "score": 0
@@ -3418,8 +3140,7 @@
   {
     "name": {
       "en_us": "Feather (SSR)",
-      "ja_jp": "フェザー",
-      "zh_cn": "菲扎"
+      "ja_jp": "フェザー"
     },
     "aliases": [],
     "score": 1
@@ -3427,8 +3148,7 @@
   {
     "name": {
       "en_us": "Sutera (SSR)",
-      "ja_jp": "スーテラ",
-      "zh_cn": "斯黛拉"
+      "ja_jp": "スーテラ"
     },
     "aliases": [],
     "score": 2
@@ -3444,8 +3164,7 @@
   {
     "name": {
       "en_us": "Rosetta (Halloween)",
-      "ja_jp": "ロゼッタ",
-      "zh_cn": "萝赛塔（万圣节）"
+      "ja_jp": "ロゼッタ"
     },
     "aliases": [],
     "score": 46
@@ -3453,8 +3172,7 @@
   {
     "name": {
       "en_us": "Azazel (Halloween)",
-      "ja_jp": "アザゼル",
-      "zh_cn": "阿萨谢尔（万圣节）"
+      "ja_jp": "アザゼル"
     },
     "aliases": [],
     "score": 13,
@@ -3471,8 +3189,7 @@
   {
     "name": {
       "en_us": "Florence",
-      "ja_jp": "フロレンス",
-      "zh_cn": "芙罗伦斯"
+      "ja_jp": "フロレンス"
     },
     "aliases": [],
     "score": 0
@@ -3480,8 +3197,7 @@
   {
     "name": {
       "en_us": "Gawain (Light)",
-      "ja_jp": "ガウェイン",
-      "zh_cn": "高文（光）"
+      "ja_jp": "ガウェイン"
     },
     "aliases": [],
     "score": 0
@@ -3489,8 +3205,7 @@
   {
     "name": {
       "en_us": "Golden Knight",
-      "ja_jp": "黄金の騎士",
-      "zh_cn": "金骑士"
+      "ja_jp": "黄金の騎士"
     },
     "aliases": [],
     "score": 0
@@ -3498,8 +3213,7 @@
   {
     "name": {
       "en_us": "Diantha",
-      "ja_jp": "ディアンサ",
-      "zh_cn": "戴安萨"
+      "ja_jp": "ディアンサ"
     },
     "aliases": [],
     "score": 0
@@ -3523,8 +3237,7 @@
   {
     "name": {
       "en_us": "Juliet (Water)",
-      "ja_jp": "ジュリエット",
-      "zh_cn": "朱丽叶（水）"
+      "ja_jp": "ジュリエット"
     },
     "aliases": [],
     "score": 0
@@ -3540,8 +3253,7 @@
   {
     "name": {
       "en_us": "Mimlemel (Summer)",
-      "ja_jp": "ミムルメモル",
-      "zh_cn": "米姆露梅莫璐（泳装）"
+      "ja_jp": "ミムルメモル"
     },
     "aliases": [],
     "score": 0
@@ -3549,8 +3261,7 @@
   {
     "name": {
       "en_us": "Silva (Summer)",
-      "ja_jp": "シルヴァ",
-      "zh_cn": "席尔瓦（泳装）"
+      "ja_jp": "シルヴァ"
     },
     "aliases": [],
     "score": 5
@@ -3558,8 +3269,7 @@
   {
     "name": {
       "en_us": "Albert (Summer)",
-      "ja_jp": "アルベール",
-      "zh_cn": "阿尔贝尔（泳装）"
+      "ja_jp": "アルベール"
     },
     "aliases": [],
     "score": 7,
@@ -3568,8 +3278,7 @@
   {
     "name": {
       "en_us": "Ferry (Summer)",
-      "ja_jp": "フェリ",
-      "zh_cn": "菲莉（泳装）"
+      "ja_jp": "フェリ"
     },
     "aliases": [],
     "score": 20
@@ -3577,8 +3286,7 @@
   {
     "name": {
       "en_us": "Rosamia (Yukata)",
-      "ja_jp": "ロザミア",
-      "zh_cn": "萝莎米娅（浴衣）"
+      "ja_jp": "ロザミア"
     },
     "aliases": [],
     "score": 3
@@ -3586,8 +3294,7 @@
   {
     "name": {
       "en_us": "Anila (Summer)",
-      "ja_jp": "アニラ",
-      "zh_cn": "阿妮拉（泳装）"
+      "ja_jp": "アニラ"
     },
     "aliases": [],
     "score": 5
@@ -3595,8 +3302,7 @@
   {
     "name": {
       "en_us": "Tyre (Yukata)",
-      "ja_jp": "タイアー",
-      "zh_cn": "泰亚（浴衣）"
+      "ja_jp": "タイアー"
     },
     "aliases": [],
     "score": 0
@@ -3604,8 +3310,7 @@
   {
     "name": {
       "en_us": "Meg (Event)",
-      "ja_jp": "メグ",
-      "zh_cn": "梅格"
+      "ja_jp": "メグ"
     },
     "aliases": [],
     "score": 0
@@ -3613,8 +3318,7 @@
   {
     "name": {
       "en_us": "Amira (Summer)",
-      "ja_jp": "アーミラ",
-      "zh_cn": "阿米拉（泳装）"
+      "ja_jp": "アーミラ"
     },
     "aliases": [],
     "score": 64,
@@ -3623,8 +3327,7 @@
   {
     "name": {
       "en_us": "Lucio (Summer)",
-      "ja_jp": "ルシオ",
-      "zh_cn": "路西欧（泳装）"
+      "ja_jp": "ルシオ"
     },
     "aliases": [],
     "score": 4
@@ -3632,8 +3335,7 @@
   {
     "name": {
       "en_us": "Leona (Grand)",
-      "ja_jp": "レオナ",
-      "zh_cn": "蕾欧娜（Grand）"
+      "ja_jp": "レオナ"
     },
     "aliases": [],
     "score": 0
@@ -3649,8 +3351,7 @@
   {
     "name": {
       "en_us": "Kolulu (Summer)",
-      "ja_jp": "コルル",
-      "zh_cn": "可露露（泳装）"
+      "ja_jp": "コルル"
     },
     "aliases": [],
     "score": 2
@@ -3674,8 +3375,7 @@
   {
     "name": {
       "en_us": "Naoise",
-      "ja_jp": "ノイシュ",
-      "zh_cn": "诺伊修"
+      "ja_jp": "ノイシュ"
     },
     "aliases": [],
     "score": 1
@@ -3683,8 +3383,7 @@
   {
     "name": {
       "en_us": "Satyr",
-      "ja_jp": "サテュロス",
-      "zh_cn": "萨提洛斯"
+      "ja_jp": "サテュロス"
     },
     "aliases": [],
     "score": 0
@@ -3692,8 +3391,7 @@
   {
     "name": {
       "en_us": "Percival (Light)",
-      "ja_jp": "パーシヴァル",
-      "zh_cn": "帕西瓦尔（光）"
+      "ja_jp": "パーシヴァル"
     },
     "aliases": [],
     "score": 8
@@ -3709,8 +3407,7 @@
   {
     "name": {
       "en_us": "Predator (SSR)",
-      "ja_jp": "プレデター",
-      "zh_cn": "布列迪塔"
+      "ja_jp": "プレデター"
     },
     "aliases": [],
     "score": 0
@@ -3718,8 +3415,7 @@
   {
     "name": {
       "en_us": "Illnott",
-      "ja_jp": "イルノート",
-      "zh_cn": "伊尔诺特"
+      "ja_jp": "イルノート"
     },
     "aliases": [],
     "score": 0
@@ -3735,8 +3431,7 @@
   {
     "name": {
       "en_us": "Reinhardtzar (Grand)",
-      "ja_jp": "ラインハルザ",
-      "zh_cn": "莱茵哈撒（Grand）"
+      "ja_jp": "ラインハルザ"
     },
     "aliases": [],
     "score": 1
@@ -3744,8 +3439,7 @@
   {
     "name": {
       "en_us": "Shura",
-      "ja_jp": "シュラ",
-      "zh_cn": "秋罗"
+      "ja_jp": "シュラ"
     },
     "aliases": [],
     "score": 0
@@ -3769,8 +3463,7 @@
   {
     "name": {
       "en_us": "Drang",
-      "ja_jp": "ドランク",
-      "zh_cn": "德朗克"
+      "ja_jp": "ドランク"
     },
     "aliases": [],
     "score": 2
@@ -3778,8 +3471,7 @@
   {
     "name": {
       "en_us": "Sturm",
-      "ja_jp": "スツルム",
-      "zh_cn": "斯特姆"
+      "ja_jp": "スツルム"
     },
     "aliases": [],
     "score": 8
@@ -3787,8 +3479,7 @@
   {
     "name": {
       "en_us": "Mugen",
-      "ja_jp": "ムゲン",
-      "zh_cn": "无限"
+      "ja_jp": "ムゲン"
     },
     "aliases": [],
     "score": 0
@@ -3796,8 +3487,7 @@
   {
     "name": {
       "en_us": "Teena (Summer)",
-      "ja_jp": "ティナ",
-      "zh_cn": "缇娜（泳装）"
+      "ja_jp": "ティナ"
     },
     "aliases": [],
     "score": 0
@@ -3805,8 +3495,7 @@
   {
     "name": {
       "en_us": "Seox (Event)",
-      "ja_jp": "シス",
-      "zh_cn": "希斯"
+      "ja_jp": "シス"
     },
     "aliases": [],
     "score": 2
@@ -3814,8 +3503,7 @@
   {
     "name": {
       "en_us": "Rei",
-      "ja_jp": "レイ",
-      "zh_cn": "零"
+      "ja_jp": "レイ"
     },
     "aliases": [],
     "score": 0
@@ -3831,8 +3519,7 @@
   {
     "name": {
       "en_us": "Lecia (Water)",
-      "ja_jp": "リーシャ",
-      "zh_cn": "莉夏（水）"
+      "ja_jp": "リーシャ"
     },
     "aliases": [],
     "score": 4
@@ -3840,8 +3527,7 @@
   {
     "name": {
       "en_us": "Grimnir (Valentine)",
-      "ja_jp": "グリームニル",
-      "zh_cn": "格里姆尼尔（情人节）"
+      "ja_jp": "グリームニル"
     },
     "aliases": [],
     "score": 4
@@ -3849,8 +3535,7 @@
   {
     "name": {
       "en_us": "Scathacha (Valentine)",
-      "ja_jp": "スカーサハ",
-      "zh_cn": "斯卡哈（情人节）"
+      "ja_jp": "スカーサハ"
     },
     "aliases": [],
     "score": 0
@@ -3858,8 +3543,7 @@
   {
     "name": {
       "en_us": "Yodarha (Wind)",
-      "ja_jp": "ヨダルラーハ",
-      "zh_cn": "尤达拉哈（风）"
+      "ja_jp": "ヨダルラーハ"
     },
     "aliases": [],
     "score": 1
@@ -3867,8 +3551,7 @@
   {
     "name": {
       "en_us": "Ilsa (Light)",
-      "ja_jp": "イルザ",
-      "zh_cn": "伊尔莎（光）"
+      "ja_jp": "イルザ"
     },
     "aliases": [],
     "score": 4
@@ -3876,8 +3559,7 @@
   {
     "name": {
       "en_us": "Jin",
-      "ja_jp": "ジン",
-      "zh_cn": "仁"
+      "ja_jp": "ジン"
     },
     "aliases": [],
     "score": 1
@@ -3885,8 +3567,7 @@
   {
     "name": {
       "en_us": "Danua (Light)",
-      "ja_jp": "ダヌア",
-      "zh_cn": "妲奴亚（光）"
+      "ja_jp": "ダヌア"
     },
     "aliases": [],
     "score": 0
@@ -3894,8 +3575,7 @@
   {
     "name": {
       "en_us": "Noa (Grand)",
-      "ja_jp": "ノア",
-      "zh_cn": "诺亚（Grand）"
+      "ja_jp": "ノア"
     },
     "aliases": [],
     "score": 3
@@ -3903,8 +3583,7 @@
   {
     "name": {
       "en_us": "Lucius (SSR)",
-      "ja_jp": "ルシウス",
-      "zh_cn": "卢修斯"
+      "ja_jp": "ルシウス"
     },
     "aliases": [],
     "score": 2
@@ -3912,8 +3591,7 @@
   {
     "name": {
       "en_us": "Yuisis (Fire)",
-      "ja_jp": "ユイシス",
-      "zh_cn": "优希斯（火）"
+      "ja_jp": "ユイシス"
     },
     "aliases": [],
     "score": 0
@@ -3921,8 +3599,7 @@
   {
     "name": {
       "en_us": "Vikala",
-      "ja_jp": "ビカラ",
-      "zh_cn": "碧卡拉"
+      "ja_jp": "ビカラ"
     },
     "aliases": [],
     "score": 26
@@ -3930,8 +3607,7 @@
   {
     "name": {
       "en_us": "Helel ben Shalem",
-      "ja_jp": "ヘレル・ベン・シャレム",
-      "zh_cn": "赫莱尔·本·夏蕾姆"
+      "ja_jp": "ヘレル・ベン・シャレム"
     },
     "aliases": [],
     "score": 6
@@ -3939,8 +3615,7 @@
   {
     "name": {
       "en_us": "Joy (Event)",
-      "ja_jp": "ジョイ",
-      "zh_cn": "乔伊"
+      "ja_jp": "ジョイ"
     },
     "aliases": [],
     "score": 0
@@ -3948,8 +3623,7 @@
   {
     "name": {
       "en_us": "Kumbhira (Event)",
-      "ja_jp": "クビラ",
-      "zh_cn": "库碧拉"
+      "ja_jp": "クビラ"
     },
     "aliases": [],
     "score": 3
@@ -3957,8 +3631,7 @@
   {
     "name": {
       "en_us": "Seruel (Holiday)",
-      "ja_jp": "セルエル",
-      "zh_cn": "塞鲁艾尔（圣诞）"
+      "ja_jp": "セルエル"
     },
     "aliases": [],
     "score": 2
@@ -3966,8 +3639,7 @@
   {
     "name": {
       "en_us": "Narmaya (Holiday)",
-      "ja_jp": "ナルメア",
-      "zh_cn": "娜尔梅亚（圣诞）"
+      "ja_jp": "ナルメア"
     },
     "aliases": [],
     "score": 49
@@ -3975,8 +3647,7 @@
   {
     "name": {
       "en_us": "Vira (Promo)",
-      "ja_jp": "ヴィーラ",
-      "zh_cn": "维拉"
+      "ja_jp": "ヴィーラ"
     },
     "aliases": [],
     "score": 32
@@ -3991,8 +3662,7 @@
   {
     "name": {
       "en_us": "Magisa (Holiday)",
-      "ja_jp": "マギサ",
-      "zh_cn": "玛姬莎（圣诞）"
+      "ja_jp": "マギサ"
     },
     "aliases": [],
     "score": 0
@@ -4000,8 +3670,7 @@
   {
     "name": {
       "en_us": "Meteon (Holiday)",
-      "ja_jp": "ミュオン",
-      "zh_cn": "缪恩（圣诞）"
+      "ja_jp": "ミュオン"
     },
     "aliases": [],
     "score": 0
@@ -4009,8 +3678,7 @@
   {
     "name": {
       "en_us": "Jeanne d'Arc (Grand)",
-      "ja_jp": "ジャンヌダルク",
-      "zh_cn": "贞德（Grand）"
+      "ja_jp": "ジャンヌダルク"
     },
     "aliases": [],
     "score": 25,
@@ -4019,8 +3687,7 @@
   {
     "name": {
       "en_us": "Shitori",
-      "ja_jp": "シトリ",
-      "zh_cn": "志鸟"
+      "ja_jp": "シトリ"
     },
     "aliases": [],
     "score": 0
@@ -4036,8 +3703,7 @@
   {
     "name": {
       "en_us": "Kou",
-      "ja_jp": "コウ",
-      "zh_cn": "蔻"
+      "ja_jp": "コウ"
     },
     "aliases": [],
     "score": 3
@@ -4045,8 +3711,7 @@
   {
     "name": {
       "en_us": "Societte (Wind)",
-      "ja_jp": "ソシエ",
-      "zh_cn": "苏丝雅（风）"
+      "ja_jp": "ソシエ"
     },
     "aliases": [],
     "score": 3
@@ -4054,8 +3719,7 @@
   {
     "name": {
       "en_us": "You (Event)",
-      "ja_jp": "ヨウ",
-      "zh_cn": "容"
+      "ja_jp": "ヨウ"
     },
     "aliases": [],
     "score": 1
@@ -4063,8 +3727,7 @@
   {
     "name": {
       "en_us": "Hallessena (Halloween)",
-      "ja_jp": "ハレゼナ",
-      "zh_cn": "哈雷泽娜（万圣节）"
+      "ja_jp": "ハレゼナ"
     },
     "aliases": [],
     "score": 0
@@ -4088,8 +3751,7 @@
   {
     "name": {
       "en_us": "Monika (Grand)",
-      "ja_jp": "モニカ",
-      "zh_cn": "莫妮卡（Grand）"
+      "ja_jp": "モニカ"
     },
     "aliases": [],
     "score": 0
@@ -4097,8 +3759,7 @@
   {
     "name": {
       "en_us": "Siegfried (Fire)",
-      "ja_jp": "ジークフリート",
-      "zh_cn": "齐格飞（火）"
+      "ja_jp": "ジークフリート"
     },
     "aliases": [],
     "score": 4
@@ -4106,8 +3767,7 @@
   {
     "name": {
       "en_us": "La Coiffe (SR)",
-      "ja_jp": "コワフュール",
-      "zh_cn": "可瓦菲尔"
+      "ja_jp": "コワフュール"
     },
     "aliases": [],
     "score": 0
@@ -4115,8 +3775,7 @@
   {
     "name": {
       "en_us": "Sara (Light)",
-      "ja_jp": "サラ",
-      "zh_cn": "莎拉（光）"
+      "ja_jp": "サラ"
     },
     "aliases": [],
     "score": 3
@@ -4131,8 +3790,7 @@
   {
     "name": {
       "en_us": "Tabina",
-      "ja_jp": "タヴィーナ",
-      "zh_cn": "塔薇娜"
+      "ja_jp": "タヴィーナ"
     },
     "aliases": [],
     "score": 1
@@ -4148,8 +3806,7 @@
   {
     "name": {
       "en_us": "Alexiel (Summer)",
-      "ja_jp": "ブローディア",
-      "zh_cn": "布罗蒂娅（泳装）"
+      "ja_jp": "ブローディア"
     },
     "aliases": [],
     "score": 5
@@ -4157,8 +3814,7 @@
   {
     "name": {
       "en_us": "Leona (Yukata)",
-      "ja_jp": "レオナ",
-      "zh_cn": "蕾欧娜（浴衣）"
+      "ja_jp": "レオナ"
     },
     "aliases": [],
     "score": 0
@@ -4190,8 +3846,7 @@
   {
     "name": {
       "en_us": "Anthuria (Yukata)",
-      "ja_jp": "アンスリア",
-      "zh_cn": "安苏莉娅（浴衣）"
+      "ja_jp": "アンスリア"
     },
     "aliases": [],
     "score": 0
@@ -4199,8 +3854,7 @@
   {
     "name": {
       "en_us": "Cassius (Yukata)",
-      "ja_jp": "カシウス",
-      "zh_cn": "卡西乌斯（浴衣）"
+      "ja_jp": "カシウス"
     },
     "aliases": [],
     "score": 0
@@ -4208,8 +3862,7 @@
   {
     "name": {
       "en_us": "Jessica (Yukata)",
-      "ja_jp": "ジェシカ",
-      "zh_cn": "杰西卡（浴衣）"
+      "ja_jp": "ジェシカ"
     },
     "aliases": [],
     "score": 6
@@ -4217,8 +3870,7 @@
   {
     "name": {
       "en_us": "Europa (Summer)",
-      "ja_jp": "エウロペ",
-      "zh_cn": "欧罗巴（泳装）"
+      "ja_jp": "エウロペ"
     },
     "aliases": [],
     "score": 5
@@ -4234,8 +3886,7 @@
   {
     "name": {
       "en_us": "Cagliostro (Summer)",
-      "ja_jp": "カリオストロ",
-      "zh_cn": "卡莉奥斯特萝（泳装）"
+      "ja_jp": "カリオストロ"
     },
     "aliases": [],
     "score": 69
@@ -4251,8 +3902,7 @@
   {
     "name": {
       "en_us": "Sandalphon (Summer)",
-      "ja_jp": "サンダルフォン",
-      "zh_cn": "圣德芬（泳装）"
+      "ja_jp": "サンダルフォン"
     },
     "aliases": [],
     "score": 7
@@ -4260,8 +3910,7 @@
   {
     "name": {
       "en_us": "Halluel and Malluel (Summer)",
-      "ja_jp": "ハールート・マールート",
-      "zh_cn": "哈露特·玛露特（泳装）"
+      "ja_jp": "ハールート・マールート"
     },
     "aliases": [],
     "score": 0
@@ -4269,8 +3918,7 @@
   {
     "name": {
       "en_us": "Kolulu",
-      "ja_jp": "コルル",
-      "zh_cn": "可露露"
+      "ja_jp": "コルル"
     },
     "aliases": [],
     "score": 2
@@ -4278,8 +3926,7 @@
   {
     "name": {
       "en_us": "Lelouch Lamperouge",
-      "ja_jp": "ルルーシュ・ランペルージ",
-      "zh_cn": "鲁鲁修·兰佩路基"
+      "ja_jp": "ルルーシュ・ランペルージ"
     },
     "aliases": [],
     "score": 1278,
@@ -4298,8 +3945,7 @@
   {
     "name": {
       "en_us": "Kallen Kouzuki",
-      "ja_jp": "紅月カレン",
-      "zh_cn": "红月卡莲"
+      "ja_jp": "紅月カレン"
     },
     "aliases": [],
     "score": 356,
@@ -4310,8 +3956,7 @@
   {
     "name": {
       "en_us": "Suzaku Kururugi",
-      "ja_jp": "枢木スザク",
-      "zh_cn": "枢木朱雀"
+      "ja_jp": "枢木スザク"
     },
     "aliases": [],
     "score": 178,
@@ -4330,8 +3975,7 @@
   {
     "name": {
       "en_us": "Ladiva (SSR)",
-      "ja_jp": "ファスティバ",
-      "zh_cn": "法斯提瓦"
+      "ja_jp": "ファスティバ"
     },
     "aliases": [],
     "score": 0
@@ -4347,8 +3991,7 @@
   {
     "name": {
       "en_us": "Karyl",
-      "ja_jp": "キャル",
-      "zh_cn": "凯露"
+      "ja_jp": "キャル"
     },
     "aliases": [],
     "score": 247,
@@ -4359,8 +4002,7 @@
   {
     "name": {
       "en_us": "Baal",
-      "ja_jp": "バアル",
-      "zh_cn": "巴尔"
+      "ja_jp": "バアル"
     },
     "aliases": [],
     "score": 0
@@ -4376,8 +4018,7 @@
   {
     "name": {
       "en_us": "Medusa",
-      "ja_jp": "メドゥーサ",
-      "zh_cn": "美杜莎"
+      "ja_jp": "メドゥーサ"
     },
     "aliases": [],
     "score": 9
@@ -4385,8 +4026,7 @@
   {
     "name": {
       "en_us": "Richard (SR)",
-      "ja_jp": "リチャード",
-      "zh_cn": "理查德"
+      "ja_jp": "リチャード"
     },
     "aliases": [],
     "score": 1
@@ -4394,8 +4034,7 @@
   {
     "name": {
       "en_us": "Macula Marius",
-      "ja_jp": "マキュラ・マリウス",
-      "zh_cn": "玛裘拉·玛利乌斯"
+      "ja_jp": "マキュラ・マリウス"
     },
     "aliases": [],
     "score": 0
@@ -4403,8 +4042,7 @@
   {
     "name": {
       "en_us": "Grimnir",
-      "ja_jp": "グリームニル",
-      "zh_cn": "格里姆尼尔"
+      "ja_jp": "グリームニル"
     },
     "aliases": [],
     "score": 4
@@ -4412,8 +4050,7 @@
   {
     "name": {
       "en_us": "Vira (Wind)",
-      "ja_jp": "ヴィーラ",
-      "zh_cn": "维拉（风）"
+      "ja_jp": "ヴィーラ"
     },
     "aliases": [],
     "score": 32
@@ -4421,8 +4058,7 @@
   {
     "name": {
       "en_us": "Korwa (SR)",
-      "ja_jp": "コルワ",
-      "zh_cn": "可露瓦"
+      "ja_jp": "コルワ"
     },
     "aliases": [],
     "score": 10
@@ -4430,8 +4066,7 @@
   {
     "name": {
       "en_us": "Yuel (Summer)",
-      "ja_jp": "ユエル",
-      "zh_cn": "尤艾尔（泳装）"
+      "ja_jp": "ユエル"
     },
     "aliases": [],
     "score": 7
@@ -4439,8 +4074,7 @@
   {
     "name": {
       "en_us": "Nier",
-      "ja_jp": "ニーア",
-      "zh_cn": "尼娅"
+      "ja_jp": "ニーア"
     },
     "aliases": [],
     "score": 3
@@ -4448,8 +4082,7 @@
   {
     "name": {
       "en_us": "Haaselia",
-      "ja_jp": "ハーゼリーラ",
-      "zh_cn": "哈泽丽拉"
+      "ja_jp": "ハーゼリーラ"
     },
     "aliases": [],
     "score": 0
@@ -4457,8 +4090,7 @@
   {
     "name": {
       "en_us": "Alanaan",
-      "ja_jp": "アラナン",
-      "zh_cn": "阿拉南"
+      "ja_jp": "アラナン"
     },
     "aliases": [],
     "score": 0
@@ -4466,8 +4098,7 @@
   {
     "name": {
       "en_us": "Katzelia",
-      "ja_jp": "カッツェリーラ",
-      "zh_cn": "卡兹里拉"
+      "ja_jp": "カッツェリーラ"
     },
     "aliases": [],
     "score": 0
@@ -4475,8 +4106,7 @@
   {
     "name": {
       "en_us": "Lobelia",
-      "ja_jp": "ロベリア",
-      "zh_cn": "洛贝利亚"
+      "ja_jp": "ロベリア"
     },
     "aliases": [],
     "score": 0
@@ -4484,8 +4114,7 @@
   {
     "name": {
       "en_us": "Caim",
-      "ja_jp": "カイム",
-      "zh_cn": "凯姆"
+      "ja_jp": "カイム"
     },
     "aliases": [],
     "score": 0
@@ -4493,8 +4122,7 @@
   {
     "name": {
       "en_us": "Estarriola",
-      "ja_jp": "エスタリオラ",
-      "zh_cn": "埃斯塔利奥拉"
+      "ja_jp": "エスタリオラ"
     },
     "aliases": [],
     "score": 0
@@ -4502,8 +4130,7 @@
   {
     "name": {
       "en_us": "Geisenborger",
-      "ja_jp": "ガイゼンボーガ",
-      "zh_cn": "盖森伯格"
+      "ja_jp": "ガイゼンボーガ"
     },
     "aliases": [],
     "score": 0
@@ -4511,8 +4138,7 @@
   {
     "name": {
       "en_us": "Fraux",
-      "ja_jp": "フラウ",
-      "zh_cn": "芙劳"
+      "ja_jp": "フラウ"
     },
     "aliases": [],
     "score": 2
@@ -4520,8 +4146,7 @@
   {
     "name": {
       "en_us": "Maria Theresa",
-      "ja_jp": "マリア・テレサ",
-      "zh_cn": "玛利亚・特蕾莎"
+      "ja_jp": "マリア・テレサ"
     },
     "aliases": [],
     "score": 0
@@ -4529,8 +4154,7 @@
   {
     "name": {
       "en_us": "Ferry (Grand)",
-      "ja_jp": "フェリ",
-      "zh_cn": "菲莉（Grand）"
+      "ja_jp": "フェリ"
     },
     "aliases": [],
     "score": 20
@@ -4538,8 +4162,7 @@
   {
     "name": {
       "en_us": "Heles (Wind)",
-      "ja_jp": "ヘルエス",
-      "zh_cn": "赫尔艾斯（风）"
+      "ja_jp": "ヘルエス"
     },
     "aliases": [],
     "score": 6
@@ -4547,8 +4170,7 @@
   {
     "name": {
       "en_us": "Mirin (Light)",
-      "ja_jp": "ミリン",
-      "zh_cn": "米林（光）"
+      "ja_jp": "ミリン"
     },
     "aliases": [],
     "score": 0
@@ -4556,8 +4178,7 @@
   {
     "name": {
       "en_us": "Melissabelle (Valentine)",
-      "ja_jp": "メリッサベル",
-      "zh_cn": "梅丽莎贝尔（情人节）"
+      "ja_jp": "メリッサベル"
     },
     "aliases": [],
     "score": 0
@@ -4565,8 +4186,7 @@
   {
     "name": {
       "en_us": "Clarisse (Valentine)",
-      "ja_jp": "クラリス",
-      "zh_cn": "克拉莉丝（情人节）"
+      "ja_jp": "クラリス"
     },
     "aliases": [],
     "score": 14
@@ -4582,8 +4202,7 @@
   {
     "name": {
       "en_us": "Sen (SSR)",
-      "ja_jp": "セン",
-      "zh_cn": "千"
+      "ja_jp": "セン"
     },
     "aliases": [],
     "score": 6
@@ -4591,8 +4210,7 @@
   {
     "name": {
       "en_us": "Catherine (SR)",
-      "ja_jp": "キャサリン",
-      "zh_cn": "凯瑟琳"
+      "ja_jp": "キャサリン"
     },
     "aliases": [],
     "score": 0
@@ -4616,8 +4234,7 @@
   {
     "name": {
       "en_us": "Skull",
-      "ja_jp": "スカル",
-      "zh_cn": "斯卡尔"
+      "ja_jp": "スカル"
     },
     "aliases": [],
     "score": 59,
@@ -4628,8 +4245,7 @@
   {
     "name": {
       "en_us": "Athena",
-      "ja_jp": "アテナ",
-      "zh_cn": "雅典娜"
+      "ja_jp": "アテナ"
     },
     "aliases": [],
     "score": 2
@@ -4637,8 +4253,7 @@
   {
     "name": {
       "en_us": "Eustace (Dark)",
-      "ja_jp": "ユーステス",
-      "zh_cn": "尤斯缇斯（暗）"
+      "ja_jp": "ユーステス"
     },
     "aliases": [],
     "score": 1
@@ -4646,8 +4261,7 @@
   {
     "name": {
       "en_us": "Kumbhira",
-      "ja_jp": "クビラ",
-      "zh_cn": "库碧拉"
+      "ja_jp": "クビラ"
     },
     "aliases": [],
     "score": 3
@@ -4655,8 +4269,7 @@
   {
     "name": {
       "en_us": "Cassius (Event)",
-      "ja_jp": "カシウス",
-      "zh_cn": "卡西乌斯"
+      "ja_jp": "カシウス"
     },
     "aliases": [],
     "score": 0
@@ -4664,8 +4277,7 @@
   {
     "name": {
       "en_us": "Beatrix (SR)",
-      "ja_jp": "ベアトリクス",
-      "zh_cn": "贝阿朵丽丝"
+      "ja_jp": "ベアトリクス"
     },
     "aliases": [],
     "score": 11
@@ -4673,8 +4285,7 @@
   {
     "name": {
       "en_us": "Shiva",
-      "ja_jp": "シヴァ",
-      "zh_cn": "湿婆"
+      "ja_jp": "シヴァ"
     },
     "aliases": [],
     "score": 1
@@ -4682,8 +4293,7 @@
   {
     "name": {
       "en_us": "Metera (Holiday)",
-      "ja_jp": "メーテラ",
-      "zh_cn": "美黛拉（圣诞）"
+      "ja_jp": "メーテラ"
     },
     "aliases": [],
     "score": 0
@@ -4691,8 +4301,7 @@
   {
     "name": {
       "en_us": "Yaia (Holiday)",
-      "ja_jp": "ヤイア",
-      "zh_cn": "丫丫（圣诞）"
+      "ja_jp": "ヤイア"
     },
     "aliases": [],
     "score": 0
@@ -4700,8 +4309,7 @@
   {
     "name": {
       "en_us": "Kokkoro",
-      "ja_jp": "コッコロ",
-      "zh_cn": "可可萝"
+      "ja_jp": "コッコロ"
     },
     "aliases": [],
     "score": 219,
@@ -4712,8 +4320,7 @@
   {
     "name": {
       "en_us": "Pecorine",
-      "ja_jp": "ペコリーヌ",
-      "zh_cn": "佩可莉姆"
+      "ja_jp": "ペコリーヌ"
     },
     "aliases": [],
     "score": 137,
@@ -4724,8 +4331,7 @@
   {
     "name": {
       "en_us": "Charlotta (Light)",
-      "ja_jp": "シャルロッテ",
-      "zh_cn": "夏洛特（光）"
+      "ja_jp": "シャルロッテ"
     },
     "aliases": [],
     "score": 22
@@ -4733,8 +4339,7 @@
   {
     "name": {
       "en_us": "Sevilbarra (Event)",
-      "ja_jp": "サビルバラ",
-      "zh_cn": "萨比尔巴拉"
+      "ja_jp": "サビルバラ"
     },
     "aliases": [],
     "score": 0
@@ -4742,8 +4347,7 @@
   {
     "name": {
       "en_us": "Razia (SR)",
-      "ja_jp": "ラスティナ",
-      "zh_cn": "拉丝缇娜"
+      "ja_jp": "ラスティナ"
     },
     "aliases": [],
     "score": 0
@@ -4751,8 +4355,7 @@
   {
     "name": {
       "en_us": "Yurius",
-      "ja_jp": "ユリウス",
-      "zh_cn": "尤里乌斯"
+      "ja_jp": "ユリウス"
     },
     "aliases": [],
     "score": 0
@@ -4776,8 +4379,7 @@
   {
     "name": {
       "en_us": "Aglovale",
-      "ja_jp": "アグロヴァル",
-      "zh_cn": "阿古罗瓦尔"
+      "ja_jp": "アグロヴァル"
     },
     "aliases": [],
     "score": 1
@@ -4801,8 +4403,7 @@
   {
     "name": {
       "en_us": "Monika",
-      "ja_jp": "モニカ",
-      "zh_cn": "莫妮卡"
+      "ja_jp": "モニカ"
     },
     "aliases": [],
     "score": 0
@@ -4810,8 +4411,7 @@
   {
     "name": {
       "en_us": "Europa",
-      "ja_jp": "エウロペ",
-      "zh_cn": "欧罗巴"
+      "ja_jp": "エウロペ"
     },
     "aliases": [],
     "score": 5
@@ -4819,8 +4419,7 @@
   {
     "name": {
       "en_us": "Lady Grey (Halloween)",
-      "ja_jp": "レディ・グレイ",
-      "zh_cn": "灰夫人（万圣节）"
+      "ja_jp": "レディ・グレイ"
     },
     "aliases": [],
     "score": 2
@@ -4828,8 +4427,7 @@
   {
     "name": {
       "en_us": "Feather (Halloween)",
-      "ja_jp": "フェザー",
-      "zh_cn": "菲扎（万圣节）"
+      "ja_jp": "フェザー"
     },
     "aliases": [],
     "score": 1
@@ -4845,8 +4443,7 @@
   {
     "name": {
       "en_us": "Silva (Light)",
-      "ja_jp": "シルヴァ",
-      "zh_cn": "席尔瓦（光）"
+      "ja_jp": "シルヴァ"
     },
     "aliases": [],
     "score": 5
@@ -4854,8 +4451,7 @@
   {
     "name": {
       "en_us": "Juri",
-      "ja_jp": "ユーリ",
-      "zh_cn": "尤利"
+      "ja_jp": "ユーリ"
     },
     "aliases": [],
     "score": 0
@@ -4863,8 +4459,7 @@
   {
     "name": {
       "en_us": "Freezie",
-      "ja_jp": "フーちゃん",
-      "zh_cn": "小芙"
+      "ja_jp": "フーちゃん"
     },
     "aliases": [],
     "score": 0
@@ -4880,8 +4475,7 @@
   {
     "name": {
       "en_us": "Pholia",
-      "ja_jp": "フォリア",
-      "zh_cn": "芙莉亚"
+      "ja_jp": "フォリア"
     },
     "aliases": [],
     "score": 0
@@ -4889,8 +4483,7 @@
   {
     "name": {
       "en_us": "Tsubasa",
-      "ja_jp": "ツバサ",
-      "zh_cn": "翼"
+      "ja_jp": "ツバサ"
     },
     "aliases": [],
     "score": 0
@@ -4906,8 +4499,7 @@
   {
     "name": {
       "en_us": "Grea (Summer)",
-      "ja_jp": "グレア",
-      "zh_cn": "古蕾雅（泳装）"
+      "ja_jp": "グレア"
     },
     "aliases": [],
     "score": 106,
@@ -4918,8 +4510,7 @@
   {
     "name": {
       "en_us": "Almeida (Summer)",
-      "ja_jp": "アルメイダ",
-      "zh_cn": "阿尔梅达（泳装）"
+      "ja_jp": "アルメイダ"
     },
     "aliases": [],
     "score": 0
@@ -4951,8 +4542,7 @@
   {
     "name": {
       "en_us": "Arulumaya (Yukata)",
-      "ja_jp": "アルルメイヤ",
-      "zh_cn": "阿露露梅娅（浴衣）"
+      "ja_jp": "アルルメイヤ"
     },
     "aliases": [],
     "score": 0
@@ -4960,8 +4550,7 @@
   {
     "name": {
       "en_us": "Farrah (Summer)",
-      "ja_jp": "ファラ",
-      "zh_cn": "法拉（泳装）"
+      "ja_jp": "ファラ"
     },
     "aliases": [],
     "score": 2
@@ -4969,8 +4558,7 @@
   {
     "name": {
       "en_us": "Naoise (Summer)",
-      "ja_jp": "ノイシュ",
-      "zh_cn": "诺伊修（泳装）"
+      "ja_jp": "ノイシュ"
     },
     "aliases": [],
     "score": 1
@@ -4978,8 +4566,7 @@
   {
     "name": {
       "en_us": "Ilsa (Summer)",
-      "ja_jp": "イルザ",
-      "zh_cn": "伊尔莎（泳装）"
+      "ja_jp": "イルザ"
     },
     "aliases": [],
     "score": 4
@@ -4987,8 +4574,7 @@
   {
     "name": {
       "en_us": "Lilele (Summer)",
-      "ja_jp": "リルル",
-      "zh_cn": "莉露露（泳装）"
+      "ja_jp": "リルル"
     },
     "aliases": [],
     "score": 1
@@ -4996,8 +4582,7 @@
   {
     "name": {
       "en_us": "Olivia (Event)",
-      "ja_jp": "オリヴィエ",
-      "zh_cn": "奥莉薇尔"
+      "ja_jp": "オリヴィエ"
     },
     "aliases": [],
     "score": 0
@@ -5005,8 +4590,7 @@
   {
     "name": {
       "en_us": "Rosetta (Summer)",
-      "ja_jp": "ロゼッタ",
-      "zh_cn": "萝赛塔（泳装）"
+      "ja_jp": "ロゼッタ"
     },
     "aliases": [],
     "score": 46
@@ -5014,8 +4598,7 @@
   {
     "name": {
       "en_us": "Yuisis (Yukata)",
-      "ja_jp": "ユイシス",
-      "zh_cn": "优希斯（浴衣）"
+      "ja_jp": "ユイシス"
     },
     "aliases": [],
     "score": 0
@@ -5023,8 +4606,7 @@
   {
     "name": {
       "en_us": "Selfira",
-      "ja_jp": "セレフィラ",
-      "zh_cn": "塞尔菲拉"
+      "ja_jp": "セレフィラ"
     },
     "aliases": [],
     "score": 0
@@ -5032,8 +4614,7 @@
   {
     "name": {
       "en_us": "Elta (Light)",
-      "ja_jp": "エルタ",
-      "zh_cn": "艾尔塔（光）"
+      "ja_jp": "エルタ"
     },
     "aliases": [],
     "score": 1
@@ -5066,8 +4647,7 @@
   {
     "name": {
       "en_us": "Lunalu (SSR)",
-      "ja_jp": "ルナール",
-      "zh_cn": "露娜露"
+      "ja_jp": "ルナール"
     },
     "aliases": [],
     "score": 0
@@ -5075,8 +4655,7 @@
   {
     "name": {
       "en_us": "Cain (Grand)",
-      "ja_jp": "カイン",
-      "zh_cn": "该隐（Grand）"
+      "ja_jp": "カイン"
     },
     "aliases": [],
     "score": 1
@@ -5084,8 +4663,7 @@
   {
     "name": {
       "en_us": "Spinnah",
-      "ja_jp": "スピナー",
-      "zh_cn": "斯平纳"
+      "ja_jp": "スピナー"
     },
     "aliases": [],
     "score": 0
@@ -5093,8 +4671,7 @@
   {
     "name": {
       "en_us": "Soriz (SSR)",
-      "ja_jp": "ソリッズ",
-      "zh_cn": "索利茲"
+      "ja_jp": "ソリッズ"
     },
     "aliases": [],
     "score": 1
@@ -5102,8 +4679,7 @@
   {
     "name": {
       "en_us": "Leona",
-      "ja_jp": "レオナ",
-      "zh_cn": "蕾欧娜"
+      "ja_jp": "レオナ"
     },
     "aliases": [],
     "score": 0
@@ -5111,8 +4687,7 @@
   {
     "name": {
       "en_us": "Cucouroux (SSR)",
-      "ja_jp": "ククル",
-      "zh_cn": "库库鲁"
+      "ja_jp": "ククル"
     },
     "aliases": [],
     "score": 0
@@ -5120,8 +4695,7 @@
   {
     "name": {
       "en_us": "Aliza (Water)",
-      "ja_jp": "アリーザ",
-      "zh_cn": "阿丽莎（水）"
+      "ja_jp": "アリーザ"
     },
     "aliases": [],
     "score": 6
@@ -5129,8 +4703,7 @@
   {
     "name": {
       "en_us": "Carmelina (SR)",
-      "ja_jp": "カルメリーナ",
-      "zh_cn": "卡露梅莉娜"
+      "ja_jp": "カルメリーナ"
     },
     "aliases": [],
     "score": 0
@@ -5138,8 +4711,7 @@
   {
     "name": {
       "en_us": "Alexiel",
-      "ja_jp": "ブローディア",
-      "zh_cn": "布罗蒂娅"
+      "ja_jp": "ブローディア"
     },
     "aliases": [],
     "score": 5
@@ -5147,8 +4719,7 @@
   {
     "name": {
       "en_us": "Barawa (SR)",
-      "ja_jp": "バロワ",
-      "zh_cn": "巴洛瓦"
+      "ja_jp": "バロワ"
     },
     "aliases": [],
     "score": 0
@@ -5156,8 +4727,7 @@
   {
     "name": {
       "en_us": "Tōru Amuro",
-      "ja_jp": "安室透",
-      "zh_cn": "安室透"
+      "ja_jp": "安室透"
     },
     "aliases": [],
     "score": 77,
@@ -5166,8 +4736,7 @@
   {
     "name": {
       "en_us": "Conan Edogawa",
-      "ja_jp": "江戸川コナン",
-      "zh_cn": "江户川柯南"
+      "ja_jp": "江戸川コナン"
     },
     "aliases": [],
     "score": 244,
@@ -5178,8 +4747,7 @@
   {
     "name": {
       "en_us": "Nicholas",
-      "ja_jp": "シロウ",
-      "zh_cn": "士郎"
+      "ja_jp": "シロウ"
     },
     "aliases": [],
     "score": 0
@@ -5187,8 +4755,7 @@
   {
     "name": {
       "en_us": "Robomi",
-      "ja_jp": "ロボミ",
-      "zh_cn": "萝伯美"
+      "ja_jp": "ロボミ"
     },
     "aliases": [],
     "score": 0
@@ -5196,8 +4763,7 @@
   {
     "name": {
       "en_us": "Jeanne d'Arc (Summer)",
-      "ja_jp": "ジャンヌダルク",
-      "zh_cn": "贞德（泳装）"
+      "ja_jp": "ジャンヌダルク"
     },
     "aliases": [],
     "score": 25,
@@ -5206,8 +4772,7 @@
   {
     "name": {
       "en_us": "Sandalphon (Event)",
-      "ja_jp": "サンダルフォン",
-      "zh_cn": "圣德芬"
+      "ja_jp": "サンダルフォン"
     },
     "aliases": [],
     "score": 7
@@ -5215,8 +4780,7 @@
   {
     "name": {
       "en_us": "Tiamat",
-      "ja_jp": "ティアマト",
-      "zh_cn": "提亚玛特"
+      "ja_jp": "ティアマト"
     },
     "aliases": [],
     "score": 2
@@ -5224,8 +4788,7 @@
   {
     "name": {
       "en_us": "Nezahualpilli (SR)",
-      "ja_jp": "ネツァワルピリ",
-      "zh_cn": "聂查瓦尔皮利"
+      "ja_jp": "ネツァワルピリ"
     },
     "aliases": [],
     "score": 1
@@ -5233,8 +4796,7 @@
   {
     "name": {
       "en_us": "Medusa (Valentine)",
-      "ja_jp": "メドゥーサ",
-      "zh_cn": "美杜莎（情人节）"
+      "ja_jp": "メドゥーサ"
     },
     "aliases": [],
     "score": 9
@@ -5242,8 +4804,7 @@
   {
     "name": {
       "en_us": "Teena (Valentine)",
-      "ja_jp": "ティナ",
-      "zh_cn": "缇娜（情人节）"
+      "ja_jp": "ティナ"
     },
     "aliases": [],
     "score": 0
@@ -5251,8 +4812,7 @@
   {
     "name": {
       "en_us": "Narmaya (Valentine)",
-      "ja_jp": "ナルメア",
-      "zh_cn": "娜尔梅亚（情人节）"
+      "ja_jp": "ナルメア"
     },
     "aliases": [],
     "score": 49
@@ -5260,8 +4820,7 @@
   {
     "name": {
       "en_us": "Zooey",
-      "ja_jp": "ゾーイ",
-      "zh_cn": "佐伊"
+      "ja_jp": "ゾーイ"
     },
     "aliases": [],
     "score": 7
@@ -5269,8 +4828,7 @@
   {
     "name": {
       "en_us": "Randall (SR)",
-      "ja_jp": "ランドル",
-      "zh_cn": "兰德尔"
+      "ja_jp": "ランドル"
     },
     "aliases": [],
     "score": 1
@@ -5278,8 +4836,7 @@
   {
     "name": {
       "en_us": "Zooey (Event)",
-      "ja_jp": "ゾーイ",
-      "zh_cn": "佐伊"
+      "ja_jp": "ゾーイ"
     },
     "aliases": [],
     "score": 7
@@ -5287,8 +4844,7 @@
   {
     "name": {
       "en_us": "Therese (SSR)",
-      "ja_jp": "テレーズ",
-      "zh_cn": "特蕾兹"
+      "ja_jp": "テレーズ"
     },
     "aliases": [],
     "score": 2
@@ -5304,8 +4860,7 @@
   {
     "name": {
       "en_us": "Ilsa",
-      "ja_jp": "イルザ",
-      "zh_cn": "伊尔莎"
+      "ja_jp": "イルザ"
     },
     "aliases": [],
     "score": 4
@@ -5313,8 +4868,7 @@
   {
     "name": {
       "en_us": "Vajra",
-      "ja_jp": "ヴァジラ",
-      "zh_cn": "瓦姬拉"
+      "ja_jp": "ヴァジラ"
     },
     "aliases": [],
     "score": 11
@@ -5322,8 +4876,7 @@
   {
     "name": {
       "en_us": "Vaseraga (Earth)",
-      "ja_jp": "バザラガ",
-      "zh_cn": "巴萨拉卡（土）"
+      "ja_jp": "バザラガ"
     },
     "aliases": [],
     "score": 0
@@ -5331,8 +4884,7 @@
   {
     "name": {
       "en_us": "Zeta (Event)",
-      "ja_jp": "ゼタ",
-      "zh_cn": "泽塔"
+      "ja_jp": "ゼタ"
     },
     "aliases": [],
     "score": 30
@@ -5348,8 +4900,7 @@
   {
     "name": {
       "en_us": "Olivia (Grand)",
-      "ja_jp": "オリヴィエ",
-      "zh_cn": "奥莉薇尔（Grand）"
+      "ja_jp": "オリヴィエ"
     },
     "aliases": [],
     "score": 0
@@ -5366,8 +4917,7 @@
   {
     "name": {
       "en_us": "Mahira (Event)",
-      "ja_jp": "マキラ",
-      "zh_cn": "玛琪拉"
+      "ja_jp": "マキラ"
     },
     "aliases": [],
     "score": 6
@@ -5375,8 +4925,7 @@
   {
     "name": {
       "en_us": "Mary (Holiday)",
-      "ja_jp": "マリー",
-      "zh_cn": "玛丽（圣诞）"
+      "ja_jp": "マリー"
     },
     "aliases": [],
     "score": 4
@@ -5384,8 +4933,7 @@
   {
     "name": {
       "en_us": "Feena (Holiday)",
-      "ja_jp": "フィーナ",
-      "zh_cn": "菲娜（圣诞）"
+      "ja_jp": "フィーナ"
     },
     "aliases": [],
     "score": 0
@@ -5393,8 +4941,7 @@
   {
     "name": {
       "en_us": "Levi",
-      "ja_jp": "リヴァイ",
-      "zh_cn": "利威尔"
+      "ja_jp": "リヴァイ"
     },
     "aliases": [],
     "score": 779,
@@ -5413,8 +4960,7 @@
   {
     "name": {
       "en_us": "Lancelot (Wind)",
-      "ja_jp": "ランスロット",
-      "zh_cn": "兰斯洛特（风）"
+      "ja_jp": "ランスロット"
     },
     "aliases": [],
     "score": 5
@@ -5422,8 +4968,7 @@
   {
     "name": {
       "en_us": "Arthur (Event)",
-      "ja_jp": "アーサー",
-      "zh_cn": "亚瑟"
+      "ja_jp": "アーサー"
     },
     "aliases": [],
     "score": 2
@@ -5431,8 +4976,7 @@
   {
     "name": {
       "en_us": "Sophia (SR)",
-      "ja_jp": "ソフィア",
-      "zh_cn": "索菲娅"
+      "ja_jp": "ソフィア"
     },
     "aliases": [],
     "score": 4
@@ -5440,8 +4984,7 @@
   {
     "name": {
       "en_us": "Reinhardtzar",
-      "ja_jp": "ラインハルザ",
-      "zh_cn": "莱茵哈撒"
+      "ja_jp": "ラインハルザ"
     },
     "aliases": [],
     "score": 1
@@ -5449,8 +4992,7 @@
   {
     "name": {
       "en_us": "Vira (Grand)",
-      "ja_jp": "ヴィーラ",
-      "zh_cn": "维拉（Grand）"
+      "ja_jp": "ヴィーラ"
     },
     "aliases": [],
     "score": 32
@@ -5458,8 +5000,7 @@
   {
     "name": {
       "en_us": "Mirin",
-      "ja_jp": "ミリン",
-      "zh_cn": "米林"
+      "ja_jp": "ミリン"
     },
     "aliases": [],
     "score": 0
@@ -5467,8 +5008,7 @@
   {
     "name": {
       "en_us": "Yuel (Water)",
-      "ja_jp": "ユエル",
-      "zh_cn": "尤艾尔（水）"
+      "ja_jp": "ユエル"
     },
     "aliases": [],
     "score": 7
@@ -5476,8 +5016,7 @@
   {
     "name": {
       "en_us": "Yuel (Event)",
-      "ja_jp": "ユエル",
-      "zh_cn": "尤艾尔"
+      "ja_jp": "ユエル"
     },
     "aliases": [],
     "score": 7
@@ -5493,8 +5032,7 @@
   {
     "name": {
       "en_us": "Danua (Halloween)",
-      "ja_jp": "ダヌア",
-      "zh_cn": "妲奴亚（万圣节）"
+      "ja_jp": "ダヌア"
     },
     "aliases": [],
     "score": 0
@@ -5510,8 +5048,7 @@
   {
     "name": {
       "en_us": "Azazel",
-      "ja_jp": "アザゼル",
-      "zh_cn": "阿萨谢尔"
+      "ja_jp": "アザゼル"
     },
     "aliases": [],
     "score": 13,
@@ -5520,8 +5057,7 @@
   {
     "name": {
       "en_us": "Vania (SR)",
-      "ja_jp": "ヴァンピィ",
-      "zh_cn": "斑比"
+      "ja_jp": "ヴァンピィ"
     },
     "aliases": [],
     "score": 18
@@ -5556,8 +5092,7 @@
   {
     "name": {
       "en_us": "Sarya",
-      "ja_jp": "サーヤ",
-      "zh_cn": "萨雅"
+      "ja_jp": "サーヤ"
     },
     "aliases": [],
     "score": 0
@@ -5574,8 +5109,7 @@
   {
     "name": {
       "en_us": "Anne",
-      "ja_jp": "アン",
-      "zh_cn": "安"
+      "ja_jp": "アン"
     },
     "aliases": [],
     "score": 92,
@@ -5586,8 +5120,7 @@
   {
     "name": {
       "en_us": "Owen",
-      "ja_jp": "オーウェン",
-      "zh_cn": "欧文"
+      "ja_jp": "オーウェン"
     },
     "aliases": [],
     "score": 0
@@ -5622,8 +5155,7 @@
   {
     "name": {
       "en_us": "Grea",
-      "ja_jp": "グレア",
-      "zh_cn": "古蕾雅"
+      "ja_jp": "グレア"
     },
     "aliases": [],
     "score": 106,
@@ -5634,8 +5166,7 @@
   {
     "name": {
       "en_us": "Grea (Event)",
-      "ja_jp": "グレア",
-      "zh_cn": "古蕾雅"
+      "ja_jp": "グレア"
     },
     "aliases": [],
     "score": 106,
@@ -5654,8 +5185,7 @@
   {
     "name": {
       "en_us": "Diantha (Summer)",
-      "ja_jp": "ディアンサ",
-      "zh_cn": "戴安萨（泳装）"
+      "ja_jp": "ディアンサ"
     },
     "aliases": [],
     "score": 0
@@ -5663,8 +5193,7 @@
   {
     "name": {
       "en_us": "Chloe (Summer)",
-      "ja_jp": "クロエ",
-      "zh_cn": "库洛尔（泳装）"
+      "ja_jp": "クロエ"
     },
     "aliases": [],
     "score": 0
@@ -5672,8 +5201,7 @@
   {
     "name": {
       "en_us": "Ghandagoza (Summer)",
-      "ja_jp": "ガンダゴウザ",
-      "zh_cn": "冈达葛萨（泳装）"
+      "ja_jp": "ガンダゴウザ"
     },
     "aliases": [],
     "score": 0
@@ -5681,8 +5209,7 @@
   {
     "name": {
       "en_us": "Siegfried (Yukata)",
-      "ja_jp": "ジークフリート",
-      "zh_cn": "齐格飞（浴衣）"
+      "ja_jp": "ジークフリート"
     },
     "aliases": [],
     "score": 4
@@ -5690,8 +5217,7 @@
   {
     "name": {
       "en_us": "Izmir (Summer)",
-      "ja_jp": "イシュミール",
-      "zh_cn": "伊休米尔（泳装）"
+      "ja_jp": "イシュミール"
     },
     "aliases": [],
     "score": 1
@@ -5699,8 +5225,7 @@
   {
     "name": {
       "en_us": "Carren (Event)",
-      "ja_jp": "カレン",
-      "zh_cn": "卡莲"
+      "ja_jp": "カレン"
     },
     "aliases": [],
     "score": 0
@@ -5708,8 +5233,7 @@
   {
     "name": {
       "en_us": "Ayer (Summer)",
-      "ja_jp": "アイル",
-      "zh_cn": "艾鲁（泳装）"
+      "ja_jp": "アイル"
     },
     "aliases": [],
     "score": 5
@@ -5717,8 +5241,7 @@
   {
     "name": {
       "en_us": "Charlotta (Summer)",
-      "ja_jp": "シャルロッテ",
-      "zh_cn": "夏洛特（泳装）"
+      "ja_jp": "シャルロッテ"
     },
     "aliases": [],
     "score": 22
@@ -5726,8 +5249,7 @@
   {
     "name": {
       "en_us": "Korwa (Summer)",
-      "ja_jp": "コルワ",
-      "zh_cn": "可露瓦（泳装）"
+      "ja_jp": "コルワ"
     },
     "aliases": [],
     "score": 10
@@ -5735,8 +5257,7 @@
   {
     "name": {
       "en_us": "Yggdrasil",
-      "ja_jp": "ユグドラシル",
-      "zh_cn": "尤格多拉希尔"
+      "ja_jp": "ユグドラシル"
     },
     "aliases": [],
     "score": 6
@@ -5744,8 +5265,7 @@
   {
     "name": {
       "en_us": "Walder (Event)",
-      "ja_jp": "ウェルダー",
-      "zh_cn": "维尔达"
+      "ja_jp": "ウェルダー"
     },
     "aliases": [],
     "score": 0
@@ -5753,8 +5273,7 @@
   {
     "name": {
       "en_us": "Jamil (Dark)",
-      "ja_jp": "ジャミル",
-      "zh_cn": "贾米尔（暗）"
+      "ja_jp": "ジャミル"
     },
     "aliases": [],
     "score": 2
@@ -5762,8 +5281,7 @@
   {
     "name": {
       "en_us": "Baotorda (SSR)",
-      "ja_jp": "バウタオーダ",
-      "zh_cn": "鲍特欧达"
+      "ja_jp": "バウタオーダ"
     },
     "aliases": [],
     "score": 0
@@ -5771,8 +5289,7 @@
   {
     "name": {
       "en_us": "Medusa (Promo)",
-      "ja_jp": "メドゥーサ",
-      "zh_cn": "美杜莎"
+      "ja_jp": "メドゥーサ"
     },
     "aliases": [],
     "score": 9
@@ -5780,8 +5297,7 @@
   {
     "name": {
       "en_us": "Jeanne d'Arc (SR)",
-      "ja_jp": "ジャンヌダルク",
-      "zh_cn": "贞德"
+      "ja_jp": "ジャンヌダルク"
     },
     "aliases": [],
     "score": 25,
@@ -5806,8 +5322,7 @@
   {
     "name": {
       "en_us": "Scathacha",
-      "ja_jp": "スカーサハ",
-      "zh_cn": "斯卡哈"
+      "ja_jp": "スカーサハ"
     },
     "aliases": [],
     "score": 0
@@ -5815,8 +5330,7 @@
   {
     "name": {
       "en_us": "Charlotta (Event)",
-      "ja_jp": "シャルロッテ",
-      "zh_cn": "夏洛特"
+      "ja_jp": "シャルロッテ"
     },
     "aliases": [],
     "score": 22
@@ -5824,8 +5338,7 @@
   {
     "name": {
       "en_us": "Sevastien",
-      "ja_jp": "セワスチアン",
-      "zh_cn": "塞瓦斯蒂安"
+      "ja_jp": "セワスチアン"
     },
     "aliases": [],
     "score": 0
@@ -5833,8 +5346,7 @@
   {
     "name": {
       "en_us": "Cain",
-      "ja_jp": "カイン",
-      "zh_cn": "该隐"
+      "ja_jp": "カイン"
     },
     "aliases": [],
     "score": 1
@@ -5842,8 +5354,7 @@
   {
     "name": {
       "en_us": "Clarisse (Light)",
-      "ja_jp": "クラリス",
-      "zh_cn": "克拉莉丝（光）"
+      "ja_jp": "クラリス"
     },
     "aliases": [],
     "score": 14
@@ -5851,8 +5362,7 @@
   {
     "name": {
       "en_us": "Predator",
-      "ja_jp": "プレデター",
-      "zh_cn": "布列迪塔"
+      "ja_jp": "プレデター"
     },
     "aliases": [],
     "score": 0
@@ -5860,8 +5370,7 @@
   {
     "name": {
       "en_us": "Cagliostro (Dark)",
-      "ja_jp": "カリオストロ",
-      "zh_cn": "卡莉奥斯特萝（暗）"
+      "ja_jp": "カリオストロ"
     },
     "aliases": [],
     "score": 69
@@ -5869,8 +5378,7 @@
   {
     "name": {
       "en_us": "Drang (Grand)",
-      "ja_jp": "ドランク",
-      "zh_cn": "德朗克（Grand）"
+      "ja_jp": "ドランク"
     },
     "aliases": [],
     "score": 2
@@ -5878,8 +5386,7 @@
   {
     "name": {
       "en_us": "Katalina (Promo)",
-      "ja_jp": "カタリナ",
-      "zh_cn": "卡塔莉娜"
+      "ja_jp": "カタリナ"
     },
     "aliases": [],
     "score": 37
@@ -5887,8 +5394,7 @@
   {
     "name": {
       "en_us": "Cagliostro (Event)",
-      "ja_jp": "カリオストロ",
-      "zh_cn": "卡莉奥斯特萝"
+      "ja_jp": "カリオストロ"
     },
     "aliases": [],
     "score": 69
@@ -5896,8 +5402,7 @@
   {
     "name": {
       "en_us": "Deliford (SR)",
-      "ja_jp": "デリフォード",
-      "zh_cn": "德里福德"
+      "ja_jp": "デリフォード"
     },
     "aliases": [],
     "score": 0
@@ -5905,8 +5410,7 @@
   {
     "name": {
       "en_us": "Vane (SSR)",
-      "ja_jp": "ヴェイン",
-      "zh_cn": "维恩"
+      "ja_jp": "ヴェイン"
     },
     "aliases": [],
     "score": 5
@@ -5914,8 +5418,7 @@
   {
     "name": {
       "en_us": "Lamretta (Water)",
-      "ja_jp": "ラムレッダ",
-      "zh_cn": "拉姆蕾塔（水）"
+      "ja_jp": "ラムレッダ"
     },
     "aliases": [],
     "score": 0
@@ -5923,8 +5426,7 @@
   {
     "name": {
       "en_us": "Sutera (Event)",
-      "ja_jp": "スーテラ",
-      "zh_cn": "斯黛拉"
+      "ja_jp": "スーテラ"
     },
     "aliases": [],
     "score": 2
@@ -5940,8 +5442,7 @@
   {
     "name": {
       "en_us": "Sturm (Grand)",
-      "ja_jp": "スツルム",
-      "zh_cn": "斯特姆（Grand）"
+      "ja_jp": "スツルム"
     },
     "aliases": [],
     "score": 8
@@ -5957,8 +5458,7 @@
   {
     "name": {
       "en_us": "De La Fille (Earth)",
-      "ja_jp": "レ・フィーエ",
-      "zh_cn": "蕾・芬耶（土）"
+      "ja_jp": "レ・フィーエ"
     },
     "aliases": [],
     "score": 4
@@ -5974,8 +5474,7 @@
   {
     "name": {
       "en_us": "Lyria (Event)",
-      "ja_jp": "ルリア",
-      "zh_cn": "露莉亚"
+      "ja_jp": "ルリア"
     },
     "aliases": [],
     "score": 76
@@ -5983,8 +5482,7 @@
   {
     "name": {
       "en_us": "Zeta (Dark)",
-      "ja_jp": "ゼタ",
-      "zh_cn": "泽塔（暗）"
+      "ja_jp": "ゼタ"
     },
     "aliases": [],
     "score": 30
@@ -5992,8 +5490,7 @@
   {
     "name": {
       "en_us": "Orchid (Grand)",
-      "ja_jp": "オーキス",
-      "zh_cn": "欧姬丝（Grand）"
+      "ja_jp": "オーキス"
     },
     "aliases": [],
     "score": 17
@@ -6001,8 +5498,7 @@
   {
     "name": {
       "en_us": "Tyre",
-      "ja_jp": "タイアー",
-      "zh_cn": "泰亚"
+      "ja_jp": "タイアー"
     },
     "aliases": [],
     "score": 0
@@ -6010,8 +5506,7 @@
   {
     "name": {
       "en_us": "Luna",
-      "ja_jp": "ルナ",
-      "zh_cn": "露娜"
+      "ja_jp": "ルナ"
     },
     "aliases": [],
     "score": 24,
@@ -6020,8 +5515,7 @@
   {
     "name": {
       "en_us": "Arisa",
-      "ja_jp": "アリサ",
-      "zh_cn": "亚里莎"
+      "ja_jp": "アリサ"
     },
     "aliases": [],
     "score": 53,
@@ -6032,8 +5526,7 @@
   {
     "name": {
       "en_us": "Beatrix (Summer)",
-      "ja_jp": "ベアトリクス",
-      "zh_cn": "贝阿朵丽丝（泳装）"
+      "ja_jp": "ベアトリクス"
     },
     "aliases": [],
     "score": 11
@@ -6041,8 +5534,7 @@
   {
     "name": {
       "en_us": "Jin (Summer)",
-      "ja_jp": "ジン",
-      "zh_cn": "仁（泳装）"
+      "ja_jp": "ジン"
     },
     "aliases": [],
     "score": 1
@@ -6050,8 +5542,7 @@
   {
     "name": {
       "en_us": "Razia",
-      "ja_jp": "ラスティナ",
-      "zh_cn": "拉丝缇娜"
+      "ja_jp": "ラスティナ"
     },
     "aliases": [],
     "score": 0
@@ -6059,8 +5550,7 @@
   {
     "name": {
       "en_us": "Albert (Event)",
-      "ja_jp": "アルベール",
-      "zh_cn": "阿尔贝尔"
+      "ja_jp": "アルベール"
     },
     "aliases": [],
     "score": 7,
@@ -6069,8 +5559,7 @@
   {
     "name": {
       "en_us": "Mina",
-      "ja_jp": "マイム",
-      "zh_cn": "麦姆"
+      "ja_jp": "マイム"
     },
     "aliases": [],
     "score": 0
@@ -6078,8 +5567,7 @@
   {
     "name": {
       "en_us": "Marquiares",
-      "ja_jp": "マルキアレス",
-      "zh_cn": "马尔基亚雷斯"
+      "ja_jp": "マルキアレス"
     },
     "aliases": [],
     "score": 0
@@ -6111,8 +5599,7 @@
   {
     "name": {
       "en_us": "Cecile (Promo)",
-      "ja_jp": "セシール",
-      "zh_cn": "塞希尔"
+      "ja_jp": "セシール"
     },
     "aliases": [],
     "score": 0
@@ -6120,8 +5607,7 @@
   {
     "name": {
       "en_us": "Mahira",
-      "ja_jp": "マキラ",
-      "zh_cn": "玛琪拉"
+      "ja_jp": "マキラ"
     },
     "aliases": [],
     "score": 6
@@ -6129,8 +5615,7 @@
   {
     "name": {
       "en_us": "Yuisis",
-      "ja_jp": "ユイシス",
-      "zh_cn": "优希斯"
+      "ja_jp": "ユイシス"
     },
     "aliases": [],
     "score": 0
@@ -6138,8 +5623,7 @@
   {
     "name": {
       "en_us": "Meteon (Event)",
-      "ja_jp": "ミュオン",
-      "zh_cn": "缪恩"
+      "ja_jp": "ミュオン"
     },
     "aliases": [],
     "score": 0
@@ -6147,8 +5631,7 @@
   {
     "name": {
       "en_us": "Lucius (Fire)",
-      "ja_jp": "ルシウス",
-      "zh_cn": "卢修斯（火）"
+      "ja_jp": "ルシウス"
     },
     "aliases": [],
     "score": 2
@@ -6156,8 +5639,7 @@
   {
     "name": {
       "en_us": "Lucio",
-      "ja_jp": "ルシオ",
-      "zh_cn": "路西欧"
+      "ja_jp": "ルシオ"
     },
     "aliases": [],
     "score": 4
@@ -6165,8 +5647,7 @@
   {
     "name": {
       "en_us": "Andira (Event)",
-      "ja_jp": "アンチラ",
-      "zh_cn": "安琪拉"
+      "ja_jp": "アンチラ"
     },
     "aliases": [],
     "score": 11
@@ -6174,8 +5655,7 @@
   {
     "name": {
       "en_us": "Pamela (Promo)",
-      "ja_jp": "パメラ",
-      "zh_cn": "帕梅拉"
+      "ja_jp": "パメラ"
     },
     "aliases": [],
     "score": 0
@@ -6183,8 +5663,7 @@
   {
     "name": {
       "en_us": "Arulumaya (Holiday)",
-      "ja_jp": "アルルメイヤ",
-      "zh_cn": "阿露露梅娅（圣诞）"
+      "ja_jp": "アルルメイヤ"
     },
     "aliases": [],
     "score": 0
@@ -6192,8 +5671,7 @@
   {
     "name": {
       "en_us": "Sen (Holiday)",
-      "ja_jp": "セン",
-      "zh_cn": "千（圣诞）"
+      "ja_jp": "セン"
     },
     "aliases": [],
     "score": 6
@@ -6201,8 +5679,7 @@
   {
     "name": {
       "en_us": "Anthuria",
-      "ja_jp": "アンスリア",
-      "zh_cn": "安苏莉娅"
+      "ja_jp": "アンスリア"
     },
     "aliases": [],
     "score": 0
@@ -6210,8 +5687,7 @@
   {
     "name": {
       "en_us": "Percival (Event)",
-      "ja_jp": "パーシヴァル",
-      "zh_cn": "帕西瓦尔"
+      "ja_jp": "パーシヴァル"
     },
     "aliases": [],
     "score": 8
@@ -6227,8 +5703,7 @@
   {
     "name": {
       "en_us": "Randall",
-      "ja_jp": "ランドル",
-      "zh_cn": "兰德尔"
+      "ja_jp": "ランドル"
     },
     "aliases": [],
     "score": 1
@@ -6236,8 +5711,7 @@
   {
     "name": {
       "en_us": "Melissabelle",
-      "ja_jp": "メリッサベル",
-      "zh_cn": "梅丽莎贝尔"
+      "ja_jp": "メリッサベル"
     },
     "aliases": [],
     "score": 0
@@ -6253,8 +5727,7 @@
   {
     "name": {
       "en_us": "Lily (Event)",
-      "ja_jp": "リリィ",
-      "zh_cn": "莉莉"
+      "ja_jp": "リリィ"
     },
     "aliases": [],
     "score": 5
@@ -6262,8 +5735,7 @@
   {
     "name": {
       "en_us": "Lecia (Grand)",
-      "ja_jp": "リーシャ",
-      "zh_cn": "莉夏（Grand）"
+      "ja_jp": "リーシャ"
     },
     "aliases": [],
     "score": 4
@@ -6271,8 +5743,7 @@
   {
     "name": {
       "en_us": "Izmir",
-      "ja_jp": "イシュミール",
-      "zh_cn": "伊休米尔"
+      "ja_jp": "イシュミール"
     },
     "aliases": [],
     "score": 1
@@ -6280,8 +5751,7 @@
   {
     "name": {
       "en_us": "Erin",
-      "ja_jp": "エリン",
-      "zh_cn": "艾琳"
+      "ja_jp": "エリン"
     },
     "aliases": [],
     "score": 0
@@ -6289,8 +5759,7 @@
   {
     "name": {
       "en_us": "Eustace (Halloween)",
-      "ja_jp": "ユーステス",
-      "zh_cn": "尤斯缇斯（万圣节）"
+      "ja_jp": "ユーステス"
     },
     "aliases": [],
     "score": 1
@@ -6298,8 +5767,7 @@
   {
     "name": {
       "en_us": "Beatrix (Halloween)",
-      "ja_jp": "ベアトリクス",
-      "zh_cn": "贝阿朵丽丝（万圣节）"
+      "ja_jp": "ベアトリクス"
     },
     "aliases": [],
     "score": 11
@@ -6307,8 +5775,7 @@
   {
     "name": {
       "en_us": "Romeo",
-      "ja_jp": "ロミオ",
-      "zh_cn": "罗密欧"
+      "ja_jp": "ロミオ"
     },
     "aliases": [],
     "score": 0
@@ -6349,8 +5816,7 @@
   {
     "name": {
       "en_us": "Jessica",
-      "ja_jp": "ジェシカ",
-      "zh_cn": "杰西卡"
+      "ja_jp": "ジェシカ"
     },
     "aliases": [],
     "score": 6
@@ -6366,8 +5832,7 @@
   {
     "name": {
       "en_us": "Robertina (Promo)",
-      "ja_jp": "ロベルティナ",
-      "zh_cn": "罗贝缇娜"
+      "ja_jp": "ロベルティナ"
     },
     "aliases": [],
     "score": 0
@@ -6375,8 +5840,7 @@
   {
     "name": {
       "en_us": "Juliet",
-      "ja_jp": "ジュリエット",
-      "zh_cn": "朱丽叶"
+      "ja_jp": "ジュリエット"
     },
     "aliases": [],
     "score": 0
@@ -6384,8 +5848,7 @@
   {
     "name": {
       "en_us": "Paris (Event)",
-      "ja_jp": "パリス",
-      "zh_cn": "帕里斯"
+      "ja_jp": "パリス"
     },
     "aliases": [],
     "score": 0
@@ -6393,8 +5856,7 @@
   {
     "name": {
       "en_us": "Dante (SR)",
-      "ja_jp": "ダーント",
-      "zh_cn": "旦特"
+      "ja_jp": "ダーント"
     },
     "aliases": [],
     "score": 0
@@ -6410,8 +5872,7 @@
   {
     "name": {
       "en_us": "Augusta (Promo)",
-      "ja_jp": "アウフスタ",
-      "zh_cn": "奥古斯特"
+      "ja_jp": "アウフスタ"
     },
     "aliases": [],
     "score": 0
@@ -6419,8 +5880,7 @@
   {
     "name": {
       "en_us": "Societte (Fire)",
-      "ja_jp": "ソシエ",
-      "zh_cn": "苏丝雅（火）"
+      "ja_jp": "ソシエ"
     },
     "aliases": [],
     "score": 3
@@ -6428,8 +5888,7 @@
   {
     "name": {
       "en_us": "Veight",
-      "ja_jp": "ヴァイト",
-      "zh_cn": "斑特"
+      "ja_jp": "ヴァイト"
     },
     "aliases": [],
     "score": 1
@@ -6437,8 +5896,7 @@
   {
     "name": {
       "en_us": "Cucouroux",
-      "ja_jp": "ククル",
-      "zh_cn": "库库鲁"
+      "ja_jp": "ククル"
     },
     "aliases": [],
     "score": 0
@@ -6454,8 +5912,7 @@
   {
     "name": {
       "en_us": "Chat Noir",
-      "ja_jp": "シャノワール",
-      "zh_cn": "夏诺瓦"
+      "ja_jp": "シャノワール"
     },
     "aliases": [],
     "score": 1
@@ -6463,8 +5920,7 @@
   {
     "name": {
       "en_us": "Barawa (Event)",
-      "ja_jp": "バロワ",
-      "zh_cn": "巴洛瓦"
+      "ja_jp": "バロワ"
     },
     "aliases": [],
     "score": 0
@@ -6488,8 +5944,7 @@
   {
     "name": {
       "en_us": "Zooey (Grand)",
-      "ja_jp": "ゾーイ",
-      "zh_cn": "佐伊（Grand）"
+      "ja_jp": "ゾーイ"
     },
     "aliases": [],
     "score": 7
@@ -6497,8 +5952,7 @@
   {
     "name": {
       "en_us": "Heles (Summer)",
-      "ja_jp": "ヘルエス",
-      "zh_cn": "赫尔艾斯（泳装）"
+      "ja_jp": "ヘルエス"
     },
     "aliases": [],
     "score": 6
@@ -6506,8 +5960,7 @@
   {
     "name": {
       "en_us": "Novei (Promo)",
-      "ja_jp": "ナーヴェ",
-      "zh_cn": "娜维"
+      "ja_jp": "ナーヴェ"
     },
     "aliases": [],
     "score": 0
@@ -6515,8 +5968,7 @@
   {
     "name": {
       "en_us": "Percival (Summer)",
-      "ja_jp": "パーシヴァル",
-      "zh_cn": "帕西瓦尔（泳装）"
+      "ja_jp": "パーシヴァル"
     },
     "aliases": [],
     "score": 8
@@ -6524,8 +5976,7 @@
   {
     "name": {
       "en_us": "Camieux (Summer)",
-      "ja_jp": "クムユ",
-      "zh_cn": "库姆优（泳装）"
+      "ja_jp": "クムユ"
     },
     "aliases": [],
     "score": 0
@@ -6533,8 +5984,7 @@
   {
     "name": {
       "en_us": "Narmaya (Summer)",
-      "ja_jp": "ナルメア",
-      "zh_cn": "娜尔梅亚（泳装）"
+      "ja_jp": "ナルメア"
     },
     "aliases": [],
     "score": 49
@@ -6542,8 +5992,7 @@
   {
     "name": {
       "en_us": "Jin (Wind)",
-      "ja_jp": "ジン",
-      "zh_cn": "仁（风）"
+      "ja_jp": "ジン"
     },
     "aliases": [],
     "score": 1
@@ -6551,8 +6000,7 @@
   {
     "name": {
       "en_us": "Diantha (Promo)",
-      "ja_jp": "ディアンサ",
-      "zh_cn": "戴安萨"
+      "ja_jp": "ディアンサ"
     },
     "aliases": [],
     "score": 0
@@ -6560,8 +6008,7 @@
   {
     "name": {
       "en_us": "Lunalu (Summer)",
-      "ja_jp": "ルナール",
-      "zh_cn": "露娜露（泳装）"
+      "ja_jp": "ルナール"
     },
     "aliases": [],
     "score": 0
@@ -6577,8 +6024,7 @@
   {
     "name": {
       "en_us": "Yngwie",
-      "ja_jp": "イングヴェイ",
-      "zh_cn": "英格威"
+      "ja_jp": "イングヴェイ"
     },
     "aliases": [],
     "score": 0
@@ -6586,8 +6032,7 @@
   {
     "name": {
       "en_us": "Sara (Summer)",
-      "ja_jp": "サラ",
-      "zh_cn": "莎拉（泳装）"
+      "ja_jp": "サラ"
     },
     "aliases": [],
     "score": 3
@@ -6603,8 +6048,7 @@
   {
     "name": {
       "en_us": "Rosamia (SSR)",
-      "ja_jp": "ロザミア",
-      "zh_cn": "萝莎米娅"
+      "ja_jp": "ロザミア"
     },
     "aliases": [],
     "score": 3
@@ -6612,8 +6056,7 @@
   {
     "name": {
       "en_us": "Nicholas (Event)",
-      "ja_jp": "シロウ",
-      "zh_cn": "士郎"
+      "ja_jp": "シロウ"
     },
     "aliases": [],
     "score": 0
@@ -6621,8 +6064,7 @@
   {
     "name": {
       "en_us": "Johann",
-      "ja_jp": "ヨハン",
-      "zh_cn": "约翰"
+      "ja_jp": "ヨハン"
     },
     "aliases": [],
     "score": 1
@@ -6630,8 +6072,7 @@
   {
     "name": {
       "en_us": "Chloe",
-      "ja_jp": "クロエ",
-      "zh_cn": "库洛尔"
+      "ja_jp": "クロエ"
     },
     "aliases": [],
     "score": 0
@@ -6639,8 +6080,7 @@
   {
     "name": {
       "en_us": "Forte",
-      "ja_jp": "フォルテ",
-      "zh_cn": "法尔提"
+      "ja_jp": "フォルテ"
     },
     "aliases": [],
     "score": 6,
@@ -6649,8 +6089,7 @@
   {
     "name": {
       "en_us": "Almeida",
-      "ja_jp": "アルメイダ",
-      "zh_cn": "阿尔梅达"
+      "ja_jp": "アルメイダ"
     },
     "aliases": [],
     "score": 0
@@ -6658,8 +6097,7 @@
   {
     "name": {
       "en_us": "La Coiffe",
-      "ja_jp": "コワフュール",
-      "zh_cn": "可瓦菲尔"
+      "ja_jp": "コワフュール"
     },
     "aliases": [],
     "score": 0
@@ -6695,8 +6133,7 @@
   {
     "name": {
       "en_us": "Nemone",
-      "ja_jp": "ネモネ",
-      "zh_cn": "涅莫涅"
+      "ja_jp": "ネモネ"
     },
     "aliases": [],
     "score": 0
@@ -6712,8 +6149,7 @@
   {
     "name": {
       "en_us": "Jamil",
-      "ja_jp": "ジャミル",
-      "zh_cn": "贾米尔"
+      "ja_jp": "ジャミル"
     },
     "aliases": [],
     "score": 2
@@ -6729,8 +6165,7 @@
   {
     "name": {
       "en_us": "Ayer",
-      "ja_jp": "アイル",
-      "zh_cn": "艾鲁"
+      "ja_jp": "アイル"
     },
     "aliases": [],
     "score": 5
@@ -6746,8 +6181,7 @@
   {
     "name": {
       "en_us": "Thelonim",
-      "ja_jp": "セロニム",
-      "zh_cn": "塞洛尼姆"
+      "ja_jp": "セロニム"
     },
     "aliases": [],
     "score": 0
@@ -6785,8 +6219,7 @@
   {
     "name": {
       "en_us": "Aliza",
-      "ja_jp": "アリーザ",
-      "zh_cn": "阿丽莎"
+      "ja_jp": "アリーザ"
     },
     "aliases": [],
     "score": 6
@@ -6794,8 +6227,7 @@
   {
     "name": {
       "en_us": "Stan (Event)",
-      "ja_jp": "スタン",
-      "zh_cn": "斯坦"
+      "ja_jp": "スタン"
     },
     "aliases": [],
     "score": 2
@@ -6811,8 +6243,7 @@
   {
     "name": {
       "en_us": "Balurga",
-      "ja_jp": "バルルガン",
-      "zh_cn": "巴鲁鲁干"
+      "ja_jp": "バルルガン"
     },
     "aliases": [],
     "score": 0
@@ -6820,8 +6251,7 @@
   {
     "name": {
       "en_us": "Black Knight",
-      "ja_jp": "黒騎士",
-      "zh_cn": "黑骑士"
+      "ja_jp": "黒騎士"
     },
     "aliases": [],
     "score": 0
@@ -6829,8 +6259,7 @@
   {
     "name": {
       "en_us": "Korwa",
-      "ja_jp": "コルワ",
-      "zh_cn": "可露瓦"
+      "ja_jp": "コルワ"
     },
     "aliases": [],
     "score": 10
@@ -6838,8 +6267,7 @@
   {
     "name": {
       "en_us": "Sen",
-      "ja_jp": "セン",
-      "zh_cn": "千"
+      "ja_jp": "セン"
     },
     "aliases": [],
     "score": 6
@@ -6871,8 +6299,7 @@
   {
     "name": {
       "en_us": "Zooey (Promo)",
-      "ja_jp": "ゾーイ",
-      "zh_cn": "佐伊"
+      "ja_jp": "ゾーイ"
     },
     "aliases": [],
     "score": 7
@@ -6880,8 +6307,7 @@
   {
     "name": {
       "en_us": "Jeanne d'Arc (Dark)",
-      "ja_jp": "ジャンヌダルク",
-      "zh_cn": "贞德（暗）"
+      "ja_jp": "ジャンヌダルク"
     },
     "aliases": [],
     "score": 25,
@@ -6890,8 +6316,7 @@
   {
     "name": {
       "en_us": "Shao",
-      "ja_jp": "シャオ",
-      "zh_cn": "箫"
+      "ja_jp": "シャオ"
     },
     "aliases": [],
     "score": 0
@@ -6907,8 +6332,7 @@
   {
     "name": {
       "en_us": "Lowain (Event)",
-      "ja_jp": "ローアイン",
-      "zh_cn": "罗艾因"
+      "ja_jp": "ローアイン"
     },
     "aliases": [],
     "score": 0
@@ -6916,8 +6340,7 @@
   {
     "name": {
       "en_us": "Hallessena",
-      "ja_jp": "ハレゼナ",
-      "zh_cn": "哈雷泽娜"
+      "ja_jp": "ハレゼナ"
     },
     "aliases": [],
     "score": 0
@@ -6925,8 +6348,7 @@
   {
     "name": {
       "en_us": "Redluck",
-      "ja_jp": "レッドラック",
-      "zh_cn": "雷德拉克"
+      "ja_jp": "レッドラック"
     },
     "aliases": [],
     "score": 0
@@ -6956,8 +6378,7 @@
   {
     "name": {
       "en_us": "Aoidos",
-      "ja_jp": "アオイドス",
-      "zh_cn": "亚欧伊多斯"
+      "ja_jp": "アオイドス"
     },
     "aliases": [],
     "score": 1
@@ -6965,8 +6386,7 @@
   {
     "name": {
       "en_us": "Zahlhamelina",
-      "ja_jp": "ザルハメリナ",
-      "zh_cn": "扎哈梅丽娜"
+      "ja_jp": "ザルハメリナ"
     },
     "aliases": [],
     "score": 1
@@ -6974,8 +6394,7 @@
   {
     "name": {
       "en_us": "Ryan (SR)",
-      "ja_jp": "ライアン",
-      "zh_cn": "莱安"
+      "ja_jp": "ライアン"
     },
     "aliases": [],
     "score": 1
@@ -6983,8 +6402,7 @@
   {
     "name": {
       "en_us": "Lamretta (R)",
-      "ja_jp": "ラムレッダ",
-      "zh_cn": "拉姆蕾塔"
+      "ja_jp": "ラムレッダ"
     },
     "aliases": [],
     "score": 0
@@ -6992,8 +6410,7 @@
   {
     "name": {
       "en_us": "Eugen (Grand)",
-      "ja_jp": "オイゲン",
-      "zh_cn": "欧根（Grand）"
+      "ja_jp": "オイゲン"
     },
     "aliases": [],
     "score": 5
@@ -7001,8 +6418,7 @@
   {
     "name": {
       "en_us": "Catherine",
-      "ja_jp": "キャサリン",
-      "zh_cn": "凯瑟琳"
+      "ja_jp": "キャサリン"
     },
     "aliases": [],
     "score": 0
@@ -7010,8 +6426,7 @@
   {
     "name": {
       "en_us": "Sevilbarra",
-      "ja_jp": "サビルバラ",
-      "zh_cn": "萨比尔巴拉"
+      "ja_jp": "サビルバラ"
     },
     "aliases": [],
     "score": 0
@@ -7027,8 +6442,7 @@
   {
     "name": {
       "en_us": "Ferry (SSR)",
-      "ja_jp": "フェリ",
-      "zh_cn": "菲莉"
+      "ja_jp": "フェリ"
     },
     "aliases": [],
     "score": 20
@@ -7036,8 +6450,7 @@
   {
     "name": {
       "en_us": "Soriz (Event)",
-      "ja_jp": "ソリッズ",
-      "zh_cn": "索利茲"
+      "ja_jp": "ソリッズ"
     },
     "aliases": [],
     "score": 1
@@ -7045,8 +6458,7 @@
   {
     "name": {
       "en_us": "Daetta (SR)",
-      "ja_jp": "ダエッタ",
-      "zh_cn": "达尔塔"
+      "ja_jp": "ダエッタ"
     },
     "aliases": [],
     "score": 0
@@ -7054,8 +6466,7 @@
   {
     "name": {
       "en_us": "Lunalu",
-      "ja_jp": "ルナール",
-      "zh_cn": "露娜露"
+      "ja_jp": "ルナール"
     },
     "aliases": [],
     "score": 0
@@ -7081,8 +6492,7 @@
   {
     "name": {
       "en_us": "Metera (Fire)",
-      "ja_jp": "メーテラ",
-      "zh_cn": "美黛拉（火）"
+      "ja_jp": "メーテラ"
     },
     "aliases": [],
     "score": 0
@@ -7090,8 +6500,7 @@
   {
     "name": {
       "en_us": "Sutera (Fire)",
-      "ja_jp": "スーテラ",
-      "zh_cn": "斯黛拉（火）"
+      "ja_jp": "スーテラ"
     },
     "aliases": [],
     "score": 2
@@ -7107,8 +6516,7 @@
   {
     "name": {
       "en_us": "Andira",
-      "ja_jp": "アンチラ",
-      "zh_cn": "安琪拉"
+      "ja_jp": "アンチラ"
     },
     "aliases": [],
     "score": 11
@@ -7116,8 +6524,7 @@
   {
     "name": {
       "en_us": "Beatrix",
-      "ja_jp": "ベアトリクス",
-      "zh_cn": "贝阿朵丽丝"
+      "ja_jp": "ベアトリクス"
     },
     "aliases": [],
     "score": 11
@@ -7125,8 +6532,7 @@
   {
     "name": {
       "en_us": "Eustace",
-      "ja_jp": "ユーステス",
-      "zh_cn": "尤斯缇斯"
+      "ja_jp": "ユーステス"
     },
     "aliases": [],
     "score": 1
@@ -7134,8 +6540,7 @@
   {
     "name": {
       "en_us": "Skull (Event)",
-      "ja_jp": "スカル",
-      "zh_cn": "斯卡尔"
+      "ja_jp": "スカル"
     },
     "aliases": [],
     "score": 59,
@@ -7146,8 +6551,7 @@
   {
     "name": {
       "en_us": "Yaia",
-      "ja_jp": "ヤイア",
-      "zh_cn": "丫丫"
+      "ja_jp": "ヤイア"
     },
     "aliases": [],
     "score": 0
@@ -7155,8 +6559,7 @@
   {
     "name": {
       "en_us": "Rosetta (Grand)",
-      "ja_jp": "ロゼッタ",
-      "zh_cn": "萝赛塔（Grand）"
+      "ja_jp": "ロゼッタ"
     },
     "aliases": [],
     "score": 46
@@ -7164,8 +6567,7 @@
   {
     "name": {
       "en_us": "Anila (Event)",
-      "ja_jp": "アニラ",
-      "zh_cn": "阿妮拉"
+      "ja_jp": "アニラ"
     },
     "aliases": [],
     "score": 5
@@ -7173,8 +6575,7 @@
   {
     "name": {
       "en_us": "Clarisse (Holiday)",
-      "ja_jp": "クラリス",
-      "zh_cn": "克拉莉丝（圣诞）"
+      "ja_jp": "クラリス"
     },
     "aliases": [],
     "score": 14
@@ -7182,8 +6583,7 @@
   {
     "name": {
       "en_us": "Ladiva (Holiday)",
-      "ja_jp": "ファスティバ",
-      "zh_cn": "法斯提瓦（圣诞）"
+      "ja_jp": "ファスティバ"
     },
     "aliases": [],
     "score": 0
@@ -7191,8 +6591,7 @@
   {
     "name": {
       "en_us": "Lilele",
-      "ja_jp": "リルル",
-      "zh_cn": "莉露露"
+      "ja_jp": "リルル"
     },
     "aliases": [],
     "score": 1
@@ -7200,8 +6599,7 @@
   {
     "name": {
       "en_us": "Vane",
-      "ja_jp": "ヴェイン",
-      "zh_cn": "维恩"
+      "ja_jp": "ヴェイン"
     },
     "aliases": [],
     "score": 5
@@ -7217,8 +6615,7 @@
   {
     "name": {
       "en_us": "Io (Grand)",
-      "ja_jp": "イオ",
-      "zh_cn": "伊欧（Grand）"
+      "ja_jp": "イオ"
     },
     "aliases": [],
     "score": 26
@@ -7226,8 +6623,7 @@
   {
     "name": {
       "en_us": "Lancelot (Event)",
-      "ja_jp": "ランスロット",
-      "zh_cn": "兰斯洛特"
+      "ja_jp": "ランスロット"
     },
     "aliases": [],
     "score": 5
@@ -7235,8 +6631,7 @@
   {
     "name": {
       "en_us": "Yodarha (SSR)",
-      "ja_jp": "ヨダルラーハ",
-      "zh_cn": "尤达拉哈"
+      "ja_jp": "ヨダルラーハ"
     },
     "aliases": [],
     "score": 1
@@ -7244,8 +6639,7 @@
   {
     "name": {
       "en_us": "Sig",
-      "ja_jp": "シグ",
-      "zh_cn": "希格"
+      "ja_jp": "シグ"
     },
     "aliases": [],
     "score": 0
@@ -7253,8 +6647,7 @@
   {
     "name": {
       "en_us": "Camieux (Earth)",
-      "ja_jp": "クムユ",
-      "zh_cn": "库姆优（土）"
+      "ja_jp": "クムユ"
     },
     "aliases": [],
     "score": 0
@@ -7284,8 +6677,7 @@
   {
     "name": {
       "en_us": "Narmaya",
-      "ja_jp": "ナルメア",
-      "zh_cn": "娜尔梅亚"
+      "ja_jp": "ナルメア"
     },
     "aliases": [],
     "score": 49
@@ -7293,8 +6685,7 @@
   {
     "name": {
       "en_us": "Farrah (Event)",
-      "ja_jp": "ファラ",
-      "zh_cn": "法拉"
+      "ja_jp": "ファラ"
     },
     "aliases": [],
     "score": 2
@@ -7302,8 +6693,7 @@
   {
     "name": {
       "en_us": "Jasmine (SR)",
-      "ja_jp": "ジャスミン",
-      "zh_cn": "茉莉"
+      "ja_jp": "ジャスミン"
     },
     "aliases": [],
     "score": 0
@@ -7319,8 +6709,7 @@
   {
     "name": {
       "en_us": "Cagliostro (Halloween)",
-      "ja_jp": "カリオストロ",
-      "zh_cn": "卡莉奥斯特萝（万圣节）"
+      "ja_jp": "カリオストロ"
     },
     "aliases": [],
     "score": 69
@@ -7328,8 +6717,7 @@
   {
     "name": {
       "en_us": "Ferry (Halloween)",
-      "ja_jp": "フェリ",
-      "zh_cn": "菲莉（万圣节）"
+      "ja_jp": "フェリ"
     },
     "aliases": [],
     "score": 20
@@ -7337,8 +6725,7 @@
   {
     "name": {
       "en_us": "Feena",
-      "ja_jp": "フィーナ",
-      "zh_cn": "菲娜"
+      "ja_jp": "フィーナ"
     },
     "aliases": [],
     "score": 0
@@ -7346,8 +6733,7 @@
   {
     "name": {
       "en_us": "Goblin Mage",
-      "ja_jp": "ミニゴブ",
-      "zh_cn": "迷你哥布"
+      "ja_jp": "ミニゴブ"
     },
     "aliases": [],
     "score": 0
@@ -7388,8 +6774,7 @@
   {
     "name": {
       "en_us": "Heles",
-      "ja_jp": "ヘルエス",
-      "zh_cn": "赫尔艾斯"
+      "ja_jp": "ヘルエス"
     },
     "aliases": [],
     "score": 6
@@ -7397,8 +6782,7 @@
   {
     "name": {
       "en_us": "Naoise (Event)",
-      "ja_jp": "ノイシュ",
-      "zh_cn": "诺伊修"
+      "ja_jp": "ノイシュ"
     },
     "aliases": [],
     "score": 1
@@ -7422,8 +6806,7 @@
   {
     "name": {
       "en_us": "Rackam (Grand)",
-      "ja_jp": "ラカム",
-      "zh_cn": "拉卡姆（Grand）"
+      "ja_jp": "ラカム"
     },
     "aliases": [],
     "score": 3
@@ -7431,8 +6814,7 @@
   {
     "name": {
       "en_us": "Arriet",
-      "ja_jp": "アンリエット",
-      "zh_cn": "安丽特"
+      "ja_jp": "アンリエット"
     },
     "aliases": [],
     "score": 0
@@ -7440,8 +6822,7 @@
   {
     "name": {
       "en_us": "Galadar (SR)",
-      "ja_jp": "ガラドア",
-      "zh_cn": "加拉德亚"
+      "ja_jp": "ガラドア"
     },
     "aliases": [],
     "score": 1
@@ -7449,8 +6830,7 @@
   {
     "name": {
       "en_us": "Dante",
-      "ja_jp": "ダーント",
-      "zh_cn": "旦特"
+      "ja_jp": "ダーント"
     },
     "aliases": [],
     "score": 0
@@ -7474,8 +6854,7 @@
   {
     "name": {
       "en_us": "Vania",
-      "ja_jp": "ヴァンピィ",
-      "zh_cn": "斑比"
+      "ja_jp": "ヴァンピィ"
     },
     "aliases": [],
     "score": 18
@@ -7483,8 +6862,7 @@
   {
     "name": {
       "en_us": "Malinda (Event)",
-      "ja_jp": "ベス",
-      "zh_cn": "贝丝"
+      "ja_jp": "ベス"
     },
     "aliases": [],
     "score": 0
@@ -7492,8 +6870,7 @@
   {
     "name": {
       "en_us": "Will (SR)",
-      "ja_jp": "ウィル",
-      "zh_cn": "威尔"
+      "ja_jp": "ウィル"
     },
     "aliases": [],
     "score": 0
@@ -7542,8 +6919,7 @@
   {
     "name": {
       "en_us": "Zeta (Summer)",
-      "ja_jp": "ゼタ",
-      "zh_cn": "泽塔（泳装）"
+      "ja_jp": "ゼタ"
     },
     "aliases": [],
     "score": 30
@@ -7551,8 +6927,7 @@
   {
     "name": {
       "en_us": "Suframare (Summer)",
-      "ja_jp": "スフラマール",
-      "zh_cn": "瑟芙拉玛尔（泳装）"
+      "ja_jp": "スフラマール"
     },
     "aliases": [],
     "score": 0
@@ -7560,8 +6935,7 @@
   {
     "name": {
       "en_us": "Danua (Summer)",
-      "ja_jp": "ダヌア",
-      "zh_cn": "妲奴亚（泳装）"
+      "ja_jp": "ダヌア"
     },
     "aliases": [],
     "score": 0
@@ -7569,8 +6943,7 @@
   {
     "name": {
       "en_us": "Lecia (Summer)",
-      "ja_jp": "リーシャ",
-      "zh_cn": "莉夏（泳装）"
+      "ja_jp": "リーシャ"
     },
     "aliases": [],
     "score": 4
@@ -7578,8 +6951,7 @@
   {
     "name": {
       "en_us": "Katalina (Grand)",
-      "ja_jp": "カタリナ",
-      "zh_cn": "卡塔莉娜（Grand）"
+      "ja_jp": "カタリナ"
     },
     "aliases": [],
     "score": 37
@@ -7587,8 +6959,7 @@
   {
     "name": {
       "en_us": "Vira (Summer)",
-      "ja_jp": "ヴィーラ",
-      "zh_cn": "维拉（泳装）"
+      "ja_jp": "ヴィーラ"
     },
     "aliases": [],
     "score": 32
@@ -7596,8 +6967,7 @@
   {
     "name": {
       "en_us": "Jin (Ronin)",
-      "ja_jp": "ジン",
-      "zh_cn": "仁（Ronin）"
+      "ja_jp": "ジン"
     },
     "aliases": [],
     "score": 1
@@ -7605,8 +6975,7 @@
   {
     "name": {
       "en_us": "Eugen (Summer)",
-      "ja_jp": "オイゲン",
-      "zh_cn": "欧根（泳装）"
+      "ja_jp": "オイゲン"
     },
     "aliases": [],
     "score": 5
@@ -7614,8 +6983,7 @@
   {
     "name": {
       "en_us": "Lowain (Summer)",
-      "ja_jp": "ローアイン",
-      "zh_cn": "罗艾因（泳装）"
+      "ja_jp": "ローアイン"
     },
     "aliases": [],
     "score": 0
@@ -7623,8 +6991,7 @@
   {
     "name": {
       "en_us": "Ghandagoza",
-      "ja_jp": "ガンダゴウザ",
-      "zh_cn": "冈达葛萨"
+      "ja_jp": "ガンダゴウザ"
     },
     "aliases": [],
     "score": 0
@@ -7640,8 +7007,7 @@
   {
     "name": {
       "en_us": "Elmott (Summer)",
-      "ja_jp": "エルモート",
-      "zh_cn": "艾尔莫特（泳装）"
+      "ja_jp": "エルモート"
     },
     "aliases": [],
     "score": 1
@@ -7676,8 +7042,7 @@
   {
     "name": {
       "en_us": "Amira",
-      "ja_jp": "アーミラ",
-      "zh_cn": "阿米拉"
+      "ja_jp": "アーミラ"
     },
     "aliases": [],
     "score": 64,
@@ -7686,8 +7051,7 @@
   {
     "name": {
       "en_us": "Robomi (Event)",
-      "ja_jp": "ロボミ",
-      "zh_cn": "萝伯美"
+      "ja_jp": "ロボミ"
     },
     "aliases": [],
     "score": 0
@@ -7695,8 +7059,7 @@
   {
     "name": {
       "en_us": "Feather (SR)",
-      "ja_jp": "フェザー",
-      "zh_cn": "菲扎"
+      "ja_jp": "フェザー"
     },
     "aliases": [],
     "score": 1
@@ -7712,8 +7075,7 @@
   {
     "name": {
       "en_us": "Percival",
-      "ja_jp": "パーシヴァル",
-      "zh_cn": "帕西瓦尔"
+      "ja_jp": "パーシヴァル"
     },
     "aliases": [],
     "score": 8
@@ -7721,8 +7083,7 @@
   {
     "name": {
       "en_us": "Mary (SR)",
-      "ja_jp": "マリー",
-      "zh_cn": "玛丽"
+      "ja_jp": "マリー"
     },
     "aliases": [],
     "score": 4
@@ -7738,8 +7099,7 @@
   {
     "name": {
       "en_us": "Lecia",
-      "ja_jp": "リーシャ",
-      "zh_cn": "莉夏"
+      "ja_jp": "リーシャ"
     },
     "aliases": [],
     "score": 4
@@ -7747,8 +7107,7 @@
   {
     "name": {
       "en_us": "Silva",
-      "ja_jp": "シルヴァ",
-      "zh_cn": "席尔瓦"
+      "ja_jp": "シルヴァ"
     },
     "aliases": [],
     "score": 5
@@ -7756,8 +7115,7 @@
   {
     "name": {
       "en_us": "Romeo (Event)",
-      "ja_jp": "ロミオ",
-      "zh_cn": "罗密欧"
+      "ja_jp": "ロミオ"
     },
     "aliases": [],
     "score": 0
@@ -7765,8 +7123,7 @@
   {
     "name": {
       "en_us": "Sahli Lao",
-      "ja_jp": "ザーリリャオー",
-      "zh_cn": "扎莉莉亚欧"
+      "ja_jp": "ザーリリャオー"
     },
     "aliases": [],
     "score": 0
@@ -7782,8 +7139,7 @@
   {
     "name": {
       "en_us": "Amira (Promo)",
-      "ja_jp": "アーミラ",
-      "zh_cn": "阿米拉"
+      "ja_jp": "アーミラ"
     },
     "aliases": [],
     "score": 64,
@@ -7792,8 +7148,7 @@
   {
     "name": {
       "en_us": "Sarunan (Dark)",
-      "ja_jp": "サルナーン",
-      "zh_cn": "萨鲁南（暗）"
+      "ja_jp": "サルナーン"
     },
     "aliases": [],
     "score": 1
@@ -7850,8 +7205,7 @@
   {
     "name": {
       "en_us": "Petra (SSR)",
-      "ja_jp": "ペトラ",
-      "zh_cn": "佩特拉"
+      "ja_jp": "ペトラ"
     },
     "aliases": [],
     "score": 0
@@ -7883,8 +7237,7 @@
   {
     "name": {
       "en_us": "Clarisse",
-      "ja_jp": "クラリス",
-      "zh_cn": "克拉莉丝"
+      "ja_jp": "クラリス"
     },
     "aliases": [],
     "score": 14
@@ -7892,8 +7245,7 @@
   {
     "name": {
       "en_us": "Tien",
-      "ja_jp": "エッセル",
-      "zh_cn": "艾瑟尔"
+      "ja_jp": "エッセル"
     },
     "aliases": [],
     "score": 4
@@ -7901,8 +7253,7 @@
   {
     "name": {
       "en_us": "Niyon",
-      "ja_jp": "ニオ",
-      "zh_cn": "妮欧"
+      "ja_jp": "ニオ"
     },
     "aliases": [],
     "score": 0
@@ -7910,8 +7261,7 @@
   {
     "name": {
       "en_us": "Eahta",
-      "ja_jp": "オクトー",
-      "zh_cn": "奥克托"
+      "ja_jp": "オクトー"
     },
     "aliases": [],
     "score": 0
@@ -7919,8 +7269,7 @@
   {
     "name": {
       "en_us": "Seofon",
-      "ja_jp": "シエテ",
-      "zh_cn": "希耶提"
+      "ja_jp": "シエテ"
     },
     "aliases": [],
     "score": 6
@@ -7928,8 +7277,7 @@
   {
     "name": {
       "en_us": "Seox",
-      "ja_jp": "シス",
-      "zh_cn": "希斯"
+      "ja_jp": "シス"
     },
     "aliases": [],
     "score": 2
@@ -7937,8 +7285,7 @@
   {
     "name": {
       "en_us": "Fif",
-      "ja_jp": "フュンフ",
-      "zh_cn": "芬芙"
+      "ja_jp": "フュンフ"
     },
     "aliases": [],
     "score": 1
@@ -7946,8 +7293,7 @@
   {
     "name": {
       "en_us": "Feower",
-      "ja_jp": "カトル",
-      "zh_cn": "卡托尔"
+      "ja_jp": "カトル"
     },
     "aliases": [],
     "score": 2
@@ -7955,8 +7301,7 @@
   {
     "name": {
       "en_us": "Threo",
-      "ja_jp": "サラーサ",
-      "zh_cn": "萨拉萨"
+      "ja_jp": "サラーサ"
     },
     "aliases": [],
     "score": 3
@@ -7964,8 +7309,7 @@
   {
     "name": {
       "en_us": "Tweyen",
-      "ja_jp": "ソーン",
-      "zh_cn": "索恩"
+      "ja_jp": "ソーン"
     },
     "aliases": [],
     "score": 13
@@ -7973,8 +7317,7 @@
   {
     "name": {
       "en_us": "Anre",
-      "ja_jp": "ウーノ",
-      "zh_cn": "乌诺"
+      "ja_jp": "ウーノ"
     },
     "aliases": [],
     "score": 0
@@ -7982,8 +7325,7 @@
   {
     "name": {
       "en_us": "Milleore",
-      "ja_jp": "ミラオル",
-      "zh_cn": "米拉奥尔"
+      "ja_jp": "ミラオル"
     },
     "aliases": [],
     "score": 0
@@ -7999,8 +7341,7 @@
   {
     "name": {
       "en_us": "Albert",
-      "ja_jp": "アルベール",
-      "zh_cn": "阿尔贝尔"
+      "ja_jp": "アルベール"
     },
     "aliases": [],
     "score": 7,
@@ -8009,8 +7350,7 @@
   {
     "name": {
       "en_us": "Sarya (Event)",
-      "ja_jp": "サーヤ",
-      "zh_cn": "萨雅"
+      "ja_jp": "サーヤ"
     },
     "aliases": [],
     "score": 0
@@ -8018,8 +7358,7 @@
   {
     "name": {
       "en_us": "Therese",
-      "ja_jp": "テレーズ",
-      "zh_cn": "特蕾兹"
+      "ja_jp": "テレーズ"
     },
     "aliases": [],
     "score": 2
@@ -8027,8 +7366,7 @@
   {
     "name": {
       "en_us": "Barawa",
-      "ja_jp": "バロワ",
-      "zh_cn": "巴洛瓦"
+      "ja_jp": "バロワ"
     },
     "aliases": [],
     "score": 0
@@ -8036,8 +7374,7 @@
   {
     "name": {
       "en_us": "Societte",
-      "ja_jp": "ソシエ",
-      "zh_cn": "苏丝雅"
+      "ja_jp": "ソシエ"
     },
     "aliases": [],
     "score": 3
@@ -8045,8 +7382,7 @@
   {
     "name": {
       "en_us": "Ejaeli",
-      "ja_jp": "エジェリー",
-      "zh_cn": "艾洁丽"
+      "ja_jp": "エジェリー"
     },
     "aliases": [],
     "score": 0
@@ -8062,8 +7398,7 @@
   {
     "name": {
       "en_us": "Vira (SSR)",
-      "ja_jp": "ヴィーラ",
-      "zh_cn": "维拉"
+      "ja_jp": "ヴィーラ"
     },
     "aliases": [],
     "score": 32
@@ -8087,8 +7422,7 @@
   {
     "name": {
       "en_us": "Camieux",
-      "ja_jp": "クムユ",
-      "zh_cn": "库姆优"
+      "ja_jp": "クムユ"
     },
     "aliases": [],
     "score": 0
@@ -8096,8 +7430,7 @@
   {
     "name": {
       "en_us": "Carmelina",
-      "ja_jp": "カルメリーナ",
-      "zh_cn": "卡露梅莉娜"
+      "ja_jp": "カルメリーナ"
     },
     "aliases": [],
     "score": 0
@@ -8121,8 +7454,7 @@
   {
     "name": {
       "en_us": "Sara",
-      "ja_jp": "サラ",
-      "zh_cn": "莎拉"
+      "ja_jp": "サラ"
     },
     "aliases": [],
     "score": 3
@@ -8130,8 +7462,7 @@
   {
     "name": {
       "en_us": "Siegfried",
-      "ja_jp": "ジークフリート",
-      "zh_cn": "齐格飞"
+      "ja_jp": "ジークフリート"
     },
     "aliases": [],
     "score": 4
@@ -8139,8 +7470,7 @@
   {
     "name": {
       "en_us": "Volenna (Event)",
-      "ja_jp": "ボレミア",
-      "zh_cn": "波蕾米亚"
+      "ja_jp": "ボレミア"
     },
     "aliases": [],
     "score": 2
@@ -8148,8 +7478,7 @@
   {
     "name": {
       "en_us": "Ladiva",
-      "ja_jp": "ファスティバ",
-      "zh_cn": "法斯提瓦"
+      "ja_jp": "ファスティバ"
     },
     "aliases": [],
     "score": 0
@@ -8157,8 +7486,7 @@
   {
     "name": {
       "en_us": "Lowain",
-      "ja_jp": "ローアイン",
-      "zh_cn": "罗艾因"
+      "ja_jp": "ローアイン"
     },
     "aliases": [],
     "score": 0
@@ -8175,8 +7503,7 @@
   {
     "name": {
       "en_us": "Jeanne d'Arc",
-      "ja_jp": "ジャンヌダルク",
-      "zh_cn": "贞德"
+      "ja_jp": "ジャンヌダルク"
     },
     "aliases": [],
     "score": 25,
@@ -8185,8 +7512,7 @@
   {
     "name": {
       "en_us": "Baotorda",
-      "ja_jp": "バウタオーダ",
-      "zh_cn": "鲍特欧达"
+      "ja_jp": "バウタオーダ"
     },
     "aliases": [],
     "score": 0
@@ -8194,8 +7520,7 @@
   {
     "name": {
       "en_us": "Yodarha",
-      "ja_jp": "ヨダルラーハ",
-      "zh_cn": "尤达拉哈"
+      "ja_jp": "ヨダルラーハ"
     },
     "aliases": [],
     "score": 1
@@ -8225,8 +7550,7 @@
   {
     "name": {
       "en_us": "Vaseraga",
-      "ja_jp": "バザラガ",
-      "zh_cn": "巴萨拉卡"
+      "ja_jp": "バザラガ"
     },
     "aliases": [],
     "score": 0
@@ -8234,8 +7558,7 @@
   {
     "name": {
       "en_us": "Zeta",
-      "ja_jp": "ゼタ",
-      "zh_cn": "泽塔"
+      "ja_jp": "ゼタ"
     },
     "aliases": [],
     "score": 30
@@ -8243,8 +7566,7 @@
   {
     "name": {
       "en_us": "Anila",
-      "ja_jp": "アニラ",
-      "zh_cn": "阿妮拉"
+      "ja_jp": "アニラ"
     },
     "aliases": [],
     "score": 5
@@ -8252,8 +7574,7 @@
   {
     "name": {
       "en_us": "Johann (Event)",
-      "ja_jp": "ヨハン",
-      "zh_cn": "约翰"
+      "ja_jp": "ヨハン"
     },
     "aliases": [],
     "score": 1
@@ -8261,8 +7582,7 @@
   {
     "name": {
       "en_us": "Rosamia (SR)",
-      "ja_jp": "ロザミア",
-      "zh_cn": "萝莎米娅"
+      "ja_jp": "ロザミア"
     },
     "aliases": [],
     "score": 3
@@ -8270,8 +7590,7 @@
   {
     "name": {
       "en_us": "Suframare",
-      "ja_jp": "スフラマール",
-      "zh_cn": "瑟芙拉玛尔"
+      "ja_jp": "スフラマール"
     },
     "aliases": [],
     "score": 0
@@ -8279,8 +7598,7 @@
   {
     "name": {
       "en_us": "Rosetta (Holiday)",
-      "ja_jp": "ロゼッタ",
-      "zh_cn": "萝赛塔（圣诞）"
+      "ja_jp": "ロゼッタ"
     },
     "aliases": [],
     "score": 46
@@ -8288,8 +7606,7 @@
   {
     "name": {
       "en_us": "Rackam (Holiday)",
-      "ja_jp": "ラカム",
-      "zh_cn": "拉卡姆（圣诞）"
+      "ja_jp": "ラカム"
     },
     "aliases": [],
     "score": 3
@@ -8297,8 +7614,7 @@
   {
     "name": {
       "en_us": "Walder (Holiday)",
-      "ja_jp": "ウェルダー",
-      "zh_cn": "维尔达（圣诞）"
+      "ja_jp": "ウェルダー"
     },
     "aliases": [],
     "score": 0
@@ -8306,8 +7622,7 @@
   {
     "name": {
       "en_us": "Sophia",
-      "ja_jp": "ソフィア",
-      "zh_cn": "索菲娅"
+      "ja_jp": "ソフィア"
     },
     "aliases": [],
     "score": 4
@@ -8315,8 +7630,7 @@
   {
     "name": {
       "en_us": "Lancelot",
-      "ja_jp": "ランスロット",
-      "zh_cn": "兰斯洛特"
+      "ja_jp": "ランスロット"
     },
     "aliases": [],
     "score": 5
@@ -8324,8 +7638,7 @@
   {
     "name": {
       "en_us": "Vane (Event)",
-      "ja_jp": "ヴェイン",
-      "zh_cn": "维恩"
+      "ja_jp": "ヴェイン"
     },
     "aliases": [],
     "score": 5
@@ -8333,8 +7646,7 @@
   {
     "name": {
       "en_us": "Carren",
-      "ja_jp": "カレン",
-      "zh_cn": "卡莲"
+      "ja_jp": "カレン"
     },
     "aliases": [],
     "score": 0
@@ -8342,8 +7654,7 @@
   {
     "name": {
       "en_us": "Garma",
-      "ja_jp": "ガルマ",
-      "zh_cn": "伽鲁玛"
+      "ja_jp": "ガルマ"
     },
     "aliases": [],
     "score": 0
@@ -8351,8 +7662,7 @@
   {
     "name": {
       "en_us": "Melleau",
-      "ja_jp": "メルゥ",
-      "zh_cn": "梅路"
+      "ja_jp": "メルゥ"
     },
     "aliases": [],
     "score": 0
@@ -8360,8 +7670,7 @@
   {
     "name": {
       "en_us": "Mariah",
-      "ja_jp": "マライア",
-      "zh_cn": "玛丽亚"
+      "ja_jp": "マライア"
     },
     "aliases": [],
     "score": 0
@@ -8369,8 +7678,7 @@
   {
     "name": {
       "en_us": "Noa",
-      "ja_jp": "ノア",
-      "zh_cn": "诺亚"
+      "ja_jp": "ノア"
     },
     "aliases": [],
     "score": 3
@@ -8386,8 +7694,7 @@
   {
     "name": {
       "en_us": "Lennah",
-      "ja_jp": "レナ",
-      "zh_cn": "蕾娜"
+      "ja_jp": "レナ"
     },
     "aliases": [],
     "score": 0
@@ -8403,8 +7710,7 @@
   {
     "name": {
       "en_us": "Mimlemel",
-      "ja_jp": "ミムルメモル",
-      "zh_cn": "米姆露梅莫璐"
+      "ja_jp": "ミムルメモル"
     },
     "aliases": [],
     "score": 0
@@ -8420,8 +7726,7 @@
   {
     "name": {
       "en_us": "Charlotta (Halloween)",
-      "ja_jp": "シャルロッテ",
-      "zh_cn": "夏洛特（万圣节）"
+      "ja_jp": "シャルロッテ"
     },
     "aliases": [],
     "score": 22
@@ -8459,8 +7764,7 @@
   {
     "name": {
       "en_us": "Arulumaya",
-      "ja_jp": "アルルメイヤ",
-      "zh_cn": "阿露露梅娅"
+      "ja_jp": "アルルメイヤ"
     },
     "aliases": [],
     "score": 0
@@ -8468,8 +7772,7 @@
   {
     "name": {
       "en_us": "Juri (Event)",
-      "ja_jp": "ユーリ",
-      "zh_cn": "尤利"
+      "ja_jp": "ユーリ"
     },
     "aliases": [],
     "score": 0
@@ -8477,8 +7780,7 @@
   {
     "name": {
       "en_us": "Farrah (SR)",
-      "ja_jp": "ファラ",
-      "zh_cn": "法拉"
+      "ja_jp": "ファラ"
     },
     "aliases": [],
     "score": 2
@@ -8486,8 +7788,7 @@
   {
     "name": {
       "en_us": "Deliford",
-      "ja_jp": "デリフォード",
-      "zh_cn": "德里福德"
+      "ja_jp": "デリフォード"
     },
     "aliases": [],
     "score": 0
@@ -8495,8 +7796,7 @@
   {
     "name": {
       "en_us": "Christina",
-      "ja_jp": "クリスティーナ",
-      "zh_cn": "克里斯提娜"
+      "ja_jp": "クリスティーナ"
     },
     "aliases": [],
     "score": 0
@@ -8504,8 +7804,7 @@
   {
     "name": {
       "en_us": "Agielba",
-      "ja_jp": "アギエルバ",
-      "zh_cn": "艾奇尔巴"
+      "ja_jp": "アギエルバ"
     },
     "aliases": [],
     "score": 0
@@ -8513,8 +7812,7 @@
   {
     "name": {
       "en_us": "Arusha",
-      "ja_jp": "アルシャ",
-      "zh_cn": "阿露夏"
+      "ja_jp": "アルシャ"
     },
     "aliases": [],
     "score": 0
@@ -8522,8 +7820,7 @@
   {
     "name": {
       "en_us": "Daetta",
-      "ja_jp": "ダエッタ",
-      "zh_cn": "达尔塔"
+      "ja_jp": "ダエッタ"
     },
     "aliases": [],
     "score": 0
@@ -8531,18 +7828,16 @@
   {
     "name": {
       "en_us": "Cerberus",
-      "ja_jp": "ケルベロス",
-      "zh_cn": "刻耳柏洛斯"
+      "ja_jp": "ケルベロス"
     },
     "aliases": [],
-    "score": 22,
+    "score": 87,
     "collab": true
   },
   {
     "name": {
       "en_us": "Feena (Event)",
-      "ja_jp": "フィーナ",
-      "zh_cn": "菲娜"
+      "ja_jp": "フィーナ"
     },
     "aliases": [],
     "score": 0
@@ -8550,8 +7845,7 @@
   {
     "name": {
       "en_us": "Teena",
-      "ja_jp": "ティナ",
-      "zh_cn": "缇娜"
+      "ja_jp": "ティナ"
     },
     "aliases": [],
     "score": 0
@@ -8559,8 +7853,7 @@
   {
     "name": {
       "en_us": "Lucius",
-      "ja_jp": "ルシウス",
-      "zh_cn": "卢修斯"
+      "ja_jp": "ルシウス"
     },
     "aliases": [],
     "score": 2
@@ -8576,8 +7869,7 @@
   {
     "name": {
       "en_us": "Io (Summer)",
-      "ja_jp": "イオ",
-      "zh_cn": "伊欧（泳装）"
+      "ja_jp": "イオ"
     },
     "aliases": [],
     "score": 26
@@ -8585,8 +7877,7 @@
   {
     "name": {
       "en_us": "Ferry",
-      "ja_jp": "フェリ",
-      "zh_cn": "菲莉"
+      "ja_jp": "フェリ"
     },
     "aliases": [],
     "score": 20
@@ -8602,8 +7893,7 @@
   {
     "name": {
       "en_us": "Mary (Summer)",
-      "ja_jp": "マリー",
-      "zh_cn": "玛丽（泳装）"
+      "ja_jp": "マリー"
     },
     "aliases": [],
     "score": 4
@@ -8611,8 +7901,7 @@
   {
     "name": {
       "en_us": "De La Fille (Summer)",
-      "ja_jp": "レ・フィーエ",
-      "zh_cn": "蕾・芬耶（泳装）"
+      "ja_jp": "レ・フィーエ"
     },
     "aliases": [],
     "score": 4
@@ -8620,8 +7909,7 @@
   {
     "name": {
       "en_us": "Jessica (Summer)",
-      "ja_jp": "ジェシカ",
-      "zh_cn": "杰西卡（泳装）"
+      "ja_jp": "ジェシカ"
     },
     "aliases": [],
     "score": 6
@@ -8629,8 +7917,7 @@
   {
     "name": {
       "en_us": "Katalina (Summer)",
-      "ja_jp": "カタリナ",
-      "zh_cn": "卡塔莉娜（泳装）"
+      "ja_jp": "カタリナ"
     },
     "aliases": [],
     "score": 37
@@ -8638,8 +7925,7 @@
   {
     "name": {
       "en_us": "Sig (Event)",
-      "ja_jp": "シグ",
-      "zh_cn": "希格"
+      "ja_jp": "シグ"
     },
     "aliases": [],
     "score": 0
@@ -8647,8 +7933,7 @@
   {
     "name": {
       "en_us": "Walder (Summer)",
-      "ja_jp": "ウェルダー",
-      "zh_cn": "维尔达（泳装）"
+      "ja_jp": "ウェルダー"
     },
     "aliases": [],
     "score": 0
@@ -8656,8 +7941,7 @@
   {
     "name": {
       "en_us": "Seruel",
-      "ja_jp": "セルエル",
-      "zh_cn": "塞鲁艾尔"
+      "ja_jp": "セルエル"
     },
     "aliases": [],
     "score": 2
@@ -8681,8 +7965,7 @@
   {
     "name": {
       "en_us": "Metera",
-      "ja_jp": "メーテラ",
-      "zh_cn": "美黛拉"
+      "ja_jp": "メーテラ"
     },
     "aliases": [],
     "score": 0
@@ -8690,8 +7973,7 @@
   {
     "name": {
       "en_us": "Selfira (Event)",
-      "ja_jp": "セレフィラ",
-      "zh_cn": "塞尔菲拉"
+      "ja_jp": "セレフィラ"
     },
     "aliases": [],
     "score": 0
@@ -8699,8 +7981,7 @@
   {
     "name": {
       "en_us": "Elta",
-      "ja_jp": "エルタ",
-      "zh_cn": "艾尔塔"
+      "ja_jp": "エルタ"
     },
     "aliases": [],
     "score": 1
@@ -8716,8 +7997,7 @@
   {
     "name": {
       "en_us": "Magisa",
-      "ja_jp": "マギサ",
-      "zh_cn": "玛姬莎"
+      "ja_jp": "マギサ"
     },
     "aliases": [],
     "score": 0
@@ -8725,8 +8005,7 @@
   {
     "name": {
       "en_us": "Vira",
-      "ja_jp": "ヴィーラ",
-      "zh_cn": "维拉"
+      "ja_jp": "ヴィーラ"
     },
     "aliases": [],
     "score": 32
@@ -8734,8 +8013,7 @@
   {
     "name": {
       "en_us": "Feather",
-      "ja_jp": "フェザー",
-      "zh_cn": "菲扎"
+      "ja_jp": "フェザー"
     },
     "aliases": [],
     "score": 1
@@ -8743,8 +8021,7 @@
   {
     "name": {
       "en_us": "Charlotta",
-      "ja_jp": "シャルロッテ",
-      "zh_cn": "夏洛特"
+      "ja_jp": "シャルロッテ"
     },
     "aliases": [],
     "score": 22
@@ -8752,8 +8029,7 @@
   {
     "name": {
       "en_us": "Petra",
-      "ja_jp": "ペトラ",
-      "zh_cn": "佩特拉"
+      "ja_jp": "ペトラ"
     },
     "aliases": [],
     "score": 0
@@ -8761,8 +8037,7 @@
   {
     "name": {
       "en_us": "Jin (Event)",
-      "ja_jp": "ジン",
-      "zh_cn": "仁"
+      "ja_jp": "ジン"
     },
     "aliases": [],
     "score": 1
@@ -8770,8 +8045,7 @@
   {
     "name": {
       "en_us": "Cagliostro",
-      "ja_jp": "カリオストロ",
-      "zh_cn": "卡莉奥斯特萝"
+      "ja_jp": "カリオストロ"
     },
     "aliases": [],
     "score": 69
@@ -8779,8 +8053,7 @@
   {
     "name": {
       "en_us": "Sara (Event)",
-      "ja_jp": "サラ",
-      "zh_cn": "莎拉"
+      "ja_jp": "サラ"
     },
     "aliases": [],
     "score": 3
@@ -8788,8 +8061,7 @@
   {
     "name": {
       "en_us": "Soriz",
-      "ja_jp": "ソリッズ",
-      "zh_cn": "索利茲"
+      "ja_jp": "ソリッズ"
     },
     "aliases": [],
     "score": 1
@@ -8797,8 +8069,7 @@
   {
     "name": {
       "en_us": "Volenna",
-      "ja_jp": "ボレミア",
-      "zh_cn": "波蕾米亚"
+      "ja_jp": "ボレミア"
     },
     "aliases": [],
     "score": 2
@@ -8806,8 +8077,7 @@
   {
     "name": {
       "en_us": "Sarunan",
-      "ja_jp": "サルナーン",
-      "zh_cn": "萨鲁南"
+      "ja_jp": "サルナーン"
     },
     "aliases": [],
     "score": 1
@@ -8815,8 +8085,7 @@
   {
     "name": {
       "en_us": "Sutera",
-      "ja_jp": "スーテラ",
-      "zh_cn": "斯黛拉"
+      "ja_jp": "スーテラ"
     },
     "aliases": [],
     "score": 2
@@ -8824,8 +8093,7 @@
   {
     "name": {
       "en_us": "Ryan",
-      "ja_jp": "ライアン",
-      "zh_cn": "莱安"
+      "ja_jp": "ライアン"
     },
     "aliases": [],
     "score": 1
@@ -8833,8 +8101,7 @@
   {
     "name": {
       "en_us": "Altair",
-      "ja_jp": "アルタイル",
-      "zh_cn": "阿尔泰尔"
+      "ja_jp": "アルタイル"
     },
     "aliases": [],
     "score": 1
@@ -8842,8 +8109,7 @@
   {
     "name": {
       "en_us": "Danua",
-      "ja_jp": "ダヌア",
-      "zh_cn": "妲奴亚"
+      "ja_jp": "ダヌア"
     },
     "aliases": [],
     "score": 0
@@ -8851,8 +8117,7 @@
   {
     "name": {
       "en_us": "Jessica (Event)",
-      "ja_jp": "ジェシカ",
-      "zh_cn": "杰西卡"
+      "ja_jp": "ジェシカ"
     },
     "aliases": [],
     "score": 6
@@ -8860,8 +8125,7 @@
   {
     "name": {
       "en_us": "Galadar",
-      "ja_jp": "ガラドア",
-      "zh_cn": "加拉德亚"
+      "ja_jp": "ガラドア"
     },
     "aliases": [],
     "score": 1
@@ -8869,8 +8133,7 @@
   {
     "name": {
       "en_us": "Yuel",
-      "ja_jp": "ユエル",
-      "zh_cn": "尤艾尔"
+      "ja_jp": "ユエル"
     },
     "aliases": [],
     "score": 7
@@ -8878,8 +8141,7 @@
   {
     "name": {
       "en_us": "Aliza (Event)",
-      "ja_jp": "アリーザ",
-      "zh_cn": "阿丽莎"
+      "ja_jp": "アリーザ"
     },
     "aliases": [],
     "score": 6
@@ -8895,8 +8157,7 @@
   {
     "name": {
       "en_us": "Stan",
-      "ja_jp": "スタン",
-      "zh_cn": "斯坦"
+      "ja_jp": "スタン"
     },
     "aliases": [],
     "score": 2
@@ -8904,8 +8165,7 @@
   {
     "name": {
       "en_us": "Gawain",
-      "ja_jp": "ガウェイン",
-      "zh_cn": "高文"
+      "ja_jp": "ガウェイン"
     },
     "aliases": [],
     "score": 0
@@ -8913,8 +8173,7 @@
   {
     "name": {
       "en_us": "Lamretta",
-      "ja_jp": "ラムレッダ",
-      "zh_cn": "拉姆蕾塔"
+      "ja_jp": "ラムレッダ"
     },
     "aliases": [],
     "score": 0
@@ -8922,8 +8181,7 @@
   {
     "name": {
       "en_us": "Will",
-      "ja_jp": "ウィル",
-      "zh_cn": "威尔"
+      "ja_jp": "ウィル"
     },
     "aliases": [],
     "score": 0
@@ -8931,8 +8189,7 @@
   {
     "name": {
       "en_us": "Aletheia",
-      "ja_jp": "アレーティア",
-      "zh_cn": "阿雷提亚"
+      "ja_jp": "アレーティア"
     },
     "aliases": [],
     "score": 1
@@ -8956,8 +8213,7 @@
   {
     "name": {
       "en_us": "Lily",
-      "ja_jp": "リリィ",
-      "zh_cn": "莉莉"
+      "ja_jp": "リリィ"
     },
     "aliases": [],
     "score": 5
@@ -8973,8 +8229,7 @@
   {
     "name": {
       "en_us": "Therese (Event)",
-      "ja_jp": "テレーズ",
-      "zh_cn": "特蕾兹"
+      "ja_jp": "テレーズ"
     },
     "aliases": [],
     "score": 2
@@ -8982,8 +8237,7 @@
   {
     "name": {
       "en_us": "Richard",
-      "ja_jp": "リチャード",
-      "zh_cn": "理查德"
+      "ja_jp": "リチャード"
     },
     "aliases": [],
     "score": 1
@@ -8991,8 +8245,7 @@
   {
     "name": {
       "en_us": "Rosetta",
-      "ja_jp": "ロゼッタ",
-      "zh_cn": "萝赛塔"
+      "ja_jp": "ロゼッタ"
     },
     "aliases": [],
     "score": 46
@@ -9008,8 +8261,7 @@
   {
     "name": {
       "en_us": "Naoise (Promo)",
-      "ja_jp": "ノイシュ",
-      "zh_cn": "诺伊修"
+      "ja_jp": "ノイシュ"
     },
     "aliases": [],
     "score": 1
@@ -9017,8 +8269,7 @@
   {
     "name": {
       "en_us": "Lady Grey",
-      "ja_jp": "レディ・グレイ",
-      "zh_cn": "灰夫人"
+      "ja_jp": "レディ・グレイ"
     },
     "aliases": [],
     "score": 2
@@ -9026,8 +8277,7 @@
   {
     "name": {
       "en_us": "De La Fille",
-      "ja_jp": "レ・フィーエ",
-      "zh_cn": "蕾・芬耶"
+      "ja_jp": "レ・フィーエ"
     },
     "aliases": [],
     "score": 4
@@ -9035,8 +8285,7 @@
   {
     "name": {
       "en_us": "Nezahualpilli",
-      "ja_jp": "ネツァワルピリ",
-      "zh_cn": "聂查瓦尔皮利"
+      "ja_jp": "ネツァワルピリ"
     },
     "aliases": [],
     "score": 1
@@ -9044,8 +8293,7 @@
   {
     "name": {
       "en_us": "Keehar",
-      "ja_jp": "キハール",
-      "zh_cn": "齐哈尔"
+      "ja_jp": "キハール"
     },
     "aliases": [],
     "score": 0
@@ -9053,8 +8301,7 @@
   {
     "name": {
       "en_us": "Elmott",
-      "ja_jp": "エルモート",
-      "zh_cn": "艾尔莫特"
+      "ja_jp": "エルモート"
     },
     "aliases": [],
     "score": 1
@@ -9070,8 +8317,7 @@
   {
     "name": {
       "en_us": "Rackam",
-      "ja_jp": "ラカム",
-      "zh_cn": "拉卡姆"
+      "ja_jp": "ラカム"
     },
     "aliases": [],
     "score": 3
@@ -9079,8 +8325,7 @@
   {
     "name": {
       "en_us": "Eugen",
-      "ja_jp": "オイゲン",
-      "zh_cn": "欧根"
+      "ja_jp": "オイゲン"
     },
     "aliases": [],
     "score": 5
@@ -9088,8 +8333,7 @@
   {
     "name": {
       "en_us": "Io",
-      "ja_jp": "イオ",
-      "zh_cn": "伊欧"
+      "ja_jp": "イオ"
     },
     "aliases": [],
     "score": 26
@@ -9097,8 +8341,7 @@
   {
     "name": {
       "en_us": "Katalina",
-      "ja_jp": "カタリナ",
-      "zh_cn": "卡塔莉娜"
+      "ja_jp": "カタリナ"
     },
     "aliases": [],
     "score": 37
@@ -9114,8 +8357,7 @@
   {
     "name": {
       "en_us": "Alec",
-      "ja_jp": "アレク",
-      "zh_cn": "亚历克"
+      "ja_jp": "アレク"
     },
     "aliases": [],
     "score": 0
@@ -9123,8 +8365,7 @@
   {
     "name": {
       "en_us": "Rosamia",
-      "ja_jp": "ロザミア",
-      "zh_cn": "萝莎米娅"
+      "ja_jp": "ロザミア"
     },
     "aliases": [],
     "score": 3
@@ -9140,8 +8381,7 @@
   {
     "name": {
       "en_us": "Mary",
-      "ja_jp": "マリー",
-      "zh_cn": "玛丽"
+      "ja_jp": "マリー"
     },
     "aliases": [],
     "score": 4
@@ -9149,8 +8389,7 @@
   {
     "name": {
       "en_us": "Walder",
-      "ja_jp": "ウェルダー",
-      "zh_cn": "维尔达"
+      "ja_jp": "ウェルダー"
     },
     "aliases": [],
     "score": 0
@@ -9158,8 +8397,7 @@
   {
     "name": {
       "en_us": "Jasmine",
-      "ja_jp": "ジャスミン",
-      "zh_cn": "茉莉"
+      "ja_jp": "ジャスミン"
     },
     "aliases": [],
     "score": 0
@@ -9183,8 +8421,7 @@
   {
     "name": {
       "en_us": "Farrah",
-      "ja_jp": "ファラ",
-      "zh_cn": "法拉"
+      "ja_jp": "ファラ"
     },
     "aliases": [],
     "score": 2

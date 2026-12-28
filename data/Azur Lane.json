@@ -1,6 +1,70 @@
 [
   {
     "name": {
+      "en_us": "Clemenceau META",
+      "ja_jp": "クレマンソー(META)",
+      "zh_cn": "克莱蒙梭·META",
+      "zh_tw": "克里蒙梭·META"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Chevalier Paul",
+      "ja_jp": "シュヴァリエ・ポール",
+      "zh_cn": "骑士保罗"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Cassard",
+      "ja_jp": "カサール",
+      "zh_cn": "卡萨尔"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Normandie",
+      "ja_jp": "ノルマンディー",
+      "zh_cn": "诺曼底"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Georges Leygues",
+      "ja_jp": "ジョルジュ・レイグ",
+      "zh_cn": "乔治·莱格"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Le Fantasque",
+      "ja_jp": "ル・ファンタスク",
+      "zh_cn": "空想"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Le Terrible META",
+      "ja_jp": "ル・テリブル(META)",
+      "zh_cn": "可怖·META"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
       "en_us": "Kersaint META",
       "ja_jp": "ケルサン(META)",
       "zh_cn": "凯尔圣·META",
@@ -13,7 +77,8 @@
     "name": {
       "en_us": "Imperatritsa Mariya",
       "ja_jp": "インペラトリッツァ・マリーヤ",
-      "zh_cn": "玛丽亚皇后"
+      "zh_cn": "玛丽亚皇后",
+      "zh_tw": "瑪麗亞皇后"
     },
     "aliases": [],
     "score": 0
@@ -22,7 +87,8 @@
     "name": {
       "en_us": "Sinop",
       "ja_jp": "シノープ",
-      "zh_cn": "锡诺普"
+      "zh_cn": "锡诺普",
+      "zh_tw": "錫諾普"
     },
     "aliases": [],
     "score": 0
