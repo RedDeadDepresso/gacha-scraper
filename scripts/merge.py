@@ -14,7 +14,10 @@ The same character (same English name) in several games becomes one entry in sev
 series. Names and series titles that have a Simplified Chinese name (`zh_cn`) but no
 Traditional one (`zh_tw`) get one through OpenCC (pip install OpenCC).
 
-  python scripts/merge.py [--out dist/indices/gacha.json]
+Each character also gets `hair`, its hair colour in the Anime Characters Database dump
+(see acdb.py; downloaded into cache/, and only again when it changed), when it is known.
+
+  python scripts/merge.py [--out dist/indices/gacha.json] [--no-acdb]
 """
 
 from __future__ import annotations
@@ -24,6 +27,8 @@ import json
 import sys
 from collections.abc import Callable
 from pathlib import Path
+
+import acdb
 
 LANG_EN, LANG_ZH, LANG_TW, LANG_JA, LANG_KO, LANG_RU = "en_us", "zh_cn", "zh_tw", "ja_jp", "ko_kr", "ru_ru"
 OPENCC_CONFIG = "s2tw"     # Simplified -> Traditional, Taiwan standard glyphs (no phrase changes like s2twp)
@@ -207,6 +212,19 @@ def build_index(series_cfg: list[dict], data_dir: Path, s2t: Callable[[str], str
     return idx
 
 
+def add_hair(idx: dict, data: acdb.Acdb) -> None:
+    """Give every character of `idx` that the ACDB dump knows the colour of a `hair` key."""
+    queries = [acdb.Query(c["name"].get(LANG_JA, ""), c["name"].get(LANG_EN, ""), tuple(c["series"]),
+                          tuple(c.get("aliases") or ()))
+               for c in idx["chars"]]
+    added = 0
+    for char, match in zip(idx["chars"], data.match(queries)):
+        if match.hair:
+            char["hair"] = match.hair
+            added += 1
+    print(f"ACDB: hair colour for {added} of {len(idx['chars'])} characters")
+
+
 def make_s2t() -> Callable[[str], str]:
     try:
         from opencc import OpenCC
@@ -221,10 +239,16 @@ def main() -> None:
     ap.add_argument("--out", default="dist/indices/gacha.json", type=Path, help="output path")
     ap.add_argument("--config", default=root / "config" / "series.json", type=Path)
     ap.add_argument("--data-dir", default=root / "data", type=Path)
+    ap.add_argument("--cache-dir", default=root / "cache", type=Path, help="where the ACDB dump is kept")
+    ap.add_argument("--no-acdb", action="store_true", help="do not add hair colours")
     args = ap.parse_args()
 
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
     idx = build_index(cfg, args.data_dir, make_s2t())
+    if not args.no_acdb:
+        path = acdb.update(args.cache_dir)
+        if path and (data := acdb.load(path)):
+            add_hair(idx, data)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(idx, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"wrote {args.out}: {len(idx['series'])} series, {len(idx['chars'])} characters")

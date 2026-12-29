@@ -38,6 +38,15 @@ jobs:
       - name: Install dependencies (OpenCC)
         run: pip install -r requirements.txt
 
+      # cache/ holds the ACDB dump and its ETag / Last-Modified: restoring it skips the
+      # download while the file is unchanged.
+      - name: Restore cache/
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: acdb-${{ github.run_id }}
+          restore-keys: acdb-
+
       - name: Merge data into indices/gacha.json
         run: python scripts/merge.py --out dist/indices/gacha.json
 

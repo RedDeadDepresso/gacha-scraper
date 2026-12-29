@@ -122,7 +122,15 @@ def test_main_writes_the_file(tmp_path, monkeypatch):
     (tmp_path / "series.json").write_text('[{"game": "G", "title": {"en_us": "G"}}]', encoding="utf-8")
     out = tmp_path / "dist" / "i.json"
     monkeypatch.setattr(merge, "make_s2t", lambda: s2t)
-    monkeypatch.setattr(sys, "argv", ["merge.py", "--out", str(out), "--config", str(tmp_path / "series.json"), "--data-dir", str(tmp_path)])
+    monkeypatch.setattr(sys, "argv", ["merge.py", "--out", str(out), "--config", str(tmp_path / "series.json"), "--data-dir", str(tmp_path), "--no-acdb"])
     merge.main()
     text = out.read_text(encoding="utf-8")
     assert text.endswith("\n") and "奧黛塔" in text and json.loads(text)["chars"][0]["name"][TW] == "奧黛塔"
+
+
+def test_add_hair():
+    data = merge.acdb.Acdb([merge.acdb.Row("Rin Tohsaka", "遠坂凛", "brown", 1)])
+    idx = {"chars": [{"name": {"en_us": "Tohsaka, Rin"}, "series": [0], "aliases": []},
+                     {"name": {"en_us": "Nobody"}, "series": [0], "aliases": []}]}
+    merge.add_hair(idx, data)
+    assert idx["chars"][0]["hair"] == "brown" and "hair" not in idx["chars"][1]
