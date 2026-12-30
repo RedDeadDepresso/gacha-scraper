@@ -1,0 +1,340 @@
+[
+  {
+    "name": {
+      "en_us": "Tinsley",
+      "ja_jp": "ティンズリー",
+      "ko_kr": "틴슬리",
+      "ru_ru": "Тинсли",
+      "zh_cn": "汀思黎",
+      "zh_tw": "汀思黎"
+    },
+    "aliases": [
+      "汀思黎·优等生"
+    ],
+    "score": 3,
+    "birthMonth": 12,
+    "birthDay": 31
+  },
+  {
+    "name": {
+      "en_us": "Morgane",
+      "ja_jp": "モルガーヌ",
+      "ko_kr": "모르가네",
+      "ru_ru": "Моргейн",
+      "zh_cn": "摩戈",
+      "zh_tw": "摩戈"
+    },
+    "aliases": [
+      "摩戈·守墓人"
+    ],
+    "score": 1
+  },
+  {
+    "name": {
+      "en_us": "Cynthia II",
+      "ja_jp": "シンシア2世",
+      "ko_kr": "신시아 2세",
+      "ru_ru": "Синтия II",
+      "zh_cn": "馨西亚二世",
+      "zh_tw": "馨西亞二世"
+    },
+    "aliases": [
+      "馨西亚二世·千金"
+    ],
+    "score": 2,
+    "birthMonth": 1,
+    "birthDay": 1
+  },
+  {
+    "name": {
+      "en_us": "Red Rose",
+      "ja_jp": "レッドローズ",
+      "ko_kr": "붉은 장미",
+      "ru_ru": "Алая Роза",
+      "zh_cn": "红蔷薇",
+      "zh_tw": "紅薔薇"
+    },
+    "aliases": [
+      "红蔷薇·舞者"
+    ],
+    "score": 3,
+    "birthMonth": 3,
+    "birthDay": 5
+  },
+  {
+    "name": {
+      "en_us": "Rex",
+      "ja_jp": "レックス",
+      "ko_kr": "렉스",
+      "ru_ru": "Рекс",
+      "zh_cn": "雷可司",
+      "zh_tw": "雷可司"
+    },
+    "aliases": [
+      "雷可司·督察"
+    ],
+    "score": 0,
+    "birthMonth": 8,
+    "birthDay": 23
+  },
+  {
+    "name": {
+      "en_us": "Gratia",
+      "ja_jp": "クラティ",
+      "ko_kr": "그라티아",
+      "ru_ru": "Грация",
+      "zh_cn": "库拉蒂",
+      "zh_tw": "庫拉蒂"
+    },
+    "aliases": [
+      "库拉蒂·骑士"
+    ],
+    "score": 3,
+    "birthMonth": 3,
+    "birthDay": 26
+  },
+  {
+    "name": {
+      "en_us": "Ashley",
+      "ja_jp": "アシュリー",
+      "ko_kr": "애슐리",
+      "ru_ru": "Эшли",
+      "zh_cn": "厄什栗",
+      "zh_tw": "厄什栗"
+    },
+    "aliases": [
+      "Ashley: Cinderella",
+      "Cinderella",
+      "厄什栗·灰姑娘",
+      "灰姑娘",
+      "厄什栗・灰姑娘",
+      "アシュリー・シンデレラ",
+      "シンデレラ",
+      "애슐리·신데렐라",
+      "신데렐라",
+      "Эшли: Золушка",
+      "Золушка"
+    ],
+    "score": 15,
+    "birthMonth": 2,
+    "birthDay": 20
+  },
+  {
+    "name": {
+      "en_us": "Gucia",
+      "ja_jp": "グシア",
+      "ko_kr": "구시아",
+      "ru_ru": "Гуча",
+      "zh_cn": "古科",
+      "zh_tw": "古科"
+    },
+    "aliases": [
+      "古科·学徒"
+    ],
+    "score": 0,
+    "birthMonth": 2,
+    "birthDay": 12
+  },
+  {
+    "name": {
+      "en_us": "Feys",
+      "ja_jp": "フェイス",
+      "ko_kr": "페시",
+      "ru_ru": "Фэй",
+      "zh_cn": "菲斯",
+      "zh_tw": "菲斯"
+    },
+    "aliases": [
+      "菲斯·招待"
+    ],
+    "score": 1,
+    "birthMonth": 4,
+    "birthDay": 12
+  },
+  {
+    "name": {
+      "en_us": "Susan",
+      "ja_jp": "スーザン",
+      "ko_kr": "수잔",
+      "ru_ru": "Сьюзен",
+      "zh_cn": "梭闪",
+      "zh_tw": "梭閃"
+    },
+    "aliases": [
+      "梭闪·信使"
+    ],
+    "score": 2,
+    "birthMonth": 6,
+    "birthDay": 27
+  },
+  {
+    "name": {
+      "en_us": "Cordelia",
+      "ja_jp": "コーディリア",
+      "ko_kr": "코델리아",
+      "ru_ru": "Корделия",
+      "zh_cn": "考狄莱",
+      "zh_tw": "考狄萊"
+    },
+    "aliases": [
+      "考狄莱·坏学生"
+    ],
+    "score": 0,
+    "birthMonth": 6,
+    "birthDay": 10
+  },
+  {
+    "name": {
+      "en_us": "Skink",
+      "ja_jp": "ブルータング",
+      "ko_kr": "블루텅",
+      "ru_ru": "Сцинк",
+      "zh_cn": "蓝舌",
+      "zh_tw": "藍舌"
+    },
+    "aliases": [
+      "蓝舌·军师"
+    ],
+    "score": 0,
+    "birthMonth": 5,
+    "birthDay": 2
+  },
+  {
+    "name": {
+      "en_us": "Captain Kaboom",
+      "ja_jp": "クランク隊長",
+      "ko_kr": "덜커덩 팀장",
+      "ru_ru": "Капитан Бабах",
+      "zh_cn": "咯噔队长",
+      "zh_tw": "咯噔隊長"
+    },
+    "aliases": [
+      "咯噔队长·维修工"
+    ],
+    "score": 0,
+    "birthMonth": 7,
+    "birthDay": 23
+  },
+  {
+    "name": {
+      "en_us": "Bentham",
+      "ja_jp": "ベリンダ",
+      "ko_kr": "벤담",
+      "ru_ru": "Бентам",
+      "zh_cn": "边沁",
+      "zh_tw": "邊沁"
+    },
+    "aliases": [
+      "边沁·秘书"
+    ],
+    "score": 3,
+    "birthMonth": 11,
+    "birthDay": 5
+  },
+  {
+    "name": {
+      "en_us": "Argos",
+      "ja_jp": "アーガス",
+      "ko_kr": "아르고스",
+      "ru_ru": "Аргос",
+      "zh_cn": "尔阁",
+      "zh_tw": "爾閣"
+    },
+    "aliases": [
+      "尔阁·酒保"
+    ],
+    "score": 0,
+    "birthMonth": 5,
+    "birthDay": 25
+  },
+  {
+    "name": {
+      "en_us": "Lorin",
+      "ja_jp": "ローレン",
+      "ko_kr": "로른",
+      "ru_ru": "Лорин",
+      "zh_cn": "劳伦",
+      "zh_tw": "勞倫"
+    },
+    "aliases": [
+      "劳伦·警长"
+    ],
+    "score": 0,
+    "birthMonth": 9,
+    "birthDay": 29
+  },
+  {
+    "name": {
+      "en_us": "Grimm",
+      "ja_jp": "グリム",
+      "ko_kr": "그림",
+      "ru_ru": "Гримм",
+      "zh_cn": "格林",
+      "zh_tw": "格林"
+    },
+    "aliases": [
+      "格林·记者"
+    ],
+    "score": 0,
+    "birthMonth": 12,
+    "birthDay": 20
+  },
+  {
+    "name": {
+      "en_us": "Alf",
+      "ja_jp": "フウ",
+      "ko_kr": "알프",
+      "ru_ru": "Альф",
+      "zh_cn": "阿芙",
+      "zh_tw": "阿芙"
+    },
+    "aliases": [
+      "阿芙·女仆"
+    ],
+    "score": 10
+  },
+  {
+    "name": {
+      "en_us": "Firtho",
+      "ja_jp": "ファソ",
+      "ko_kr": "퍼소",
+      "ru_ru": "Фирто",
+      "zh_cn": "法索",
+      "zh_tw": "法索"
+    },
+    "aliases": [
+      "法索·医生"
+    ],
+    "score": 6,
+    "birthMonth": 9,
+    "birthDay": 3
+  },
+  {
+    "name": {
+      "en_us": "Hugin",
+      "ja_jp": "フギン",
+      "ko_kr": "후긴",
+      "ru_ru": "Хугин",
+      "zh_cn": "海基",
+      "zh_tw": "海基"
+    },
+    "aliases": [
+      "海基·侦探"
+    ],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Munin",
+      "ja_jp": "ムニン",
+      "ko_kr": "무닌",
+      "ru_ru": "Мунин",
+      "zh_cn": "雾宁",
+      "zh_tw": "霧寧"
+    },
+    "aliases": [
+      "雾宁·侦探"
+    ],
+    "score": 9
+  }
+]

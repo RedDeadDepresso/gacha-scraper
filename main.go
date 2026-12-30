@@ -35,6 +35,7 @@ var registry = []scrapers.Scraper{
 	scrapers.GranblueFantasy{},
 	scrapers.PunishingGrayRaven{},
 	scrapers.Onmyoji{},
+	scrapers.SilverPalace{},
 
 	// Maintained by hand in data/; only the Bangumi data is applied.
 	scrapers.Manual{Game: "Gakuen Idolmaster"},

@@ -225,5 +225,17 @@
       "zh_tw": "異環"
     },
     "aliases": ["NTE"]
+  },
+  {
+    "game": "Silver Palace",
+    "bangumi_id": 558199,
+    "title": {
+      "en_us": "Silver Palace",
+      "ja_jp": "白銀の城",
+      "ko_kr": "실버 팰리스",
+      "zh_cn": "白银之城",
+      "zh_tw": "白銀之城"
+    },
+    "aliases": []
   }
 ]
