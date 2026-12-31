@@ -1,6 +1,7 @@
 [
   {
     "game": "Genshin Impact",
+    "acdb_ids": [107379],
     "bangumi_id": 284157,
     "title": {
       "en_us": "Genshin Impact",
@@ -14,6 +15,7 @@
   },
   {
     "game": "Honkai Star Rail",
+    "acdb_ids": [109191, 110798],
     "bangumi_id": 360097,
     "title": {
       "en_us": "Honkai: Star Rail",
@@ -26,6 +28,7 @@
   },
   {
     "game": "Fate Grand Order",
+    "acdb_ids": [105111, 104919, 106767, 108842, 108845],
     "bangumi_id": 109378,
     "title": {
       "en_us": "Fate/Grand Order",
@@ -38,6 +41,7 @@
   },
   {
     "game": "Zenless Zone Zero",
+    "acdb_ids": [109190],
     "bangumi_id": 380974,
     "title": {
       "en_us": "Zenless Zone Zero",
@@ -50,6 +54,7 @@
   },
   {
     "game": "Wuthering Waves",
+    "acdb_ids": [110425],
     "bangumi_id": 385208,
     "title": {
       "en_us": "Wuthering Waves",
@@ -62,6 +67,7 @@
   },
   {
     "game": "Nikke",
+    "acdb_ids": [109212],
     "bangumi_id": 343054,
     "title": {
       "en_us": "Goddess of Victory: Nikke",
@@ -74,6 +80,7 @@
   },
   {
     "game": "Umamusume Pretty Derby",
+    "acdb_ids": [107438, 105843, 107437, 109433, 110046, 111490, 111763, 111491],
     "bangumi_id": 175552,
     "title": {
       "en_us": "Umamusume: Pretty Derby",
@@ -86,6 +93,7 @@
   },
   {
     "game": "Arknights",
+    "acdb_ids": [107018, 109322, 110110, 111698, 111903],
     "bangumi_id": 225878,
     "title": {
       "en_us": "Arknights",
@@ -98,6 +106,7 @@
   },
   {
     "game": "Blue Archive",
+    "acdb_ids": [107624, 109461, 110492],
     "bangumi_id": 300648,
     "title": {
       "en_us": "Blue Archive",
@@ -110,6 +119,7 @@
   },
   {
     "game": "Project Sekai",
+    "acdb_ids": [107223, 111397],
     "bangumi_id": 309303,
     "title": {
       "en_us": "Hatsune Miku: Colorful Stage!",
@@ -122,6 +132,7 @@
   },
   {
     "game": "Azur Lane",
+    "acdb_ids": [105813, 106772, 107548, 112023],
     "bangumi_id": 208559,
     "title": {
       "en_us": "Azur Lane",
@@ -134,6 +145,7 @@
   },
   {
     "game": "Gakuen Idolmaster",
+    "acdb_ids": [110818],
     "bangumi_id": 482314,
     "title": {
       "en_us": "Gakuen Idolmaster",
@@ -146,6 +158,7 @@
   },
   {
     "game": "Granblue Fantasy",
+    "acdb_ids": [105007, 104928, 106776, 108697, 109706, 110323],
     "bangumi_id": 103372,
     "title": {
       "en_us": "Granblue Fantasy",
@@ -158,6 +171,7 @@
   },
   {
     "game": "Onmyoji",
+    "acdb_ids": [107406],
     "bangumi_id": 192010,
     "title": {
       "en_us": "Onmyoji",
@@ -170,6 +184,7 @@
   },
   {
     "game": "Honkai Impact 3rd",
+    "acdb_ids": [106253, 109635, 110798],
     "bangumi_id": 172168,
     "title": {
       "en_us": "Honkai Impact 3rd",
@@ -182,6 +197,7 @@
   },
   {
     "game": "Punishing Gray Raven",
+    "acdb_ids": [108642],
     "bangumi_id": 293554,
     "title": {
       "en_us": "Punishing: Gray Raven",
@@ -194,6 +210,7 @@
   },
   {
     "game": "Arknights Endfield",
+    "acdb_ids": [110424],
     "bangumi_id": 374638,
     "title": {
       "en_us": "Arknights: Endfield",
@@ -206,6 +223,7 @@
   },
   {
     "game": "Girls Frontline 2",
+    "acdb_ids": [110337, 105685],
     "bangumi_id": 306788,
     "title": {
       "en_us": "Girls' Frontline 2: Exilium",
@@ -218,6 +236,7 @@
   },
   {
     "game": "Neverness to Everness",
+    "acdb_ids": [111979],
     "bangumi_id": 503983,
     "title": {
       "en_us": "Neverness to Everness",
@@ -228,6 +247,7 @@
   },
   {
     "game": "Silver Palace",
+    "acdb_ids": [112107],
     "bangumi_id": 558199,
     "title": {
       "en_us": "Silver Palace",

@@ -15,7 +15,7 @@ series. Names and series titles that have a Simplified Chinese name (`zh_cn`) bu
 Traditional one (`zh_tw`) get one through OpenCC (pip install OpenCC).
 
 Each character also gets `hair`, its hair colour in the Anime Characters Database dump
-(see acdb.py; downloaded into cache/, and only again when it changed), when it is known.
+(see acdb.py; matched using the game's `acdb_ids` in series.json; downloaded into cache/, and only again when it changed), when it is known.
 
   python scripts/merge.py [--out dist/indices/gacha.json] [--no-acdb]
 """
@@ -212,9 +212,10 @@ def build_index(series_cfg: list[dict], data_dir: Path, s2t: Callable[[str], str
     return idx
 
 
-def add_hair(idx: dict, data: acdb.Acdb) -> None:
-    """Give every character of `idx` that the ACDB dump knows the colour of a `hair` key."""
-    queries = [acdb.Query(c["name"].get(LANG_JA, ""), c["name"].get(LANG_EN, ""), tuple(c["series"]),
+def add_hair(idx: dict, data: acdb.Acdb, acdb_ids: list[list[int]]) -> None:
+    """Give every character of `idx` that the ACDB dump knows the colour of a `hair` key.
+    `acdb_ids` holds the ACDB ids of each entry of idx["series"], in the same order."""
+    queries = [acdb.Query(c["name"].get(LANG_JA, ""), c["name"].get(LANG_EN, ""), tuple(p for s in c["series"] for p in acdb_ids[s]),
                           tuple(c.get("aliases") or ()))
                for c in idx["chars"]]
     added = 0
@@ -248,7 +249,9 @@ def main() -> None:
     if not args.no_acdb:
         path = acdb.update(args.cache_dir)
         if path and (data := acdb.load(path)):
-            add_hair(idx, data)
+            # the same games, in the same order, as build_index puts in idx["series"]
+            ids = [sc.get("acdb_ids") or [] for sc in cfg if (args.data_dir / f"{sc['game']}.json").exists()]
+            add_hair(idx, data, ids)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(idx, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"wrote {args.out}: {len(idx['series'])} series, {len(idx['chars'])} characters")

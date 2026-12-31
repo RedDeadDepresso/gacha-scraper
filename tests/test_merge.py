@@ -132,5 +132,12 @@ def test_add_hair():
     data = merge.acdb.Acdb([merge.acdb.Row("Rin Tohsaka", "遠坂凛", "brown", 1)])
     idx = {"chars": [{"name": {"en_us": "Tohsaka, Rin"}, "series": [0], "aliases": []},
                      {"name": {"en_us": "Nobody"}, "series": [0], "aliases": []}]}
-    merge.add_hair(idx, data)
+    merge.add_hair(idx, data, [[1]])
     assert idx["chars"][0]["hair"] == "brown" and "hair" not in idx["chars"][1]
+
+
+def test_add_hair_uses_acdb_ids():
+    rows = [merge.acdb.Row("Asuka", "", "red", 1), merge.acdb.Row("Asuka", "", "blue", 2)]
+    idx = {"chars": [{"name": {"en_us": "Asuka"}, "series": [0], "aliases": []}]}
+    merge.add_hair(idx, merge.acdb.Acdb(rows), [[2]])
+    assert idx["chars"][0]["hair"] == "blue"

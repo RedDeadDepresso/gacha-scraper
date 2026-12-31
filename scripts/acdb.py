@@ -7,10 +7,9 @@ The dump is one table, `characters`. Used here: `hair_color` (a code, see HAIR_C
 (English name, "Given Family"), `japanese` and `publisher` (the id of the source work; the dump
 has no table naming it). Text is double encoded (UTF-8 read as latin1), which fix_text undoes.
 
-Matching (match()): a name alone is ambiguous ("Asuka"), and the dump names no series. So each
-`publisher` is first linked to the caller's series that many of its characters belong to. A
-character then takes rows of its own series' publishers (by name, else by an alias that leads to
-one name only); failing that, only a full name whose rows all agree is used.
+Matching (match()): a name alone is ambiguous ("Asuka"), so the caller gives the `publisher`
+ids of the character's works. A character takes rows of those publishers (by name, else by an
+alias that leads to one name only); failing that, only a full name whose rows all agree is used.
 """
 
 from __future__ import annotations
@@ -38,7 +37,6 @@ HAIR_COLORS = {
 }
 
 MAJORITY = 2 / 3          # share of the matching rows that must agree
-DISTINCT_PUBLISHERS = 3   # names found in more publishers than this don't help to link them
 
 
 class Row(NamedTuple):
@@ -51,8 +49,8 @@ class Row(NamedTuple):
 class Query(NamedTuple):
     ja: str                       # "Family, Given", "Family Given" or "FamilyGiven"; "" if unknown
     en: str                       # "Family, Given" or a single name; "" if unknown
-    series: tuple[int, ...]       # the caller's series ids
-    aliases: tuple[str, ...] = () # other names; only looked up among the series' own characters
+    publishers: tuple[int, ...]   # ACDB ids of the character's works
+    aliases: tuple[str, ...] = () # other names; only looked up among those publishers' characters
 
 
 class Match(NamedTuple):
@@ -236,9 +234,7 @@ def _majority(values: list[str]) -> str:
 class Acdb:
     def __init__(self, rows):
         self.by_name: dict[str, list[Row]] = defaultdict(list)
-        self.size: Counter = Counter()                  # publisher -> number of rows
         for row in rows:
-            self.size[row.publisher] += 1
             keys = _keys(row.en)
             if not row.ja.isascii():
                 keys |= _keys(row.ja)
@@ -262,29 +258,11 @@ class Acdb:
         names = {frozenset(map(norm, _parts(r.ja if not r.ja.isascii() else r.en))) for r in found}
         return list(found) if len(names) == 1 else []
 
-    def link_publishers(self, queries: list[Query], found: list[list[Row]]) -> dict[int, set[int]]:
-        """series id -> the publishers that are that series: enough of the publisher's
-        characters have the name of one of the series' characters."""
-        hits: Counter = Counter()
-        for query, rows in zip(queries, found):
-            publishers = {r.publisher for r in rows}
-            if len(publishers) <= DISTINCT_PUBLISHERS:
-                for p in publishers:
-                    for s in query.series:
-                        hits[s, p] += 1
-        links: dict[int, set[int]] = defaultdict(set)
-        for (s, p), n in hits.items():
-            share = n / self.size[p]
-            if (n >= 3 and share >= 0.2) or (n >= 2 and share >= 0.5):
-                links[s].add(p)
-        return links
-
     def match(self, queries: list[Query]) -> list[Match]:
         found = [self._rows(q) for q in queries]
-        links = self.link_publishers(queries, found)
         out = []
         for query, rows in zip(queries, found):
-            publishers = set().union(*(links.get(s, ()) for s in query.series)) if query.series else set()
+            publishers = set(query.publishers)
             own = [r for r in rows if r.publisher in publishers] or self._alias_rows(query, publishers)
             # "Name (young)" and the like are other looks: the plain entry is the character
             own = [r for r in own if not _PAREN.search(r.en)] or own
@@ -312,4 +290,4 @@ def load(path: Path) -> Acdb | None:
     except Exception as e:
         print(f"Could not read the ACDB characters dump ({e})")
         return None
-    return acdb if acdb.size else None
+    return acdb if acdb.by_name else None
