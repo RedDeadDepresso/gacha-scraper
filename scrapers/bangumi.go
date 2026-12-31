@@ -2,6 +2,9 @@ package scrapers
 
 import (
 	"log"
+	"os"
+	"path/filepath"
+	"slices"
 	"sort"
 	"strings"
 
@@ -28,10 +31,12 @@ func toBangumi(chars []Character) []bangumi.Scraped {
 // ApplyBangumi sets Score (the Bangumi popularity, 0 when Bangumi has no such
 // character) and Collab of every character of a game, from the characters of
 // the game's Bangumi subject. It does nothing for a game without a bangumi_id.
+// It returns the Bangumi ids of the matched characters that are not collab ones
+// (see SaveBangumiIDs).
 // The result is logged: the collab characters and the first ones not matched.
-func ApplyBangumi(bg *bangumi.Data, sc Series, chars []Character) {
+func ApplyBangumi(bg *bangumi.Data, sc Series, chars []Character) []int {
 	if bg == nil || sc.BangumiID == 0 || len(chars) == 0 {
-		return
+		return nil
 	}
 	if len(bg.Characters(sc.BangumiID)) == 0 {
 		name, typ, ok := bg.Subject(sc.BangumiID)
@@ -40,6 +45,7 @@ func ApplyBangumi(bg *bangumi.Data, sc Series, chars []Character) {
 	}
 	res := bg.Match(sc.BangumiID, toBangumi(chars))
 	var collab, unmatched []string
+	var ids []int
 	matched := 0
 	for i, r := range res {
 		chars[i].Score, chars[i].Collab = r.Collects, r.Collab
@@ -52,6 +58,7 @@ func ApplyBangumi(bg *bangumi.Data, sc Series, chars []Character) {
 			collab = append(collab, chars[i].Name.EN())
 		case r.Matched:
 			matched++
+			ids = append(ids, r.ID)
 		default:
 			unmatched = append(unmatched, chars[i].Name.EN())
 		}
@@ -67,4 +74,23 @@ func ApplyBangumi(bg *bangumi.Data, sc Series, chars []Character) {
 	if len(unmatched) > 0 {
 		log.Printf("[%s]   no match: %s", sc.Game, strings.Join(unmatched, "; "))
 	}
+	return ids
+}
+
+// bangumiIDsFile is read by agv-scraper, which leaves these characters out.
+const bangumiIDsFile = "bangumi_ids.json"
+
+// SaveBangumiIDs writes <dir>/bangumi_ids.json: the Bangumi character ids of
+// the gacha characters of all games, sorted and without duplicates.
+func SaveBangumiIDs(dir string, ids []int) error {
+	out := append([]int{}, ids...) // never null
+	slices.Sort(out)
+	b, err := marshalJSON(slices.Compact(out))
+	if err != nil {
+		return err
+	}
+	if err := os.MkdirAll(dir, 0o755); err != nil {
+		return err
+	}
+	return os.WriteFile(filepath.Join(dir, bangumiIDsFile), b, 0o644)
 }

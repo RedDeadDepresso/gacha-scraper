@@ -179,7 +179,7 @@ type Series struct {
 	// BangumiID is the Bangumi subject id of the game. The scraper step scores
 	// the characters by their popularity on Bangumi and flags the collab
 	// characters (guests in this subject); agv-character-scraper
-	// leaves the subject out of its index. 0 means unknown: no score is set and
+	// uses the series titles below for the subject. 0 means unknown: no score is set and
 	// scripts/merge.py uses the score by position in series.json.
 	BangumiID int `json:"bangumi_id"`
 	// Title is the series title per language; en_us defaults to Game.

@@ -1,7 +1,8 @@
 // Command main runs every gacha scraper listed in config/series.json and saves the
 // results to data/<gacha>.json. Every character also gets its Bangumi popularity as a
 // score and is flagged when it is a collab character: the Bangumi dump is downloaded
-// into bangumi_dump/ (see package bangumi; -no-bangumi skips it).
+// into bangumi_dump/ (see package bangumi; -no-bangumi skips it). The Bangumi ids of the
+// characters are saved to data/bangumi_ids.json for agv-character-scraper.
 package main
 
 import (
@@ -78,34 +79,46 @@ func main() {
 	}
 
 	failed := false
+	// The Bangumi ids of every game's characters; incomplete is set when a game's
+	// characters cannot be read, so that bangumi_ids.json never loses a game.
+	var gachaIDs []int
+	incomplete := false
 	for _, s := range registry {
 		if !contains(games, s.Name()) {
 			log.Printf("[%s] not in config/series.json, skipping", s.Name())
 			continue
 		}
-		if skipped[s.Name()] {
-			log.Printf("[%s] skipped (-skip)", s.Name())
-			continue
-		}
 		existing, err := scrapers.LoadData(dataDir, s.Name())
 		if err != nil {
 			log.Printf("[%s] load: %v", s.Name(), err)
-			failed = true
+			failed, incomplete = true, true
+			continue
+		}
+		if skipped[s.Name()] { // not saved, but its ids still belong in the list
+			log.Printf("[%s] skipped (-skip)", s.Name())
+			gachaIDs = append(gachaIDs, scrapers.ApplyBangumi(bg, byGame[s.Name()], existing)...)
 			continue
 		}
 		chars, err := s.Scrape(existing)
 		if err != nil {
 			log.Printf("[%s] scrape: %v", s.Name(), err)
+			gachaIDs = append(gachaIDs, scrapers.ApplyBangumi(bg, byGame[s.Name()], existing)...)
 			failed = true
 			continue
 		}
-		scrapers.ApplyBangumi(bg, byGame[s.Name()], chars)
+		gachaIDs = append(gachaIDs, scrapers.ApplyBangumi(bg, byGame[s.Name()], chars)...)
 		if err := scrapers.SaveData(dataDir, s.Name(), chars); err != nil {
 			log.Printf("[%s] save: %v", s.Name(), err)
 			failed = true
 			continue
 		}
 		log.Printf("[%s] saved %d characters", s.Name(), len(chars))
+	}
+	if bg != nil && !incomplete {
+		if err := scrapers.SaveBangumiIDs(dataDir, gachaIDs); err != nil {
+			log.Printf("save bangumi ids: %v", err)
+			failed = true
+		}
 	}
 	if failed {
 		os.Exit(1)

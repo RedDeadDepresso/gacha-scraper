@@ -85,6 +85,7 @@ type Scraped struct {
 // Result is what Match found for one scraped character.
 type Result struct {
 	Matched  bool
+	ID       int  // the Bangumi character id
 	Collects int  // the Bangumi character's 收藏数, the popularity score
 	Collab   bool // matched, but a guest (`type` 3) in the game's subject
 
@@ -147,7 +148,7 @@ func (d *Data) Match(subjectID int, chars []Scraped) []Result {
 		if best == nil {
 			continue
 		}
-		res[i] = Result{Matched: true, Collects: best.Collects, BirthMonth: best.BirthMonth, BirthDay: best.BirthDay}
+		res[i] = Result{Matched: true, ID: best.ID, Collects: best.Collects, BirthMonth: best.BirthMonth, BirthDay: best.BirthDay}
 		res[i].Collab = d.IsCollab(subjectID, best)
 	}
 	return res

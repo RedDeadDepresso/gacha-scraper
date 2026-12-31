@@ -77,3 +77,19 @@ func contains(s, sub string) bool {
 	}
 	return false
 }
+
+func TestSaveBangumiIDs(t *testing.T) {
+	dir := t.TempDir()
+	for in, want := range map[*[]int]string{
+		{3, 1, 3, 2}: "[\n  1,\n  2,\n  3\n]\n",
+		{}:           "[]\n",
+	} {
+		if err := SaveBangumiIDs(dir, *in); err != nil {
+			t.Fatal(err)
+		}
+		b, err := os.ReadFile(filepath.Join(dir, bangumiIDsFile))
+		if err != nil || string(b) != want {
+			t.Errorf("got %q, %v; want %q", b, err, want)
+		}
+	}
+}

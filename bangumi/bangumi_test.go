@@ -135,11 +135,11 @@ func TestLoadAndMatch(t *testing.T) {
 		{Names: []string{"Nobody"}},                                    // 4: broken infobox still matches by name (guest: collab)
 	})
 	want := []Result{
-		{Matched: true, Collects: 900, BirthMonth: 9, BirthDay: 28},
-		{Matched: true, Collects: 50, Collab: true},
-		{Matched: true, Collects: 700},
+		{Matched: true, ID: 1, Collects: 900, BirthMonth: 9, BirthDay: 28},
+		{Matched: true, ID: 2, Collects: 50, Collab: true},
+		{Matched: true, ID: 3, Collects: 700},
 		{},
-		{Matched: true, Collects: 1, Collab: true},
+		{Matched: true, ID: 4, Collects: 1, Collab: true},
 	}
 	if !reflect.DeepEqual(res, want) {
 		t.Errorf("got  %+v\nwant %+v", res, want)
