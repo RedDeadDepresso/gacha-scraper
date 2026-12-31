@@ -219,8 +219,9 @@ def add_hair(idx: dict, data: acdb.Acdb, acdb_ids: list[list[int]]) -> None:
     `acdb_ids` holds the ACDB ids of each entry of idx["series"], in the same order."""
     def lookup(chars: list[Char], series: Callable[[Char], list[int]]) -> list[acdb.Match]:
         return data.match([acdb.Query(c["name"].get(LANG_JA, ""), c["name"].get(LANG_EN, ""),
-                                      tuple(p for s in series(c) for p in acdb_ids[s]),
-                                      tuple(c.get("aliases") or ()))
+                                      (),
+                                      tuple(c.get("aliases") or ()),
+                                      tuple(p for s in series(c) for p in acdb_ids[s]))
                            for c in chars])
 
     # The game the names come from (the first one) decides: namesakes of other games share the
