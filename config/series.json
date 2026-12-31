@@ -15,6 +15,7 @@
   },
   {
     "game": "Honkai Star Rail",
+    "franchise": "Honkai",
     "acdb_ids": [109191, 110798],
     "bangumi_id": 360097,
     "title": {
@@ -93,6 +94,7 @@
   },
   {
     "game": "Arknights",
+    "franchise": "Arknights",
     "acdb_ids": [107018, 109322, 110110, 111698, 111903],
     "bangumi_id": 225878,
     "title": {
@@ -184,6 +186,7 @@
   },
   {
     "game": "Honkai Impact 3rd",
+    "franchise": "Honkai",
     "acdb_ids": [106253, 109635, 110798],
     "bangumi_id": 172168,
     "title": {
@@ -210,6 +213,7 @@
   },
   {
     "game": "Arknights Endfield",
+    "franchise": "Arknights",
     "acdb_ids": [110424],
     "bangumi_id": 374638,
     "title": {

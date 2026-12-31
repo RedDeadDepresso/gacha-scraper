@@ -241,12 +241,14 @@ class Acdb:
             for key in keys:
                 self.by_name[key].append(row)
 
-    def _rows(self, query: Query) -> list[Row]:
-        """The rows with the query's Japanese name, else those with its English name."""
+    def _rows(self, query: Query, publishers: set[int] | None = None) -> list[Row]:
+        """The rows with the query's Japanese name, else those with its English name; only
+        rows of `publishers` when given."""
         # "アスナ / 結城明日奈" is two names: the longer, more specific one first
         japanese = sorted((n.strip() for n in query.ja.split("/")), key=len, reverse=True)
         for name in (*japanese, query.en):
-            found = dict.fromkeys(r for k in _keys(name) for r in self.by_name.get(k, ()))
+            found = dict.fromkeys(r for k in _keys(name) for r in self.by_name.get(k, ())
+                                  if publishers is None or r.publisher in publishers)
             if found:
                 return list(found)
         return []
@@ -259,17 +261,17 @@ class Acdb:
         return list(found) if len(names) == 1 else []
 
     def match(self, queries: list[Query]) -> list[Match]:
-        found = [self._rows(q) for q in queries]
         out = []
-        for query, rows in zip(queries, found):
+        for query in queries:
             publishers = set(query.publishers)
-            own = [r for r in rows if r.publisher in publishers] or self._alias_rows(query, publishers)
+            own = self._rows(query, publishers) or self._alias_rows(query, publishers)
             # "Name (young)" and the like are other looks: the plain entry is the character
             own = [r for r in own if not _PAREN.search(r.en)] or own
             if not own:
                 if not _is_full(query):
                     out.append(Match("", ""))
                     continue
+                rows = self._rows(query)
                 own = [r for r in rows if not _PAREN.search(r.en)] or rows
                 # namesakes from unknown works: any disagreement about the name means no name
                 unanimous = len({r.hair for r in own if r.hair}) <= 1

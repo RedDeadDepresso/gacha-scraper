@@ -63,9 +63,9 @@ def test_build_index(tmp_path):
     write(tmp_path, "Beta", [ch("Oldest", score=1), ch({EN: "Shared", JA: "共通"}, aliases=["S2"]), ch("Nobody")])
     write(tmp_path, "Plain", [ch("P-new"), ch("P-old")])
     cfg = [
-        {"game": "Alpha", "bangumi_id": 1, "title": {EN: "Alpha Game", ZH: "阿尔法 华", " ": " "}, "aliases": ["A"]},
+        {"game": "Alpha", "franchise": "AB", "bangumi_id": 1, "title": {EN: "Alpha Game", ZH: "阿尔法 华", " ": " "}, "aliases": ["A"]},
         {"game": "Missing", "bangumi_id": 2},
-        {"game": "Beta", "bangumi_id": 3, "title": {}},
+        {"game": "Beta", "franchise": "AB", "bangumi_id": 3, "title": {}},
         {"game": "Plain", "title": {EN: "Plain"}},      # no bangumi_id: scored by position
     ]
     idx = merge.build_index(cfg, tmp_path, s2t)
@@ -141,3 +141,25 @@ def test_add_hair_uses_acdb_ids():
     idx = {"chars": [{"name": {"en_us": "Asuka"}, "series": [0], "aliases": []}]}
     merge.add_hair(idx, merge.acdb.Acdb(rows), [[2]])
     assert idx["chars"][0]["hair"] == "blue"
+
+
+def test_add_hair_tries_english_when_japanese_only_hits_other_works():
+    rows = [merge.acdb.Row("Aria", "アリア", "blue", 1), merge.acdb.Row("Aria", "", "pink", 2)]
+    idx = {"chars": [{"name": {"en_us": "Aria", "ja_jp": "アリア"}, "series": [0], "aliases": []}]}
+    merge.add_hair(idx, merge.acdb.Acdb(rows), [[2]])
+    assert idx["chars"][0]["hair"] == "pink"
+
+
+def test_add_hair_prefers_the_first_series():
+    rows = [merge.acdb.Row("Aria", "アリア", "blue", 1), merge.acdb.Row("Aria", "", "pink", 2)]
+    idx = {"chars": [{"name": {"en_us": "Aria", "ja_jp": "アリア"}, "series": [0, 1], "aliases": []}]}
+    merge.add_hair(idx, merge.acdb.Acdb(rows), [[2], [1]])
+    assert idx["chars"][0]["hair"] == "pink"
+
+
+def test_merges_only_within_a_franchise(tmp_path):
+    for game in ("A", "B", "C"):
+        (tmp_path / f"{game}.json").write_text('[{"name": {"en_us": "Aria"}}]', encoding="utf-8")
+    cfg = [{"game": "A", "franchise": "F"}, {"game": "B", "franchise": "F"}, {"game": "C"}]
+    idx = merge.build_index(cfg, tmp_path, lambda s: s)
+    assert sorted(c["series"] for c in idx["chars"]) == [[0, 1], [2]]

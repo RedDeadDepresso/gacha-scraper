@@ -10,8 +10,9 @@ character, collab characters are left out and the characters are scored:
 * a game without one is scored by its position in series.json (100, 90, 80 ... min 10),
   older characters higher.
 
-The same character (same English name) in several games becomes one entry in several
-series. Names and series titles that have a Simplified Chinese name (`zh_cn`) but no
+The same character (same English name) in several games of one franchise (the
+`franchise` of series.json; a game without one is its own) becomes one entry in several
+series. Namesakes of other franchises stay separate. Names and series titles that have a Simplified Chinese name (`zh_cn`) but no
 Traditional one (`zh_tw`) get one through OpenCC (pip install OpenCC).
 
 Each character also gets `hair`, its hair colour in the Anime Characters Database dump
@@ -144,7 +145,7 @@ def add_traditional(names: Names, s2t: Callable[[str], str]) -> bool:
 
 def build_index(series_cfg: list[dict], data_dir: Path, s2t: Callable[[str], str]) -> dict:
     idx: dict = {"version": 1, "series": [], "chars": []}
-    pos: dict[str, int] = {}                      # lowercase English name -> index in idx["chars"]
+    pos: dict[tuple[str, str], int] = {}     # (franchise, lowercase English name) -> index in idx["chars"]
 
     for gi, sc in enumerate(series_cfg):
         game = sc["game"]
@@ -162,6 +163,7 @@ def build_index(series_cfg: list[dict], data_dir: Path, s2t: Callable[[str], str
         title.setdefault(LANG_EN, game)           # folder names stay the game names
         idx["series"].append({"title": title, "aliases": union(sc.get("aliases") or [])})
 
+        franchise = sc.get("franchise") or game
         bgm = bool(sc.get("bangumi_id"))
         base = max(100 - gi * 10, 10)
         n = len(chars)
@@ -177,17 +179,17 @@ def build_index(series_cfg: list[dict], data_dir: Path, s2t: Callable[[str], str
             if not key:
                 continue
             month, day = int(c.get("birthMonth") or 0), int(c.get("birthDay") or 0)
-            if key in pos:
-                # Same character in another game: keep the first names, add the other games'
+            if (franchise, key) in pos:
+                # Same character in another game of the franchise: keep the first names, add the other games'
                 # different names and aliases as aliases.
-                out = idx["chars"][pos[key]]
+                out = idx["chars"][pos[franchise, key]]
                 out["series"].append(s_idx)
                 out["score"] = max(out["score"], score)
                 if not out.get("birthMonth") and month:
                     out["birthMonth"], out["birthDay"] = month, day
                 out["name"], out["aliases"] = fold_names(out["name"], out["aliases"], c)
                 continue
-            pos[key] = len(idx["chars"])
+            pos[franchise, key] = len(idx["chars"])
             out = {"name": dict(c["name"]), "series": [s_idx], "score": score, "aliases": union(c["aliases"])}
             if month:
                 out["birthMonth"] = month
@@ -215,13 +217,20 @@ def build_index(series_cfg: list[dict], data_dir: Path, s2t: Callable[[str], str
 def add_hair(idx: dict, data: acdb.Acdb, acdb_ids: list[list[int]]) -> None:
     """Give every character of `idx` that the ACDB dump knows the colour of a `hair` key.
     `acdb_ids` holds the ACDB ids of each entry of idx["series"], in the same order."""
-    queries = [acdb.Query(c["name"].get(LANG_JA, ""), c["name"].get(LANG_EN, ""), tuple(p for s in c["series"] for p in acdb_ids[s]),
-                          tuple(c.get("aliases") or ()))
-               for c in idx["chars"]]
+    def lookup(chars: list[Char], series: Callable[[Char], list[int]]) -> list[acdb.Match]:
+        return data.match([acdb.Query(c["name"].get(LANG_JA, ""), c["name"].get(LANG_EN, ""),
+                                      tuple(p for s in series(c) for p in acdb_ids[s]),
+                                      tuple(c.get("aliases") or ()))
+                           for c in chars])
+
+    # The game the names come from (the first one) decides: namesakes of other games share the
+    # entry. The other games are only asked when it has no colour.
+    matches = lookup(idx["chars"], lambda c: c["series"][:1])
+    others = lookup(idx["chars"], lambda c: c["series"])
     added = 0
-    for char, match in zip(idx["chars"], data.match(queries)):
-        if match.hair:
-            char["hair"] = match.hair
+    for char, first, other in zip(idx["chars"], matches, others):
+        if hair := first.hair or other.hair:
+            char["hair"] = hair
             added += 1
     print(f"ACDB: hair colour for {added} of {len(idx['chars'])} characters")
 
