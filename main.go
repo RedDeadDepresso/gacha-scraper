@@ -11,8 +11,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/reddeaddepresso/gacha-character-scraper/bangumi"
-	"github.com/reddeaddepresso/gacha-character-scraper/scrapers"
+	"github.com/reddeaddepresso/gacha-scraper/bangumi"
+	"github.com/reddeaddepresso/gacha-scraper/scrapers"
 )
 
 const dataDir = "data"

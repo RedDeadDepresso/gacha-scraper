@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/reddeaddepresso/gacha-character-scraper/bangumi"
+	"github.com/reddeaddepresso/gacha-scraper/bangumi"
 )
 
 func TestApplyBangumi(t *testing.T) {

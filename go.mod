@@ -1,4 +1,4 @@
-module github.com/reddeaddepresso/gacha-character-scraper
+module github.com/reddeaddepresso/gacha-scraper
 
 go 1.23.0
 

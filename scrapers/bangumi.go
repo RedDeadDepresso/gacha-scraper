@@ -8,7 +8,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/reddeaddepresso/gacha-character-scraper/bangumi"
+	"github.com/reddeaddepresso/gacha-scraper/bangumi"
 )
 
 // toBangumi gives the names and aliases of the characters to bangumi.Data.Match.
