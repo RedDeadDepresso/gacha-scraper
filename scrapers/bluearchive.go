@@ -9,7 +9,7 @@ import (
 )
 
 const (
-	schaleDataURL = "https://raw.githubusercontent.com/nico0748/SchaleDB/refs/heads/main/data/%s/students.min.json"
+	schaleDataURL = "https://schaledb.com/data/%s/students.min.json"
 )
 
 // Languages in SchaleDB's data folder (converted with LangCode: jp = Japanese,

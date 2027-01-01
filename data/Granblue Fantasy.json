@@ -1,6 +1,32 @@
 [
   {
     "name": {
+      "en_us": "Makara",
+      "ja_jp": "マカラ"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Belmervolk",
+      "ja_jp": "ベルメルヴォルク",
+      "zh_cn": "贝尔梅尔沃克"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
+      "en_us": "Miamint",
+      "ja_jp": "ミアミント",
+      "zh_cn": "米娅敏特"
+    },
+    "aliases": [],
+    "score": 0
+  },
+  {
+    "name": {
       "en_us": "Nozuchi",
       "ja_jp": "ノヅチ"
     },
